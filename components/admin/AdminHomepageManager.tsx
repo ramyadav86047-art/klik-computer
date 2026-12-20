@@ -499,6 +499,114 @@ export function AdminHomepageManager({
             onNotify={onNotify}
           />
 
+          <div className="rounded-xl border border-blue-200/80 bg-blue-50/50 p-4 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div className="text-xs font-extrabold text-[#081548]">
+                  Training Image Brightness &amp; Overlay Control
+                </div>
+                <p className="text-[11px] text-slate-600">
+                  Image ko bright ya halka (dim) karein — upar Live Preview me turant dikhega.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {[
+                  { label: 'Bright (Ref)', img: 100, ov: 24 },
+                  { label: 'Balanced', img: 90, ov: 45 },
+                  { label: 'Soft / Halka', img: 70, ov: 65 },
+                ].map((preset) => (
+                  <button
+                    key={preset.label}
+                    type="button"
+                    onClick={() =>
+                      mutateDraft((d) => ({
+                        ...d,
+                        heroBanner: {
+                          ...d.heroBanner,
+                          training: {
+                            ...d.heroBanner.training,
+                            imageOpacity: preset.img,
+                            overlayOpacity: preset.ov,
+                          },
+                        },
+                      }))
+                    }
+                    className="px-2.5 py-1 rounded-lg bg-white border border-blue-200 hover:bg-blue-100 text-[11px] font-bold text-[#081548] cursor-pointer"
+                  >
+                    {preset.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label className="block space-y-1">
+                <div className="flex items-center justify-between text-xs font-semibold text-slate-700">
+                  <span>Image Visibility / Brightness</span>
+                  <span className="font-bold text-[#1d4ed8] tabular-nums">
+                    {banner.training.imageOpacity ?? 100}%
+                  </span>
+                </div>
+                <input
+                  type="range"
+                  min={0}
+                  max={100}
+                  step={1}
+                  value={banner.training.imageOpacity ?? 100}
+                  onChange={(e) =>
+                    mutateDraft((d) => ({
+                      ...d,
+                      heroBanner: {
+                        ...d.heroBanner,
+                        training: {
+                          ...d.heroBanner.training,
+                          imageOpacity: Number(e.target.value),
+                        },
+                      },
+                    }))
+                  }
+                  className="w-full accent-[#1d4ed8] cursor-pointer"
+                />
+                <div className="flex justify-between text-[10px] text-slate-500">
+                  <span>0% (Hidden)</span>
+                  <span>100% (Full Bright)</span>
+                </div>
+              </label>
+
+              <label className="block space-y-1">
+                <div className="flex items-center justify-between text-xs font-semibold text-slate-700">
+                  <span>Blue Overlay / Halka Tint</span>
+                  <span className="font-bold text-[#5b21b6] tabular-nums">
+                    {banner.training.overlayOpacity ?? 24}%
+                  </span>
+                </div>
+                <input
+                  type="range"
+                  min={0}
+                  max={100}
+                  step={1}
+                  value={banner.training.overlayOpacity ?? 24}
+                  onChange={(e) =>
+                    mutateDraft((d) => ({
+                      ...d,
+                      heroBanner: {
+                        ...d.heroBanner,
+                        training: {
+                          ...d.heroBanner.training,
+                          overlayOpacity: Number(e.target.value),
+                        },
+                      },
+                    }))
+                  }
+                  className="w-full accent-[#5b21b6] cursor-pointer"
+                />
+                <div className="flex justify-between text-[10px] text-slate-500">
+                  <span>0% (Original Clear)</span>
+                  <span>100% (Dark Tint)</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
           <Field label="Feature Points (one per line)">
             <textarea
               rows={4}
@@ -723,6 +831,114 @@ export function AdminHomepageManager({
             }
             onNotify={onNotify}
           />
+
+          <div className="rounded-xl border border-blue-200/80 bg-blue-50/50 p-4 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div className="text-xs font-extrabold text-[#081548]">
+                  Repair Image Brightness &amp; Overlay Control
+                </div>
+                <p className="text-[11px] text-slate-600">
+                  Hardware image ko bright ya halka (dim) karein — upar Live Preview me turant dikhega.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {[
+                  { label: 'Bright (Ref)', img: 100, ov: 20 },
+                  { label: 'Balanced', img: 90, ov: 45 },
+                  { label: 'Soft / Halka', img: 70, ov: 65 },
+                ].map((preset) => (
+                  <button
+                    key={preset.label}
+                    type="button"
+                    onClick={() =>
+                      mutateDraft((d) => ({
+                        ...d,
+                        heroBanner: {
+                          ...d.heroBanner,
+                          repair: {
+                            ...d.heroBanner.repair,
+                            imageOpacity: preset.img,
+                            overlayOpacity: preset.ov,
+                          },
+                        },
+                      }))
+                    }
+                    className="px-2.5 py-1 rounded-lg bg-white border border-blue-200 hover:bg-blue-100 text-[11px] font-bold text-[#081548] cursor-pointer"
+                  >
+                    {preset.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label className="block space-y-1">
+                <div className="flex items-center justify-between text-xs font-semibold text-slate-700">
+                  <span>Image Visibility / Brightness</span>
+                  <span className="font-bold text-[#1d4ed8] tabular-nums">
+                    {banner.repair.imageOpacity ?? 100}%
+                  </span>
+                </div>
+                <input
+                  type="range"
+                  min={0}
+                  max={100}
+                  step={1}
+                  value={banner.repair.imageOpacity ?? 100}
+                  onChange={(e) =>
+                    mutateDraft((d) => ({
+                      ...d,
+                      heroBanner: {
+                        ...d.heroBanner,
+                        repair: {
+                          ...d.heroBanner.repair,
+                          imageOpacity: Number(e.target.value),
+                        },
+                      },
+                    }))
+                  }
+                  className="w-full accent-[#1d4ed8] cursor-pointer"
+                />
+                <div className="flex justify-between text-[10px] text-slate-500">
+                  <span>0% (Hidden)</span>
+                  <span>100% (Full Bright)</span>
+                </div>
+              </label>
+
+              <label className="block space-y-1">
+                <div className="flex items-center justify-between text-xs font-semibold text-slate-700">
+                  <span>Blue Overlay / Halka Tint</span>
+                  <span className="font-bold text-[#5b21b6] tabular-nums">
+                    {banner.repair.overlayOpacity ?? 20}%
+                  </span>
+                </div>
+                <input
+                  type="range"
+                  min={0}
+                  max={100}
+                  step={1}
+                  value={banner.repair.overlayOpacity ?? 20}
+                  onChange={(e) =>
+                    mutateDraft((d) => ({
+                      ...d,
+                      heroBanner: {
+                        ...d.heroBanner,
+                        repair: {
+                          ...d.heroBanner.repair,
+                          overlayOpacity: Number(e.target.value),
+                        },
+                      },
+                    }))
+                  }
+                  className="w-full accent-[#5b21b6] cursor-pointer"
+                />
+                <div className="flex justify-between text-[10px] text-slate-500">
+                  <span>0% (Original Clear)</span>
+                  <span>100% (Dark Tint)</span>
+                </div>
+              </label>
+            </div>
+          </div>
 
           <div className="pt-3 border-t border-slate-100 space-y-3">
             <div className="flex items-center justify-between">

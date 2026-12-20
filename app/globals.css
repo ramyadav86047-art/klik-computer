@@ -272,6 +272,82 @@ body {
   animation: klik-popup-scale 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
+/* Animated Brand Logo & Shine Sweep Controls */
+@keyframes klik-logo-pulse-kf {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+@keyframes klik-logo-float-kf {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes klik-logo-glow-ring-kf {
+  0%, 100% {
+    box-shadow: 0 0 8px color-mix(in srgb, var(--klik-logo-glow, #38bdf8) 45%, transparent),
+                0 0 0 0 color-mix(in srgb, var(--klik-logo-glow, #38bdf8) 35%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 18px color-mix(in srgb, var(--klik-logo-glow, #38bdf8) 85%, transparent),
+                0 0 0 5px color-mix(in srgb, var(--klik-logo-glow, #38bdf8) 0%, transparent);
+  }
+}
+
+@keyframes klik-logo-spin-kf {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes klik-logo-bounce-kf {
+  0%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-5px); }
+  65% { transform: translateY(-1.5px); }
+}
+
+@keyframes klik-logo-shine-kf {
+  0% { transform: translateX(-160%) skewX(-22deg); opacity: 0; }
+  12% { opacity: 0.95; }
+  38% { transform: translateX(220%) skewX(-22deg); opacity: 0; }
+  100% { transform: translateX(220%) skewX(-22deg); opacity: 0; }
+}
+
+.klik-logo-pulse {
+  animation: klik-logo-pulse-kf var(--klik-logo-duration, 2.4s) ease-in-out infinite;
+}
+
+.klik-logo-float {
+  animation: klik-logo-float-kf var(--klik-logo-duration, 3.6s) ease-in-out infinite;
+}
+
+.klik-logo-glow-ring {
+  animation: klik-logo-glow-ring-kf var(--klik-logo-duration, 2.8s) ease-in-out infinite;
+}
+
+.klik-logo-spin-slow {
+  animation: klik-logo-spin-kf var(--klik-logo-duration, 14s) linear infinite;
+}
+
+.klik-logo-bounce-soft {
+  animation: klik-logo-bounce-kf var(--klik-logo-duration, 2.6s) ease-in-out infinite;
+}
+
+.klik-logo-shine::after {
+  content: "";
+  position: absolute;
+  inset: -10% -30%;
+  width: 52%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.72) 50%,
+    transparent 100%
+  );
+  pointer-events: none;
+  z-index: 10;
+  animation: klik-logo-shine-kf var(--klik-logo-shine-duration, 3.6s) ease-in-out infinite;
+}
+
 /* Accessibility: Reduced motion */
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -287,7 +363,13 @@ body {
   .klik-marquee-rtl,
   .klik-marquee-ltr,
   .klik-popup-backdrop,
-  .klik-popup-card {
+  .klik-popup-card,
+  .klik-logo-pulse,
+  .klik-logo-float,
+  .klik-logo-glow-ring,
+  .klik-logo-spin-slow,
+  .klik-logo-bounce-soft,
+  .klik-logo-shine::after {
     animation: none !important;
   }
   .klik-card-hover:hover {

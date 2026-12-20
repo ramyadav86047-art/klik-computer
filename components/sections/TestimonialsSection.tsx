@@ -58,7 +58,7 @@ export function TestimonialsSection({ content }: TestimonialsSectionProps) {
         <div className="flex items-center justify-between gap-2 mb-3">
           <div className="flex items-center gap-2 min-w-0">
             <Quote className="w-5 h-5 text-[#11329e] shrink-0 fill-[#11329e]/15" />
-            <h2 className="font-display font-extrabold text-xl text-[#081548] truncate">
+            <h2 className="font-display font-extrabold text-lg sm:text-xl text-[#081548] leading-tight break-words">
               {content.testimonialsSection.title}
             </h2>
           </div>

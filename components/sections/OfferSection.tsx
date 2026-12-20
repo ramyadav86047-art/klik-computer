@@ -98,10 +98,10 @@ export function OfferSection({ content }: OfferSectionProps) {
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="relative z-10 mt-4 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#5b21b6] to-[#db2777] text-white font-bold text-sm shadow-md klik-shine hover:brightness-105 active:scale-[0.98] transition-all whitespace-nowrap"
+          className="relative z-10 mt-4 max-w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#5b21b6] to-[#db2777] text-white font-bold text-sm shadow-md klik-shine hover:brightness-105 active:scale-[0.98] transition-all text-center leading-tight sm:whitespace-nowrap"
         >
           <span>{content.offer.buttonLabel}</span>
-          <ArrowRight className="w-4 h-4" />
+          <ArrowRight className="w-4 h-4 shrink-0" />
         </a>
       </article>
     </ScrollReveal>

@@ -124,12 +124,12 @@ export function ContactSection({
     <section id="contact" className="py-10 md:py-14 bg-[#eef3fb]">
       <div className="max-w-[1380px] mx-auto px-4 lg:px-6">
         <ScrollReveal theme={content.theme} className="text-center mb-8">
-          <div className="flex items-center justify-center gap-4 md:gap-6">
-            <span className="h-[2px] flex-1 max-w-[160px] bg-gradient-to-r from-transparent to-[#1d4ed8]/60" />
-            <h2 className="font-display font-extrabold text-[clamp(1.55rem,2.7vw,2.15rem)] text-[#081548] tracking-tight whitespace-nowrap">
+          <div className="flex items-center justify-center gap-3 md:gap-6">
+            <span className="hidden sm:block h-[2px] flex-1 max-w-[160px] bg-gradient-to-r from-transparent to-[#1d4ed8]/60" />
+            <h2 className="font-display font-extrabold text-[clamp(1.45rem,2.7vw,2.15rem)] text-[#081548] tracking-tight text-balance">
               {content.contact.enquiryTitle}
             </h2>
-            <span className="h-[2px] flex-1 max-w-[160px] bg-gradient-to-l from-transparent to-[#1d4ed8]/60" />
+            <span className="hidden sm:block h-[2px] flex-1 max-w-[160px] bg-gradient-to-l from-transparent to-[#1d4ed8]/60" />
           </div>
           <p className="mt-2.5 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
             {content.contact.enquirySubtitle}

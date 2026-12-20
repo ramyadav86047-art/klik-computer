@@ -96,12 +96,12 @@ export function CoursesSection({
       <div className="max-w-[1380px] mx-auto px-4 lg:px-6">
         {/* Heading with Flanking Hairlines (exact reference style) */}
         <ScrollReveal theme={content.theme} className="text-center mb-7">
-          <div className="flex items-center justify-center gap-4 md:gap-6">
-            <span className="h-[2px] flex-1 max-w-[180px] bg-gradient-to-r from-transparent to-[#1d4ed8]/60" />
-            <h2 className="font-display font-extrabold text-[clamp(1.6rem,2.8vw,2.25rem)] text-[#081548] tracking-tight whitespace-nowrap">
+          <div className="flex items-center justify-center gap-3 md:gap-6">
+            <span className="hidden sm:block h-[2px] flex-1 max-w-[180px] bg-gradient-to-r from-transparent to-[#1d4ed8]/60" />
+            <h2 className="font-display font-extrabold text-[clamp(1.45rem,2.8vw,2.25rem)] text-[#081548] tracking-tight text-balance">
               {content.coursesSection.title}
             </h2>
-            <span className="h-[2px] flex-1 max-w-[180px] bg-gradient-to-l from-transparent to-[#1d4ed8]/60" />
+            <span className="hidden sm:block h-[2px] flex-1 max-w-[180px] bg-gradient-to-l from-transparent to-[#1d4ed8]/60" />
           </div>
           <p className="mt-2.5 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
             {content.coursesSection.subtitle}
@@ -127,7 +127,7 @@ export function CoursesSection({
                     onCategoryChange(tab);
                     setShowAll(true);
                   }}
-                  className={`px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all whitespace-nowrap shrink-0 cursor-pointer ${
+                  className={`px-3 sm:px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all text-center leading-tight sm:whitespace-nowrap cursor-pointer ${
                     active
                       ? 'bg-gradient-to-r from-[#081548] to-[#1d4ed8] text-white shadow-sm'
                       : 'text-slate-600 hover:text-[#081548] hover:bg-slate-100'

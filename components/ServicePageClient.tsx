@@ -75,7 +75,9 @@ export function ServicePageClient({
         if (!res.ok) return;
         const latest = (await res.json()) as SiteContent;
         setContent((prev) =>
-          latest.version !== prev.version || latest.publishedAt !== prev.publishedAt
+          latest.version !== prev.version ||
+          latest.publishedAt !== prev.publishedAt ||
+          latest.updatedAt !== prev.updatedAt
             ? latest
             : prev
         );
@@ -297,30 +299,30 @@ export function ServicePageClient({
                   {services.pageHeroDescription}
                 </p>
 
-                <div className="flex flex-wrap items-center gap-3 pt-2">
+                <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-2">
                   <a
                     href={whatsappGeneralUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-bold text-sm shadow-lg klik-shine transition-transform hover:scale-[1.02] whitespace-nowrap"
+                    className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 min-h-[44px] px-5 sm:px-6 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-bold text-sm shadow-lg klik-shine transition-transform hover:scale-[1.02] text-center leading-tight sm:whitespace-nowrap"
                   >
-                    <MessageCircle className="w-4 h-4" />
+                    <MessageCircle className="w-4 h-4 shrink-0" />
                     <span>Enquire on WhatsApp</span>
                   </a>
                   <a
                     href={telUrl}
-                    className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#ffd426] hover:bg-[#facc15] text-[#081548] font-bold text-sm shadow-md transition-transform hover:scale-[1.02] whitespace-nowrap"
+                    className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-xl bg-[#ffd426] hover:bg-[#facc15] text-[#081548] font-bold text-sm shadow-md transition-transform hover:scale-[1.02] text-center leading-tight sm:whitespace-nowrap"
                   >
-                    <Phone className="w-4 h-4" />
+                    <Phone className="w-4 h-4 shrink-0" />
                     <span>Call Now</span>
                   </a>
                   <a
                     href={mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-sm transition-colors whitespace-nowrap"
+                    className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-sm transition-colors text-center leading-tight sm:whitespace-nowrap"
                   >
-                    <Navigation className="w-4 h-4" />
+                    <Navigation className="w-4 h-4 shrink-0" />
                     <span>Get Directions</span>
                   </a>
                 </div>
@@ -331,7 +333,7 @@ export function ServicePageClient({
                   <div className="text-xs font-semibold text-cyan-200 tracking-wide">
                     {services.pageHeroBadgeText}
                   </div>
-                  <div className="grid grid-cols-2 gap-3 text-sm">
+                  <div className="grid grid-cols-1 min-[420px]:grid-cols-2 gap-2.5 sm:gap-3 text-sm">
                     {enabledCategories.slice(0, 6).map((cat) => {
                       const CatIcon = getIconComponent(cat.iconKey);
                       return (
@@ -344,10 +346,10 @@ export function ServicePageClient({
                               .getElementById('service-categories')
                               ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
                           }}
-                          className="text-left p-3 rounded-xl bg-white/[0.07] hover:bg-white/[0.15] border border-white/10 hover:border-cyan-300/40 transition-all cursor-pointer flex items-center gap-2.5"
+                          className="text-left p-3 rounded-xl bg-white/[0.08] hover:bg-white/[0.16] border border-white/15 hover:border-cyan-300/45 transition-all cursor-pointer flex items-center gap-2.5 min-w-0 min-h-[44px]"
                         >
                           <CatIcon className="w-4 h-4 text-[#ffd426] shrink-0" />
-                          <span className="font-semibold text-xs text-white leading-tight truncate">
+                          <span className="font-semibold text-xs text-white leading-snug break-words whitespace-normal min-w-0">
                             {cat.title}
                           </span>
                         </button>
@@ -435,7 +437,7 @@ export function ServicePageClient({
                       role="tab"
                       aria-selected={active}
                       onClick={() => setSelectedCategory(cat.id)}
-                      className={`px-3 py-2 rounded-lg text-xs font-semibold transition-all whitespace-nowrap shrink-0 cursor-pointer ${
+                      className={`px-3 py-2 rounded-lg text-xs font-semibold transition-all text-left sm:text-center leading-tight sm:whitespace-nowrap cursor-pointer ${
                         active
                           ? 'bg-gradient-to-r from-[#081548] to-[#1d4ed8] text-white shadow-sm'
                           : 'text-slate-600 hover:text-[#081548] hover:bg-slate-100'
@@ -526,10 +528,10 @@ export function ServicePageClient({
                           )}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#081548] hover:bg-[#11329e] text-white text-xs sm:text-sm font-bold transition-colors whitespace-nowrap shrink-0"
+                          className="inline-flex items-center justify-center gap-2 min-h-[42px] px-4 py-2.5 rounded-xl bg-[#081548] hover:bg-[#11329e] text-white text-xs sm:text-sm font-bold transition-colors text-center leading-tight sm:whitespace-nowrap sm:shrink-0"
                         >
-                          <MessageCircle className="w-4 h-4 text-[#ffd426]" />
-                          <span>Ask About {cat.title}</span>
+                          <MessageCircle className="w-4 h-4 text-[#ffd426] shrink-0" />
+                          <span className="break-words">Ask About {cat.title}</span>
                         </a>
                       </div>
 

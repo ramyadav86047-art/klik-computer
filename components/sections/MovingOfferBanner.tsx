@@ -143,13 +143,13 @@ export function MovingOfferBanner({
       id="moving-offer-banner"
       role="region"
       aria-label="Current admission offer announcement"
-      className="klik-marquee-container relative w-full overflow-hidden flex items-center select-none"
+      className="klik-marquee-container relative w-full overflow-hidden flex items-center select-none py-2 my-0.5 sm:my-1"
       style={{
         background,
         minHeight: `${heightPx}px`,
-        borderTop: `1.5px solid ${banner.borderColor}aa`,
-        borderBottom: `1.5px solid ${banner.borderColor}cc`,
-        boxShadow: `0 0 18px -4px ${banner.borderColor}66`,
+        borderTop: `1.5px solid ${banner.borderColor}bb`,
+        borderBottom: `1.5px solid ${banner.borderColor}dd`,
+        boxShadow: `0 4px 16px -6px rgba(4, 16, 63, 0.55), 0 0 14px -4px ${banner.borderColor}55`,
         ['--klik-marquee-duration' as string]: `${durationSec}s`,
       }}
     >

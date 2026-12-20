@@ -110,7 +110,10 @@ export function ImageUploadField({
   };
 
   return (
-    <Field label={label}>
+    <Field
+      label={label}
+      hint="Upload a JPG/PNG/WebP/GIF file OR paste any public image URL (https://... or /uploads/...). Click Publish Live to update all visitors."
+    >
       <div className="flex flex-col sm:flex-row gap-3 items-start">
         {value ? (
           <div className="w-20 h-16 rounded-lg overflow-hidden border border-slate-200 bg-slate-100 shrink-0 relative group">
@@ -134,8 +137,8 @@ export function ImageUploadField({
           <input
             type="text"
             value={value}
-            onChange={(e) => onChange(e.target.value)}
-            placeholder="/uploads/image.jpg or https://..."
+            onChange={(e) => onChange(e.target.value.trim())}
+            placeholder="Paste public URL (https://...) or /uploads/image.png"
             className={inputCls}
           />
           <label className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-[#081548] cursor-pointer transition-colors">

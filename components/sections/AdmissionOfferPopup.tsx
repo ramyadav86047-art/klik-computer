@@ -220,7 +220,7 @@ export function AdmissionOfferPopup({
 
   const cardBody = (
     <div
-      className={`relative w-full ${maxWidthCls} ${popup.borderRadius || 'rounded-2xl'} overflow-hidden text-white klik-popup-card`}
+      className={`relative w-full ${maxWidthCls} max-h-[90dvh] overflow-y-auto ${popup.borderRadius || 'rounded-2xl'} text-white klik-popup-card`}
       style={{
         background,
         ...borderStyle,
@@ -338,7 +338,7 @@ export function AdmissionOfferPopup({
           )}
 
           {/* Action Buttons */}
-          <div className="mt-4 flex flex-wrap items-center justify-center md:justify-start gap-2.5">
+          <div className="mt-4 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center md:justify-start gap-2.5">
             {popup.showWhatsappButton && (
               <a
                 href={whatsappUrl}
@@ -347,7 +347,7 @@ export function AdmissionOfferPopup({
                 onClick={() => {
                   if (!forceOpen) dismiss();
                 }}
-                className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 min-h-[42px] px-5 py-2.5 rounded-full font-display font-extrabold text-xs sm:text-sm shadow-lg transition-transform hover:scale-[1.03] active:scale-[0.98] whitespace-nowrap"
+                className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-full font-display font-extrabold text-xs sm:text-sm shadow-lg transition-transform hover:scale-[1.03] active:scale-[0.98] text-center leading-tight"
                 style={{
                   backgroundColor: popup.buttonBgColor || '#ffd426',
                   color: popup.buttonTextColor || '#07123d',
@@ -360,7 +360,7 @@ export function AdmissionOfferPopup({
             <button
               type="button"
               onClick={dismiss}
-              className="inline-flex items-center justify-center min-h-[42px] px-5 py-2.5 rounded-full bg-white/12 hover:bg-white/22 border border-white/25 text-white font-display font-bold text-xs sm:text-sm transition-colors cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 rounded-full bg-white/12 hover:bg-white/22 border border-white/25 text-white font-display font-bold text-xs sm:text-sm transition-colors cursor-pointer text-center"
             >
               {popup.closeButtonLabel || 'CLOSE'}
             </button>

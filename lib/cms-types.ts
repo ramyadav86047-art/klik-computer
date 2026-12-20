@@ -74,6 +74,8 @@ export interface HeroBannerConfig {
     highlightPill: string;
     description: string;
     imageUrl: string;
+    imageOpacity?: number;
+    overlayOpacity?: number;
     highlights: string[];
     primaryCtaLabel: string;
     primaryCtaLink: string;
@@ -87,6 +89,8 @@ export interface HeroBannerConfig {
     subtitle: string;
     description: string;
     imageUrl: string;
+    imageOpacity?: number;
+    overlayOpacity?: number;
     ctaLabel: string;
     ctaLink: string;
     whatsappMessage: string;
@@ -322,6 +326,26 @@ export interface FooterContent {
   showAdminLink: boolean;
 }
 
+export type LogoAnimationType =
+  | 'none'
+  | 'pulse'
+  | 'float'
+  | 'glow-ring'
+  | 'spin-slow'
+  | 'bounce-soft';
+
+export interface LogoAnimationConfig {
+  enabled: boolean;
+  shineEnabled: boolean;
+  animationType: LogoAnimationType;
+  speed: 'slow' | 'normal' | 'fast';
+  glowColor: string;
+  borderColor: string;
+  borderWidth: number;
+  sizeScale: 'compact' | 'normal' | 'large';
+  shape: 'circle' | 'rounded-xl' | 'square';
+}
+
 export interface ThemeAnimationSettings {
   primaryNavy: string;
   royalBlue: string;
@@ -334,6 +358,7 @@ export interface ThemeAnimationSettings {
   hoverEffectsEnabled: boolean;
   animationIntensity: AnimationIntensity;
   transitionSpeed: TransitionSpeed;
+  logoAnimation: LogoAnimationConfig;
 }
 
 export interface SeoSettings {

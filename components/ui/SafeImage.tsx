@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { type CSSProperties, useState } from 'react';
 import { Monitor } from 'lucide-react';
 import { safeExternalUrl } from '@/src/config/siteConfig';
 
@@ -8,6 +8,7 @@ interface SafeImageProps {
   src?: string;
   alt: string;
   className?: string;
+  style?: CSSProperties;
   fallbackLabel?: string;
   priority?: boolean;
   width?: number;
@@ -18,6 +19,7 @@ export function SafeImage({
   src,
   alt,
   className = '',
+  style,
   fallbackLabel,
   priority = false,
   width,
@@ -30,6 +32,7 @@ export function SafeImage({
     return (
       <div
         className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#0b1f66] via-[#11329e] to-[#4c1d95] text-white/90 p-4 text-center ${className}`}
+        style={style}
         role="img"
         aria-label={alt}
       >
@@ -43,11 +46,16 @@ export function SafeImage({
 
   return (
     <img
+      key={safeSrc}
       src={safeSrc}
       alt={alt}
       width={width}
       height={height}
+      style={style}
       referrerPolicy="no-referrer"
+      onLoad={() => {
+        if (failedSrc === safeSrc) setFailedSrc(null);
+      }}
       onError={() => setFailedSrc(safeSrc)}
       className={className}
       loading={priority ? 'eager' : 'lazy'}

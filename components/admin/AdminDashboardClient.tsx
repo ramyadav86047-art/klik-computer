@@ -57,6 +57,7 @@ import { cloneContent, defaultSiteContent } from '@/lib/default-content';
 import { SafeImage } from '@/components/ui/SafeImage';
 import { AdminAuthGate } from './AdminAuthGate';
 import { AdminHomepageManager } from './AdminHomepageManager';
+import { AdminLogoAnimationPanel } from './AdminLogoAnimationPanel';
 import { AdminNavigationManager } from './AdminNavigationManager';
 import { AdminOffersManager } from './AdminOffersManager';
 import { AdminServicesManager } from './AdminServicesManager';
@@ -1811,13 +1812,15 @@ export function AdminDashboardClient() {
                 />
               </Field>
               <ImageUploadField
-                label="Institute Logo Emblem"
+                label="Institute Logo Emblem (Upload file or paste any public https:// image link)"
                 value={draft.contact.logoUrl}
                 onChange={(url) =>
                   mutateDraft((d) => ({ ...d, contact: { ...d.contact, logoUrl: url } }))
                 }
                 onNotify={notify}
               />
+
+              <AdminLogoAnimationPanel draft={draft} mutateDraft={mutateDraft} />
 
               <div className="pt-4 border-t border-slate-200">
                 <AdminSocialMediaManager
@@ -1988,7 +1991,9 @@ export function AdminDashboardClient() {
           {/* L. THEME & ANIMATION SETTINGS */}
           {activeTab === 'theme' && (
             <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-5">
-              <div className="flex items-center gap-2">
+              <AdminLogoAnimationPanel draft={draft} mutateDraft={mutateDraft} />
+
+              <div className="flex items-center gap-2 pt-2 border-t border-slate-200">
                 <Sparkles className="w-5 h-5 text-[#1d4ed8]" />
                 <h2 className="font-display font-bold text-lg text-[#081548]">
                   Animation, Shine & Visual Controls
@@ -2192,9 +2197,25 @@ export function AdminDashboardClient() {
                       <div className="text-[11px] font-semibold text-[#081548] truncate">
                         {asset.filename}
                       </div>
-                      <div className="flex items-center justify-between gap-2 text-[10px] text-slate-500">
+                      <div className="text-[10px] font-mono text-slate-500 truncate">
+                        {asset.url}
+                      </div>
+                      <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] text-slate-500 pt-0.5">
                         <span>{asset.source}</span>
-                        <div className="flex items-center gap-2">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <button
+                            type="button"
+                            onClick={() => {
+                              mutateDraft((d) => ({
+                                ...d,
+                                contact: { ...d.contact, logoUrl: asset.url },
+                              }));
+                              notify('Logo updated in draft! Click "Publish Live" at top to show for all visitors.');
+                            }}
+                            className="font-bold text-emerald-700 hover:underline cursor-pointer"
+                          >
+                            Set as Logo
+                          </button>
                           <button
                             type="button"
                             onClick={() => {

@@ -27,7 +27,7 @@ import {
   SECTION_METADATA,
 } from '@/lib/navigation-order';
 import { buildTelUrl, buildWhatsAppUrl, safeExternalUrl } from '@/src/config/siteConfig';
-import { SafeImage } from '@/components/ui/SafeImage';
+import { AnimatedBrandLogo } from '@/components/ui/AnimatedBrandLogo';
 import { SocialMediaLinks } from '@/components/ui/SocialMediaLinks';
 
 interface HeaderNavProps {
@@ -181,17 +181,17 @@ export function HeaderNav({
         </div>
       </div>
 
-      {/* Main White Navigation Bar */}
+      {/* Main Branded Navigation Bar */}
       <div
-        className={`border-b border-slate-200/80 transition-colors ${
+        className={`relative transition-colors ${
           content.heroBanner?.design?.headerStyle === 'glass-white'
-            ? 'bg-white/88 backdrop-blur-md'
+            ? 'bg-gradient-to-r from-[#ebf3ff]/90 via-white/88 to-[#f2ebff]/90 backdrop-blur-md'
             : content.heroBanner?.design?.headerStyle === 'elevated-white'
-            ? 'bg-white shadow-md shadow-blue-950/10'
-            : 'bg-white'
+            ? 'bg-gradient-to-r from-[#e6f0ff] via-[#f8fbff] to-[#ede5ff] shadow-md shadow-blue-950/12'
+            : 'bg-gradient-to-r from-[#edf4ff] via-[#f9fbff] to-[#f1ecff]'
         }`}
       >
-        <div className="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-6 h-14 sm:h-16 md:h-[68px] flex items-center justify-between gap-2 sm:gap-4">
+        <div className="max-w-[1440px] mx-auto px-2.5 sm:px-4 lg:px-5 min-h-[60px] py-1.5 sm:py-0 sm:h-[68px] md:h-[74px] flex items-center justify-between gap-2 sm:gap-3 lg:gap-4">
           {/* Brand Logo Lockup */}
           <Link
             href="/"
@@ -201,21 +201,11 @@ export function HeaderNav({
                 handleNavClick({ id: 'nav-home', label: 'Home', href: '#home', visible: true, order: 1 });
               }
             }}
-            className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 lg:flex-initial group focus-visible:outline-2 focus-visible:outline-[#11329e] rounded-lg"
+            className="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1 lg:flex-initial group focus-visible:outline-2 focus-visible:outline-[#11329e] rounded-lg"
           >
-            <div className="w-10 h-10 sm:w-12 sm:h-12 md:w-[52px] md:h-[52px] rounded-full overflow-hidden border-2 border-[#11329e]/25 shadow-sm shrink-0 bg-white transition-transform group-hover:scale-105">
-              <SafeImage
-                src={content.contact.logoUrl}
-                alt={content.contact.instituteName}
-                className="w-full h-full object-cover"
-                fallbackLabel="KC"
-                priority={true}
-                width={52}
-                height={52}
-              />
-            </div>
-            <div className="min-w-0">
-              <div className="font-display font-extrabold uppercase tracking-[0.03em] text-[clamp(1.08rem,4.4vw,1.62rem)] leading-none whitespace-nowrap">
+            <AnimatedBrandLogo content={content} size="header" />
+            <div className="min-w-0 flex flex-col justify-center">
+              <div className="font-display font-black uppercase tracking-[0.015em] sm:tracking-[0.03em] text-[clamp(0.98rem,4.35vw,1.68rem)] leading-[1.04] break-words sm:whitespace-nowrap drop-shadow-[0_1px_0_rgba(255,255,255,0.9)]">
                 {(() => {
                   const cleanName = content.contact.instituteName
                     .replace(/\bClasses\b/gi, '')
@@ -224,24 +214,36 @@ export function HeaderNav({
                   if (parts.length >= 2) {
                     return (
                       <>
-                        <span className="text-[#081548]">{parts[0]} </span>
-                        <span className="text-[#1142c8]">{parts.slice(1).join(' ')}</span>
+                        <span className="bg-gradient-to-r from-[#05144a] via-[#0c31b3] to-[#0284c7] bg-clip-text text-transparent">
+                          {parts[0]}{' '}
+                        </span>
+                        <span className="bg-gradient-to-r from-[#1d4ed8] via-[#4f46e5] to-[#9333ea] bg-clip-text text-transparent">
+                          {parts.slice(1).join(' ')}
+                        </span>
                       </>
                     );
                   }
-                  return <span className="text-[#081548]">{cleanName}</span>;
+                  return (
+                    <span className="bg-gradient-to-r from-[#05144a] via-[#1d4ed8] to-[#7e22ce] bg-clip-text text-transparent">
+                      {cleanName}
+                    </span>
+                  );
                 })()}
               </div>
-              <div className="block text-[9.5px] sm:text-[11px] font-semibold text-[#1d4ed8] leading-tight truncate max-w-[235px] sm:max-w-[300px] xl:max-w-[360px] mt-1">
+              <div
+                aria-hidden="true"
+                className="mt-0.5 h-[2px] w-20 sm:w-32 rounded-full bg-gradient-to-r from-[#1d4ed8] via-[#7c3aed] to-[#ffd426]"
+              />
+              <div className="block text-[9.5px] min-[380px]:text-[10px] sm:text-[11px] font-bold text-[#0e2fae] leading-[1.2] sm:leading-tight whitespace-normal sm:truncate max-w-full sm:max-w-[330px] xl:max-w-[390px] mt-0.5 tracking-[0.005em]">
                 {content.contact.subtitle}
               </div>
             </div>
           </Link>
 
-          {/* Desktop Navigation Links */}
+          {/* Desktop Navigation Links inside Sleek Frosted Pill Bar */}
           <nav
             aria-label="Primary Navigation"
-            className="hidden lg:flex items-center gap-0.5 xl:gap-1.5"
+            className="hidden lg:flex items-center justify-center gap-0.5 xl:gap-1 rounded-full bg-white/85 border border-blue-200/75 shadow-[0_2px_12px_rgba(13,45,168,0.08)] px-1.5 py-1 shrink-0"
           >
             {visibleNavItems.map((item) => {
               const isActive = isNavItemActive(item);
@@ -258,10 +260,10 @@ export function HeaderNav({
                       type="button"
                       onClick={() => handleNavClick(item)}
                       aria-expanded={coursesOpen}
-                      className={`px-3 py-2 rounded-lg text-sm font-semibold flex items-center gap-1 transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                      className={`px-3 xl:px-3.5 py-1.5 rounded-full text-[13.5px] xl:text-sm font-bold flex items-center gap-1 transition-all whitespace-nowrap shrink-0 cursor-pointer ${
                         isActive
-                          ? 'text-[#11329e] bg-blue-50'
-                          : 'text-slate-700 hover:text-[#11329e] hover:bg-slate-50'
+                          ? 'bg-gradient-to-r from-[#1d4ed8] to-[#6d28d9] text-white shadow-sm'
+                          : 'text-[#0b1f66] hover:text-[#1d4ed8] hover:bg-blue-50/90'
                       }`}
                     >
                       <span>{item.label}</span>
@@ -273,8 +275,8 @@ export function HeaderNav({
                     </button>
 
                     {coursesOpen && (
-                      <div className="absolute left-0 top-full pt-1.5 w-64 z-50">
-                        <div className="bg-white rounded-xl border border-slate-200 shadow-xl shadow-slate-900/10 py-2 overflow-hidden">
+                      <div className="absolute left-0 top-full pt-2 w-64 z-50">
+                        <div className="bg-white rounded-xl border border-blue-100 shadow-xl shadow-blue-950/12 py-2 overflow-hidden">
                           <button
                             type="button"
                             onClick={() => handleCourseSelect('All')}
@@ -310,10 +312,10 @@ export function HeaderNav({
                     e.preventDefault();
                     handleNavClick(item);
                   }}
-                  className={`relative px-3 py-2 rounded-lg text-sm font-semibold transition-all whitespace-nowrap shrink-0 ${
+                  className={`relative px-3 xl:px-3.5 py-1.5 rounded-full text-[13.5px] xl:text-sm font-bold transition-all whitespace-nowrap shrink-0 ${
                     isActive
-                      ? 'bg-gradient-to-r from-[#1d4ed8] to-[#5b21b6] text-white shadow-sm'
-                      : 'text-slate-700 hover:text-[#11329e] hover:bg-slate-50'
+                      ? 'bg-gradient-to-r from-[#1d4ed8] to-[#6d28d9] text-white shadow-sm'
+                      : 'text-[#0b1f66] hover:text-[#1d4ed8] hover:bg-blue-50/90'
                   }`}
                 >
                   {item.label}
@@ -323,12 +325,12 @@ export function HeaderNav({
           </nav>
 
           {/* Right CTA + Mobile Menu Button */}
-          <div className="flex items-center gap-2.5 shrink-0">
+          <div className="flex items-center gap-2 shrink-0">
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-bold text-white bg-gradient-to-r from-[#1d4ed8] via-[#4f46e5] to-[#7e22ce] klik-glow-purple klik-shine transition-transform hover:scale-[1.03] active:scale-[0.98] whitespace-nowrap shrink-0"
+              className="hidden sm:inline-flex items-center gap-1.5 px-4 xl:px-5 py-2.5 rounded-full text-sm font-extrabold text-white bg-gradient-to-r from-[#0e39c6] via-[#4f46e5] to-[#7e22ce] ring-2 ring-[#ffd426]/70 hover:ring-[#ffd426] klik-glow-purple klik-shine transition-transform hover:scale-[1.03] active:scale-[0.98] whitespace-nowrap shrink-0"
             >
               <span>{content.navigation.ctaLabel}</span>
               <ArrowRight className="w-4 h-4" />
@@ -339,12 +341,21 @@ export function HeaderNav({
               onClick={() => setMobileOpen((prev) => !prev)}
               aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
               aria-expanded={mobileOpen}
-              className="lg:hidden w-11 h-11 rounded-xl border border-slate-200 bg-white text-[#081548] flex items-center justify-center hover:bg-slate-50 active:scale-95 transition-all cursor-pointer"
+              className="lg:hidden w-10 h-10 sm:w-11 sm:h-11 rounded-xl border border-blue-200/80 bg-white/90 text-[#081548] shadow-xs flex items-center justify-center hover:bg-blue-50 active:scale-95 transition-all cursor-pointer shrink-0"
             >
               {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
           </div>
         </div>
+
+        {/* Signature Brand Accent Line */}
+        <div
+          aria-hidden="true"
+          className="h-[3px] w-full bg-gradient-to-r from-[#061448] via-[#1d4ed8] via-55% to-[#7c3aed]"
+          style={{
+            boxShadow: '0 1px 6px rgba(29, 78, 216, 0.28)',
+          }}
+        />
 
         {/* Mobile / Tablet Navigation Drawer */}
         <div

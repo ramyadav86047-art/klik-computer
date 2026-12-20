@@ -161,6 +161,14 @@ function mergeWithFallback(input: SiteContent): SiteContent {
         training: {
           ...cloneContent(defaultSiteContent.heroBanner.training),
           ...(incomingBanner.training || {}),
+          imageOpacity:
+            typeof incomingBanner.training?.imageOpacity === 'number'
+              ? Math.max(0, Math.min(100, incomingBanner.training.imageOpacity))
+              : defaultSiteContent.heroBanner.training.imageOpacity,
+          overlayOpacity:
+            typeof incomingBanner.training?.overlayOpacity === 'number'
+              ? Math.max(0, Math.min(100, incomingBanner.training.overlayOpacity))
+              : defaultSiteContent.heroBanner.training.overlayOpacity,
           highlights: Array.isArray(incomingBanner.training?.highlights)
             ? incomingBanner.training.highlights
             : cloneContent(defaultSiteContent.heroBanner.training.highlights),
@@ -168,6 +176,14 @@ function mergeWithFallback(input: SiteContent): SiteContent {
         repair: {
           ...cloneContent(defaultSiteContent.heroBanner.repair),
           ...(incomingBanner.repair || {}),
+          imageOpacity:
+            typeof incomingBanner.repair?.imageOpacity === 'number'
+              ? Math.max(0, Math.min(100, incomingBanner.repair.imageOpacity))
+              : defaultSiteContent.heroBanner.repair.imageOpacity,
+          overlayOpacity:
+            typeof incomingBanner.repair?.overlayOpacity === 'number'
+              ? Math.max(0, Math.min(100, incomingBanner.repair.overlayOpacity))
+              : defaultSiteContent.heroBanner.repair.overlayOpacity,
           items: Array.isArray(incomingBanner.repair?.items)
             ? incomingBanner.repair.items
             : cloneContent(defaultSiteContent.heroBanner.repair.items),
@@ -201,10 +217,7 @@ function mergeWithFallback(input: SiteContent): SiteContent {
       input.contact?.email === 'info@klikcomputerclasses.in'
         ? 'info@klikcomputer.in'
         : input.contact?.email || defaultSiteContent.contact.email,
-    logoUrl:
-      !input.contact?.logoUrl || input.contact.logoUrl === '/images/klik-logo.jpg'
-        ? '/images/klik-logo.webp'
-        : input.contact.logoUrl,
+    logoUrl: input.contact?.logoUrl?.trim() || defaultSiteContent.contact.logoUrl,
     socials: {
       ...defaultSiteContent.contact.socials,
       ...(input.contact?.socials || {}),
@@ -266,10 +279,7 @@ function mergeWithFallback(input: SiteContent): SiteContent {
       ...defaultSiteContent.about,
       ...(input.about || {}),
       title: cleanBrand(input.about?.title) || defaultSiteContent.about.title,
-      imageUrl:
-        input.about?.imageUrl === '/images/about-laptop.jpg'
-          ? '/images/about-laptop.webp'
-          : input.about?.imageUrl || defaultSiteContent.about.imageUrl,
+      imageUrl: input.about?.imageUrl?.trim() || defaultSiteContent.about.imageUrl,
     },
     offer: { ...defaultSiteContent.offer, ...(input.offer || {}) },
     offerBanner: {
@@ -299,7 +309,14 @@ function mergeWithFallback(input: SiteContent): SiteContent {
       copyrightText:
         cleanBrand(input.footer?.copyrightText) || defaultSiteContent.footer.copyrightText,
     },
-    theme: { ...defaultSiteContent.theme, ...(input.theme || {}) },
+    theme: {
+      ...defaultSiteContent.theme,
+      ...(input.theme || {}),
+      logoAnimation: {
+        ...defaultSiteContent.theme.logoAnimation,
+        ...(input.theme?.logoAnimation || {}),
+      },
+    },
     seo: {
       ...defaultSiteContent.seo,
       ...(input.seo || {}),

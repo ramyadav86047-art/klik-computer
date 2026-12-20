@@ -124,6 +124,15 @@ export function HeroSection({ content, forceViewport }: HeroSectionProps) {
   const isForcedMobile = forceViewport === 'mobile';
   const isForcedDesktop = forceViewport === 'desktop';
 
+  const clampPct = (value: number | undefined, fallback: number) =>
+    Math.max(0, Math.min(100, typeof value === 'number' ? value : fallback));
+  const alpha = (value: number) => Math.max(0, Math.min(0.96, value)).toFixed(2);
+
+  const trainingImgOpacity = clampPct(banner.training.imageOpacity, 100) / 100;
+  const trainingOverlay = clampPct(banner.training.overlayOpacity, 24) / 100;
+  const repairImgOpacity = clampPct(banner.repair.imageOpacity, 100) / 100;
+  const repairOverlay = clampPct(banner.repair.overlayOpacity, 20) / 100;
+
   const renderDesktopView = () => (
     <div
       className={
@@ -170,27 +179,26 @@ export function HeroSection({ content, forceViewport }: HeroSectionProps) {
                   {banner.training.imageUrl && (
                     <div
                       aria-hidden="true"
-                      className="pointer-events-none absolute inset-y-0 right-0 w-[58%] xl:w-[55%]"
+                      className="pointer-events-none absolute inset-y-0 right-0 w-[68%] xl:w-[66%]"
                     >
                       <SafeImage
                         src={banner.training.imageUrl}
                         alt="Klik Computer Training Lab"
-                        className="w-full h-full object-cover object-center"
+                        className="w-full h-full object-cover object-[center_46%]"
+                        style={{ opacity: trainingImgOpacity }}
                         priority={!isForcedMobile}
                       />
-                      {/* Smooth royal blue gradient blend so text stays razor sharp */}
+                      {/* Smooth royal blue edge blend scaled by Admin overlay slider */}
                       <div
                         className="absolute inset-0"
                         style={{
-                          background:
-                            'linear-gradient(90deg, #051657 0%, rgba(5,22,87,0.78) 20%, rgba(5,22,87,0.18) 55%, rgba(4,18,74,0.08) 100%)',
+                          background: `linear-gradient(90deg, #051657 0%, rgba(5,22,87,${alpha(Math.max(0.18, trainingOverlay * 1.45))}) 14%, rgba(5,22,87,${alpha(trainingOverlay * 0.65)}) 36%, rgba(4,18,74,0) 64%)`,
                         }}
                       />
                       <div
                         className="absolute inset-0"
                         style={{
-                          background:
-                            'linear-gradient(180deg, rgba(4,18,74,0.28) 0%, transparent 25%, transparent 78%, rgba(4,18,74,0.52) 100%)',
+                          background: `linear-gradient(180deg, rgba(4,18,74,${alpha(trainingOverlay * 0.4)}) 0%, transparent 24%, transparent 78%, rgba(4,18,74,${alpha(trainingOverlay * 0.55)}) 100%)`,
                         }}
                       />
                     </div>
@@ -202,11 +210,11 @@ export function HeroSection({ content, forceViewport }: HeroSectionProps) {
                       isCenter ? 'items-center text-center' : 'items-start text-left'
                     }`}
                   >
-                    <div className="max-w-[74%]">
+                    <div className="max-w-[78%] xl:max-w-[74%]">
                       <h1
-                        className="font-display font-extrabold italic tracking-tight leading-[0.98] drop-shadow-[0_4px_14px_rgba(0,0,0,0.55)]"
+                        className="font-display font-extrabold italic tracking-tight leading-[1.0] drop-shadow-[0_4px_14px_rgba(0,0,0,0.65)]"
                         style={{
-                          fontSize: `clamp(2.45rem, ${(3.45 * scaleFactor).toFixed(2)}vw, ${(3.6 * scaleFactor).toFixed(2)}rem)`,
+                          fontSize: `clamp(2.2rem, ${(3.35 * scaleFactor).toFixed(2)}vw, ${(3.6 * scaleFactor).toFixed(2)}rem)`,
                         }}
                       >
                         <span className="text-white">{banner.training.brandHighlight} </span>
@@ -308,20 +316,50 @@ export function HeroSection({ content, forceViewport }: HeroSectionProps) {
                     />
                   )}
 
+                  {/* Full-bleed Hardware Background Image — vivid like reference banner */}
+                  {banner.repair.imageUrl && (
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-0"
+                    >
+                      <SafeImage
+                        src={banner.repair.imageUrl}
+                        alt="Computer repair, desktop PC, laptop, laser printer and CCTV cameras"
+                        className="w-full h-full object-cover object-[left_bottom]"
+                        style={{ opacity: repairImgOpacity }}
+                        priority={!isForcedMobile}
+                      />
+                      {/* Subtle top scrim only behind heading; hardware stays vivid */}
+                      <div
+                        className="absolute inset-0"
+                        style={{
+                          background: `linear-gradient(180deg, rgba(5,22,87,${alpha(repairOverlay * 1.45)}) 0%, rgba(6,28,108,${alpha(repairOverlay * 0.55)}) 26%, rgba(6,28,108,0) 52%, rgba(5,22,87,${alpha(repairOverlay * 0.25)}) 100%)`,
+                        }}
+                      />
+                      {/* Subtle right-edge scrim only behind service list */}
+                      <div
+                        className="absolute inset-0"
+                        style={{
+                          background: `linear-gradient(90deg, rgba(5,22,87,0) 0%, rgba(5,22,87,0) 48%, rgba(5,22,87,${alpha(repairOverlay * 1.05)}) 68%, rgba(5,22,87,${alpha(repairOverlay * 2.0)}) 100%)`,
+                        }}
+                      />
+                    </div>
+                  )}
+
                   {/* Subtle glowing tech skyline horizon backdrop */}
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-x-0 bottom-0 h-[62%]"
+                    className="pointer-events-none absolute inset-x-0 bottom-0 h-[40%]"
                     style={{
                       background:
-                        'radial-gradient(ellipse 80% 55% at 38% 100%, rgba(56,189,248,0.36) 0%, transparent 70%)',
+                        'radial-gradient(ellipse 75% 48% at 36% 100%, rgba(56,189,248,0.18) 0%, transparent 72%)',
                     }}
                   />
 
                   {/* Top Heading */}
                   <div className="relative z-10 text-center">
                     <h2
-                      className="font-display font-extrabold tracking-tight leading-[1.06] drop-shadow-[0_3px_10px_rgba(0,0,0,0.45)]"
+                      className="font-display font-extrabold tracking-tight leading-[1.06] drop-shadow-[0_3px_12px_rgba(2,10,46,0.85)]"
                       style={{
                         fontSize: `clamp(1.65rem, ${(2.25 * scaleFactor).toFixed(2)}vw, ${(2.35 * scaleFactor).toFixed(2)}rem)`,
                       }}
@@ -338,7 +376,7 @@ export function HeroSection({ content, forceViewport }: HeroSectionProps) {
                     <div className="mt-2 flex items-center justify-center gap-2.5">
                       <span className="hidden xl:block h-[1.5px] w-10 bg-gradient-to-r from-transparent to-[#ffd426]" />
                       <span
-                        className="inline-flex items-center px-4 py-1 rounded-full font-display font-extrabold text-[#07123d] text-[13px] xl:text-[14px] shadow-[0_4px_14px_rgba(255,212,38,0.38)]"
+                        className="inline-flex items-center px-4 py-1 rounded-full font-display font-extrabold text-[#07123d] text-[13px] xl:text-[14px] shadow-[0_4px_14px_rgba(255,212,38,0.45)]"
                         style={{
                           background: `linear-gradient(180deg, #ffe047 0%, ${design.accentColor || '#ffd426'} 100%)`,
                         }}
@@ -349,45 +387,26 @@ export function HeroSection({ content, forceViewport }: HeroSectionProps) {
                     </div>
                   </div>
 
-                  {/* Lower Split: Hardware Studio Visual + Vertical Service Icon List */}
-                  <div className="relative z-10 mt-3 flex-1 grid grid-cols-12 gap-3 items-end">
-                    {/* Hardware composite studio photo */}
+                  {/* Lower Split: Full Bright Hardware Showcase + Vertical Service Icon List */}
+                  <div className="relative z-10 mt-3 flex-1 grid grid-cols-12 gap-2 items-end">
                     <div
-                      className={`flex items-end justify-center self-stretch ${
-                        visibleServices.length > 0 ? 'col-span-7 xl:col-span-7' : 'col-span-12'
+                      className={`self-stretch ${
+                        visibleServices.length > 0 ? 'col-span-6 xl:col-span-7' : 'col-span-12'
                       }`}
-                    >
-                      <div className="relative w-full h-full min-h-[205px] xl:min-h-[225px] flex items-end justify-center overflow-hidden rounded-xl">
-                        <SafeImage
-                          src={banner.repair.imageUrl}
-                          alt="Computer repair, desktop PC, laptop, laser printer and CCTV cameras"
-                          className="w-full h-full object-contain object-bottom drop-shadow-[0_10px_22px_rgba(0,0,0,0.45)]"
-                          priority={!isForcedMobile}
-                        />
-                        {/* Soft blend on bottom edge so composite melts into floor glow */}
-                        <div
-                          aria-hidden="true"
-                          className="pointer-events-none absolute inset-x-0 bottom-0 h-5"
-                          style={{
-                            background:
-                              'linear-gradient(180deg, transparent 0%, rgba(7,34,122,0.45) 100%)',
-                          }}
-                        />
-                      </div>
-                    </div>
+                    />
 
                     {/* Right Service List with Glowing Blue Circular Badges */}
                     {visibleServices.length > 0 && (
-                      <div className="col-span-5 xl:col-span-5 flex flex-col justify-between gap-2 pb-0.5">
-                        <ul className="space-y-1.5">
+                      <div className="col-span-6 xl:col-span-5 flex flex-col justify-between gap-2 pb-0.5 pl-1">
+                        <ul className="space-y-1.5 rounded-xl bg-[#04144c]/45 backdrop-blur-[2px] border border-sky-300/25 px-2.5 py-2 shadow-[0_4px_18px_rgba(2,10,46,0.38)]">
                           {visibleServices.map((svc) => {
                             const Icon = getIconComponent(svc.iconKey);
                             return (
-                              <li key={svc.id} className="flex items-center gap-2.5 group">
-                                <span className="w-7 h-7 rounded-full bg-gradient-to-br from-[#38bdf8] to-[#1d4ed8] border border-sky-200/70 shadow-[0_0_12px_rgba(56,189,248,0.55)] flex items-center justify-center shrink-0">
+                              <li key={svc.id} className="flex items-center gap-2 group">
+                                <span className="w-6.5 h-6.5 rounded-full bg-gradient-to-br from-[#38bdf8] to-[#1d4ed8] border border-sky-200/80 shadow-[0_0_12px_rgba(56,189,248,0.6)] flex items-center justify-center shrink-0">
                                   <Icon className="w-3.5 h-3.5 text-white" />
                                 </span>
-                                <span className="font-display font-semibold text-[13px] xl:text-[13.5px] text-white leading-tight drop-shadow-[0_1px_4px_rgba(0,0,0,0.5)]">
+                                <span className="font-display font-semibold text-[12.5px] xl:text-[13px] text-white leading-tight drop-shadow-[0_1px_4px_rgba(0,0,0,0.85)]">
                                   {svc.name}
                                 </span>
                               </li>
@@ -454,10 +473,10 @@ export function HeroSection({ content, forceViewport }: HeroSectionProps) {
                         <Icon className="w-4 h-4 text-[#ffd426]" />
                       </span>
                       <div className="min-w-0">
-                        <div className="font-display font-bold text-[13px] xl:text-[14px] text-white leading-tight truncate">
+                        <div className="font-display font-bold text-[12.5px] xl:text-[14px] text-white leading-tight break-words">
                           {item.title}
                         </div>
-                        <div className="text-[11px] xl:text-[11.5px] text-blue-100/80 leading-tight truncate">
+                        <div className="text-[11px] xl:text-[11.5px] text-blue-100/80 leading-tight break-words">
                           {item.description}
                         </div>
                       </div>
@@ -532,36 +551,44 @@ export function HeroSection({ content, forceViewport }: HeroSectionProps) {
           {/* Compact Card 1: Klik Computer Training */}
           {showTraining && (
             <div
-              className="relative rounded-xl overflow-hidden border border-sky-300/45 bg-[#06185b]/85 p-3 shadow-lg"
+              className="relative rounded-2xl overflow-hidden border border-sky-300/55 bg-[#06185b]/90 p-3.5 sm:p-4 shadow-[0_0_22px_-6px_rgba(56,189,248,0.45)] flex flex-col justify-between"
             >
-              {/* Subtle lab image on right half for immediate visual clarity */}
+              {/* Bright lab image on right half controlled by Admin sliders */}
               {banner.training.imageUrl && (
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-y-0 right-0 w-[44%] opacity-45"
+                  className="pointer-events-none absolute inset-y-0 right-0 w-[64%] sm:w-[68%]"
                 >
                   <SafeImage
                     src={banner.training.imageUrl}
                     alt="Computer lab"
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-[center_46%]"
+                    style={{ opacity: trainingImgOpacity }}
                     priority={true}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-r from-[#06185b] via-[#06185b]/65 to-transparent" />
+                  <div
+                    className="absolute inset-0"
+                    style={{
+                      background: `linear-gradient(90deg, #06185b 0%, rgba(6,24,91,${alpha(Math.max(0.28, trainingOverlay * 1.45))}) 32%, rgba(6,24,91,${alpha(trainingOverlay * 0.4)}) 72%, rgba(6,24,91,0.08) 100%)`,
+                    }}
+                  />
                 </div>
               )}
 
-              <div className="relative z-10 space-y-2">
+              <div className="relative z-10 space-y-2.5">
                 <div>
-                  <div className="font-display font-extrabold text-[15px] leading-tight text-white">
+                  <div className="font-display font-extrabold text-[17px] sm:text-[18px] leading-tight text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.75)]">
                     {banner.training.brandHighlight}{' '}
                     <span style={{ color: design.accentColor || '#ffd426' }}>
                       {banner.training.brandRest}
-                    </span>{' '}
-                    <span className="text-[12px] font-semibold text-sky-200">Training</span>
+                    </span>
                   </div>
+                  <p className="text-[11px] sm:text-xs font-semibold text-sky-100/95 leading-snug drop-shadow-[0_1px_4px_rgba(0,0,0,0.85)] mt-0.5 max-w-[85%]">
+                    {banner.training.subtitle}
+                  </p>
                   {banner.training.highlightPill && (
                     <div
-                      className="mt-1 inline-flex px-2.5 py-0.5 rounded font-display font-extrabold text-[10.5px] text-[#07123d]"
+                      className="mt-1.5 inline-flex px-3 py-0.5 rounded-md font-display font-extrabold text-[11px] text-[#07123d] shadow-md"
                       style={{ backgroundColor: design.accentColor || '#ffd426' }}
                     >
                       {banner.training.highlightPill}
@@ -570,39 +597,39 @@ export function HeroSection({ content, forceViewport }: HeroSectionProps) {
                 </div>
 
                 {banner.training.highlights.length > 0 && (
-                  <ul className="grid grid-cols-2 gap-x-2 gap-y-1">
-                    {banner.training.highlights.slice(0, 4).map((item, idx) => (
+                  <ul className="grid grid-cols-1 min-[370px]:grid-cols-2 gap-x-2.5 gap-y-1.5">
+                    {banner.training.highlights.map((item, idx) => (
                       <li
                         key={`${item}-${idx}`}
-                        className="flex items-start gap-1 text-[11px] font-semibold text-white/95 leading-tight"
+                        className="flex items-start gap-1.5 text-[11.5px] font-semibold text-white leading-snug drop-shadow-[0_1px_4px_rgba(0,0,0,0.85)]"
                       >
-                        <CheckCircle2 className="w-3.5 h-3.5 text-[#ffd426] shrink-0 mt-[1px]" />
-                        <span>{item}</span>
+                        <CheckCircle2 className="w-3.5 h-3.5 text-[#ffd426] fill-[#ffd426]/20 shrink-0 mt-[2px]" />
+                        <span className="break-words">{item}</span>
                       </li>
                     ))}
                   </ul>
                 )}
 
-                <div className="flex items-center gap-2 pt-0.5">
+                <div className="flex flex-wrap items-center gap-2 pt-1">
                   <a
                     href={trainingCtaHref}
                     target={trainingCtaExternal ? '_blank' : undefined}
                     rel={trainingCtaExternal ? 'noopener noreferrer' : undefined}
-                    className="flex-1 inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-full font-display font-extrabold text-[12px] text-[#07123d] shadow"
+                    className="flex-1 min-w-[132px] inline-flex items-center justify-center gap-1 min-h-[42px] px-3.5 py-2 rounded-full font-display font-extrabold text-[12.5px] text-[#07123d] shadow-md text-center leading-tight active:scale-[0.98] transition-transform"
                     style={{
                       background: `linear-gradient(180deg, #ffe047 0%, ${design.accentColor || '#ffd426'} 100%)`,
                     }}
                   >
                     <span>{banner.training.primaryCtaLabel}</span>
-                    <ChevronRight className="w-3.5 h-3.5 stroke-[3]" />
+                    <ChevronRight className="w-3.5 h-3.5 stroke-[3] shrink-0" />
                   </a>
                   <button
                     type="button"
                     onClick={() => setVideoOpen(true)}
-                    className="inline-flex items-center justify-center gap-1.5 min-h-[38px] px-3 rounded-full bg-white/12 border border-sky-300/60 text-white font-semibold text-[11.5px] cursor-pointer whitespace-nowrap"
+                    className="flex-1 min-w-[124px] inline-flex items-center justify-center gap-1.5 min-h-[42px] px-3.5 py-2 rounded-full bg-[#06184c]/85 border border-sky-300/70 text-white font-semibold text-[12px] cursor-pointer text-center leading-tight active:scale-[0.98] transition-transform"
                   >
-                    <Play className="w-3 h-3 fill-white" />
-                    <span>Intro Video</span>
+                    <Play className="w-3.5 h-3.5 fill-white shrink-0" />
+                    <span>{banner.training.secondaryCtaLabel || 'Intro Video'}</span>
                   </button>
                 </div>
               </div>
@@ -611,44 +638,54 @@ export function HeroSection({ content, forceViewport }: HeroSectionProps) {
 
           {/* Compact Card 2: Computer Repair, Sales & Service */}
           {showRepair && (
-            <div className="relative rounded-xl overflow-hidden border border-sky-300/45 bg-gradient-to-br from-[#072682] to-[#083fc4] p-3 shadow-lg space-y-2">
-              <div className="flex items-center justify-between gap-2">
-                <div className="min-w-0">
-                  <h2 className="font-display font-extrabold text-[14.5px] leading-tight text-white">
-                    {banner.repair.headingStart}{' '}
-                    <span style={{ color: design.accentColor || '#ffd426' }}>
-                      {banner.repair.headingHighlight}
-                    </span>
-                  </h2>
-                  <p className="text-[10.5px] text-sky-100/90 leading-tight mt-0.5">
-                    {banner.repair.subtitle}
-                  </p>
+            <div className="relative rounded-2xl overflow-hidden border border-sky-300/55 bg-[#072682] p-3.5 sm:p-4 shadow-[0_0_22px_-6px_rgba(56,189,248,0.45)] flex flex-col justify-between space-y-2.5">
+              {/* Bright background hardware image matching Card 1 & Admin sliders */}
+              {banner.repair.imageUrl && (
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0"
+                >
+                  <SafeImage
+                    src={banner.repair.imageUrl}
+                    alt="Repair, PC, Printer & CCTV"
+                    className="w-full h-full object-cover object-center"
+                    style={{ opacity: repairImgOpacity }}
+                    priority={true}
+                  />
+                  <div
+                    className="absolute inset-0"
+                    style={{
+                      background: `linear-gradient(180deg, rgba(6,24,91,${alpha(Math.max(0.28, repairOverlay * 1.45))}) 0%, rgba(6,24,91,${alpha(repairOverlay * 0.45)}) 42%, rgba(6,24,91,${alpha(Math.max(0.32, repairOverlay * 1.35))}) 100%)`,
+                    }}
+                  />
                 </div>
-                {banner.repair.imageUrl && (
-                  <div className="w-[96px] h-[50px] rounded-lg overflow-hidden shrink-0 border border-white/15 bg-[#06185b]">
-                    <SafeImage
-                      src={banner.repair.imageUrl}
-                      alt="Repair, PC, Printer & CCTV"
-                      className="w-full h-full object-cover object-center"
-                      priority={true}
-                    />
-                  </div>
-                )}
+              )}
+
+              <div className="relative z-10 min-w-0 space-y-1">
+                <h2 className="font-display font-extrabold text-[16.5px] sm:text-[17.5px] leading-snug text-white drop-shadow-[0_2px_8px_rgba(2,10,46,0.9)] break-words">
+                  {banner.repair.headingStart}{' '}
+                  <span style={{ color: design.accentColor || '#ffd426' }}>
+                    {banner.repair.headingHighlight}
+                  </span>
+                </h2>
+                <p className="text-[11px] sm:text-xs font-semibold text-sky-100 leading-snug drop-shadow-[0_1px_4px_rgba(2,10,46,0.9)] break-words">
+                  {banner.repair.subtitle}
+                </p>
               </div>
 
               {visibleServices.length > 0 && (
-                <ul className="grid grid-cols-2 gap-1.5">
-                  {visibleServices.slice(0, 6).map((svc) => {
+                <ul className="relative z-10 grid grid-cols-1 min-[420px]:grid-cols-2 gap-1.5 sm:gap-2">
+                  {visibleServices.map((svc) => {
                     const Icon = getIconComponent(svc.iconKey);
                     return (
                       <li
                         key={svc.id}
-                        className="flex items-center gap-1.5 bg-white/10 rounded-lg px-2 py-1.5 min-w-0"
+                        className="flex items-center gap-2 bg-[#051652]/75 backdrop-blur-[2px] border border-sky-200/25 rounded-xl px-2.5 py-2 min-w-0 min-h-[38px]"
                       >
-                        <span className="w-5 h-5 rounded-full bg-sky-500/80 flex items-center justify-center shrink-0">
-                          <Icon className="w-3 h-3 text-white" />
+                        <span className="w-6 h-6 rounded-full bg-gradient-to-br from-[#38bdf8] to-[#1d4ed8] border border-sky-200/60 flex items-center justify-center shrink-0">
+                          <Icon className="w-3.5 h-3.5 text-white" />
                         </span>
-                        <span className="text-[10.5px] font-semibold text-white leading-tight truncate">
+                        <span className="text-[11.5px] sm:text-[12px] font-semibold text-white leading-[1.22] break-words whitespace-normal min-w-0">
                           {svc.name}
                         </span>
                       </li>
@@ -657,39 +694,39 @@ export function HeroSection({ content, forceViewport }: HeroSectionProps) {
                 </ul>
               )}
 
-              <div className="flex items-center gap-2 pt-0.5">
+              <div className="relative z-10 flex flex-wrap items-center gap-2 pt-1">
                 {repairCtaExternal ? (
                   <a
                     href={safeExternalUrl(repairCtaHref, '/service')}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-full font-display font-extrabold text-[12px] text-[#07123d] shadow"
+                    className="flex-1 min-w-[132px] inline-flex items-center justify-center gap-1 min-h-[42px] px-3.5 py-2 rounded-full font-display font-extrabold text-[12.5px] text-[#07123d] shadow-md text-center leading-tight active:scale-[0.98] transition-transform"
                     style={{
                       background: `linear-gradient(180deg, #ffe047 0%, ${design.accentColor || '#ffd426'} 100%)`,
                     }}
                   >
                     <span>{banner.repair.ctaLabel}</span>
-                    <ChevronRight className="w-3.5 h-3.5 stroke-[3]" />
+                    <ChevronRight className="w-3.5 h-3.5 stroke-[3] shrink-0" />
                   </a>
                 ) : (
                   <Link
                     href={repairCtaHref}
-                    className="flex-1 inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-full font-display font-extrabold text-[12px] text-[#07123d] shadow"
+                    className="flex-1 min-w-[132px] inline-flex items-center justify-center gap-1 min-h-[42px] px-3.5 py-2 rounded-full font-display font-extrabold text-[12.5px] text-[#07123d] shadow-md text-center leading-tight active:scale-[0.98] transition-transform"
                     style={{
                       background: `linear-gradient(180deg, #ffe047 0%, ${design.accentColor || '#ffd426'} 100%)`,
                     }}
                   >
                     <span>{banner.repair.ctaLabel}</span>
-                    <ChevronRight className="w-3.5 h-3.5 stroke-[3]" />
+                    <ChevronRight className="w-3.5 h-3.5 stroke-[3] shrink-0" />
                   </Link>
                 )}
                 <a
                   href={repairWhatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white font-bold text-[11.5px] whitespace-nowrap"
+                  className="flex-1 min-w-[112px] inline-flex items-center justify-center gap-1.5 min-h-[42px] px-3.5 py-2 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white font-bold text-[12px] text-center leading-tight active:scale-[0.98] transition-transform"
                 >
-                  <MessageCircle className="w-3.5 h-3.5" />
+                  <MessageCircle className="w-3.5 h-3.5 shrink-0" />
                   <span>Enquire</span>
                 </a>
               </div>
@@ -699,46 +736,46 @@ export function HeroSection({ content, forceViewport }: HeroSectionProps) {
 
         {/* Compact Mobile Quick Action Buttons */}
         {showTrustBar && (banner.trustBar.showWhatsapp || banner.trustBar.showCall) && (
-          <div className="grid grid-cols-2 gap-2">
+          <div className="grid grid-cols-1 min-[340px]:grid-cols-2 gap-2">
             {banner.trustBar.showWhatsapp && (
               <a
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-1.5 min-h-[40px] rounded-xl bg-emerald-500 active:bg-emerald-600 text-white font-display font-bold text-xs shadow"
+                className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3 py-2 rounded-xl bg-emerald-500 active:bg-emerald-600 text-white font-display font-bold text-[12px] leading-tight text-center shadow-md"
               >
                 <MessageCircle className="w-4 h-4 shrink-0" />
-                <span className="truncate">{banner.trustBar.whatsappLabel}</span>
+                <span className="break-words">{banner.trustBar.whatsappLabel}</span>
               </a>
             )}
             {banner.trustBar.showCall && (
               <a
                 href={telUrl}
-                className="inline-flex items-center justify-center gap-1.5 min-h-[40px] rounded-xl font-display font-extrabold text-xs text-[#07123d] shadow"
+                className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3 py-2 rounded-xl font-display font-extrabold text-[12px] leading-tight text-center text-[#07123d] shadow-md"
                 style={{ backgroundColor: design.accentColor || '#ffd426' }}
               >
                 <Phone className="w-4 h-4 shrink-0" />
-                <span className="truncate">{banner.trustBar.callLabel}</span>
+                <span className="break-words">{banner.trustBar.callLabel}</span>
               </a>
             )}
           </div>
         )}
 
-        {/* Compact Trust Strip */}
+        {/* Compact Trust Strip — Zero Truncation */}
         {showTrustBar && visibleTrustItems.length > 0 && (
-          <div className="grid grid-cols-2 gap-1.5 bg-[#06123e]/75 border border-white/15 rounded-xl p-2">
+          <div className="grid grid-cols-1 min-[360px]:grid-cols-2 gap-2 bg-[#06123e]/80 border border-white/15 rounded-xl p-2.5">
             {visibleTrustItems.map((item) => {
               const Icon = getIconComponent(item.iconKey);
               return (
-                <div key={item.id} className="flex items-center gap-1.5 min-w-0">
-                  <span className="w-6 h-6 rounded-full bg-sky-500/25 border border-sky-300/35 flex items-center justify-center shrink-0">
-                    <Icon className="w-3 h-3 text-[#ffd426]" />
+                <div key={item.id} className="flex items-start gap-2 min-w-0">
+                  <span className="w-6.5 h-6.5 rounded-full bg-sky-500/25 border border-sky-300/40 flex items-center justify-center shrink-0 mt-0.5">
+                    <Icon className="w-3.5 h-3.5 text-[#ffd426]" />
                   </span>
                   <div className="min-w-0">
-                    <div className="text-[10.5px] font-bold text-white leading-tight truncate">
+                    <div className="text-[11.5px] font-bold text-white leading-tight break-words">
                       {item.title}
                     </div>
-                    <div className="text-[9.5px] text-blue-100/75 leading-tight truncate">
+                    <div className="text-[10px] text-blue-100/80 leading-tight break-words mt-0.5">
                       {item.description}
                     </div>
                   </div>

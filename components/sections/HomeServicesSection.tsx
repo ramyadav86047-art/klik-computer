@@ -150,12 +150,12 @@ export function HomeServicesSection({ content }: HomeServicesSectionProps) {
                     )}
 
                     {/* Bottom Card Title Overlay */}
-                    <div className="absolute bottom-3 left-5 right-5 flex items-end justify-between gap-2 z-10">
-                      <div>
-                        <div className="text-[11px] font-medium text-cyan-200/95">
+                    <div className="absolute bottom-3 left-4 right-4 sm:left-5 sm:right-5 flex items-end justify-between gap-2 z-10">
+                      <div className="min-w-0">
+                        <div className="text-[11px] font-medium text-cyan-200/95 break-words">
                           {card.subtitle}
                         </div>
-                        <h3 className="font-display font-extrabold text-xl tracking-tight text-white">
+                        <h3 className="font-display font-extrabold text-lg sm:text-xl tracking-tight text-white leading-tight break-words">
                           {card.title}
                         </h3>
                       </div>
@@ -191,18 +191,18 @@ export function HomeServicesSection({ content }: HomeServicesSectionProps) {
                     <div className="pt-3 flex flex-col sm:flex-row gap-2.5">
                       <Link
                         href={targetHref}
-                        className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white text-[#081548] hover:bg-[#ffd426] font-bold text-xs sm:text-sm transition-colors whitespace-nowrap"
+                        className="flex-1 inline-flex items-center justify-center gap-2 min-h-[42px] px-4 py-2.5 rounded-xl bg-white text-[#081548] hover:bg-[#ffd426] font-bold text-xs sm:text-sm transition-colors text-center leading-tight sm:whitespace-nowrap"
                       >
                         <span>{card.viewButtonLabel || 'View Services'}</span>
-                        <ArrowRight className="w-4 h-4" />
+                        <ArrowRight className="w-4 h-4 shrink-0" />
                       </Link>
                       <a
                         href={whatsappUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition-colors klik-shine whitespace-nowrap"
+                        className="flex-1 inline-flex items-center justify-center gap-2 min-h-[42px] px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition-colors klik-shine text-center leading-tight sm:whitespace-nowrap"
                       >
-                        <MessageCircle className="w-4 h-4" />
+                        <MessageCircle className="w-4 h-4 shrink-0" />
                         <span>{card.whatsappButtonLabel || 'WhatsApp Enquiry'}</span>
                       </a>
                     </div>
