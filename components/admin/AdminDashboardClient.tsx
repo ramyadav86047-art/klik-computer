@@ -32,6 +32,7 @@ import {
   RotateCcw,
   Save,
   Search,
+  Share2,
   Shield,
   Sparkles,
   Star,
@@ -56,8 +57,10 @@ import { cloneContent, defaultSiteContent } from '@/lib/default-content';
 import { SafeImage } from '@/components/ui/SafeImage';
 import { AdminAuthGate } from './AdminAuthGate';
 import { AdminHomepageManager } from './AdminHomepageManager';
+import { AdminNavigationManager } from './AdminNavigationManager';
 import { AdminOffersManager } from './AdminOffersManager';
 import { AdminServicesManager } from './AdminServicesManager';
+import { AdminSocialMediaManager } from './AdminSocialMediaManager';
 import {
   ConfirmDialog,
   Field,
@@ -80,6 +83,7 @@ type AdminTab =
   | 'features'
   | 'testimonials'
   | 'contact'
+  | 'socialMedia'
   | 'enquiries'
   | 'footer'
   | 'theme'
@@ -102,6 +106,7 @@ const NAV_TABS: Array<{ id: AdminTab; label: string; icon: React.ComponentType<{
   { id: 'features', label: 'Features', icon: Star },
   { id: 'testimonials', label: 'Testimonials', icon: MessageSquareQuote },
   { id: 'contact', label: 'Contact Info', icon: Phone },
+  { id: 'socialMedia', label: 'Social Media', icon: Share2 },
   { id: 'enquiries', label: 'Enquiries', icon: Inbox },
   { id: 'footer', label: 'Footer', icon: Globe },
   { id: 'theme', label: 'Theme & Motion', icon: Palette },
@@ -729,123 +734,19 @@ export function AdminDashboardClient() {
             />
           )}
 
-          {/* C. NAVIGATION EDITOR */}
+          {/* C. NAVIGATION & PAGE SECTION ORDER MANAGER */}
           {activeTab === 'navigation' && (
-            <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-5">
-              <Field label="Header Right Button Label">
-                <input
-                  className={inputCls}
-                  value={draft.navigation.ctaLabel}
-                  onChange={(e) =>
-                    mutateDraft((d) => ({
-                      ...d,
-                      navigation: { ...d.navigation, ctaLabel: e.target.value },
-                    }))
-                  }
-                />
-              </Field>
-
-              <div className="space-y-2.5">
-                {draft.navigation.items
-                  .slice()
-                  .sort((a, b) => a.order - b.order)
-                  .map((item, idx, arr) => (
-                    <div
-                      key={item.id}
-                      className="flex flex-wrap sm:flex-nowrap items-center gap-3 p-3 rounded-xl border border-slate-200 bg-slate-50"
-                    >
-                      <input
-                        className={`${inputCls} max-w-[200px]`}
-                        value={item.label}
-                        onChange={(e) =>
-                          mutateDraft((d) => ({
-                            ...d,
-                            navigation: {
-                              ...d.navigation,
-                              items: d.navigation.items.map((n) =>
-                                n.id === item.id ? { ...n, label: e.target.value } : n
-                              ),
-                            },
-                          }))
-                        }
-                      />
-                      <input
-                        className={`${inputCls} max-w-[180px] font-mono text-xs`}
-                        value={item.href}
-                        onChange={(e) =>
-                          mutateDraft((d) => ({
-                            ...d,
-                            navigation: {
-                              ...d.navigation,
-                              items: d.navigation.items.map((n) =>
-                                n.id === item.id ? { ...n, href: e.target.value } : n
-                              ),
-                            },
-                          }))
-                        }
-                      />
-                      <div className="flex items-center gap-1 ml-auto">
-                        <button
-                          type="button"
-                          onClick={() =>
-                            mutateDraft((d) => {
-                              const sorted = [...d.navigation.items].sort((a, b) => a.order - b.order);
-                              const reordered = moveArrayItem(sorted, idx, idx - 1).map((n, i) => ({
-                                ...n,
-                                order: i + 1,
-                              }));
-                              return { ...d, navigation: { ...d.navigation, items: reordered } };
-                            })
-                          }
-                          disabled={idx === 0}
-                          className="p-2 rounded-lg bg-white border border-slate-200 disabled:opacity-30 cursor-pointer"
-                        >
-                          <ArrowUp className="w-3.5 h-3.5" />
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() =>
-                            mutateDraft((d) => {
-                              const sorted = [...d.navigation.items].sort((a, b) => a.order - b.order);
-                              const reordered = moveArrayItem(sorted, idx, idx + 1).map((n, i) => ({
-                                ...n,
-                                order: i + 1,
-                              }));
-                              return { ...d, navigation: { ...d.navigation, items: reordered } };
-                            })
-                          }
-                          disabled={idx === arr.length - 1}
-                          className="p-2 rounded-lg bg-white border border-slate-200 disabled:opacity-30 cursor-pointer"
-                        >
-                          <ArrowDown className="w-3.5 h-3.5" />
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() =>
-                            mutateDraft((d) => ({
-                              ...d,
-                              navigation: {
-                                ...d.navigation,
-                                items: d.navigation.items.map((n) =>
-                                  n.id === item.id ? { ...n, visible: !n.visible } : n
-                                ),
-                              },
-                            }))
-                          }
-                          className={`p-2 rounded-lg border cursor-pointer ${
-                            item.visible
-                              ? 'bg-emerald-50 border-emerald-200 text-emerald-700'
-                              : 'bg-slate-200 border-slate-300 text-slate-600'
-                          }`}
-                          aria-label={item.visible ? 'Hide nav link' : 'Show nav link'}
-                        >
-                          {item.visible ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5" />}
-                        </button>
-                      </div>
-                    </div>
-                  ))}
-              </div>
-            </div>
+            <AdminNavigationManager
+              draft={draft}
+              published={published}
+              hasUnsaved={hasUnsaved}
+              saving={saving}
+              publishing={publishing}
+              mutateDraft={mutateDraft}
+              onSaveDraft={handleSaveDraft}
+              onPublishLive={handlePublishLive}
+              onNotify={notify}
+            />
           )}
 
           {/* D. COURSE MANAGER */}
@@ -1917,7 +1818,24 @@ export function AdminDashboardClient() {
                 }
                 onNotify={notify}
               />
+
+              <div className="pt-4 border-t border-slate-200">
+                <AdminSocialMediaManager
+                  draft={draft}
+                  mutateDraft={mutateDraft}
+                  onNotify={notify}
+                />
+              </div>
             </div>
+          )}
+
+          {/* DEDICATED SOCIAL MEDIA & FOLLOW US MANAGER */}
+          {activeTab === 'socialMedia' && (
+            <AdminSocialMediaManager
+              draft={draft}
+              mutateDraft={mutateDraft}
+              onNotify={notify}
+            />
           )}
 
           {/* ENQUIRIES INBOX */}

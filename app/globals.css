@@ -40,7 +40,24 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 72px;
   overflow-x: clip;
+}
+
+@media (min-width: 768px) {
+  html {
+    scroll-padding-top: 116px;
+  }
+}
+
+.klik-section-anchor {
+  scroll-margin-top: 72px;
+}
+
+@media (min-width: 768px) {
+  .klik-section-anchor {
+    scroll-margin-top: 116px;
+  }
 }
 
 body {

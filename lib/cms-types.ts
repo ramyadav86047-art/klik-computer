@@ -267,6 +267,29 @@ export interface TestimonialItem {
   order: number;
 }
 
+export type SocialPlatformKey =
+  | 'youtube'
+  | 'instagram'
+  | 'google_maps'
+  | 'facebook'
+  | 'whatsapp'
+  | 'twitter'
+  | 'linkedin'
+  | 'telegram'
+  | 'website'
+  | 'custom';
+
+export interface SocialLinkItem {
+  id: string;
+  platform: SocialPlatformKey;
+  label: string;
+  url: string;
+  logoUrl?: string;
+  bgColor?: string;
+  visible: boolean;
+  order: number;
+}
+
 export interface ContactContent {
   instituteName: string;
   subtitle: string;
@@ -283,10 +306,12 @@ export interface ContactContent {
   logoUrl: string;
   socials: {
     youtube: string;
+    instagram?: string;
     facebook: string;
     whatsapp: string;
     google: string;
   };
+  socialLinks: SocialLinkItem[];
 }
 
 export interface FooterContent {

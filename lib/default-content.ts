@@ -1033,6 +1033,32 @@ export const defaultSiteContent: SiteContent = {
       'Have a question about courses, computer repair, product availability, or our current offer? Send an enquiry or message us directly on WhatsApp.',
     logoUrl: siteConfig.logoUrl,
     socials: { ...siteConfig.socials },
+    socialLinks: [
+      {
+        id: 'soc-youtube',
+        platform: 'youtube',
+        label: 'YouTube',
+        url: siteConfig.socials.youtube,
+        visible: true,
+        order: 1,
+      },
+      {
+        id: 'soc-instagram',
+        platform: 'instagram',
+        label: 'Instagram',
+        url: siteConfig.socials.instagram,
+        visible: true,
+        order: 2,
+      },
+      {
+        id: 'soc-maps',
+        platform: 'google_maps',
+        label: 'Google Maps',
+        url: siteConfig.googleMapsUrl,
+        visible: true,
+        order: 3,
+      },
+    ],
   },
   footer: {
     tagline:

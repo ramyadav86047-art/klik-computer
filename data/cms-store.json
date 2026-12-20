@@ -1,0 +1,3805 @@
+{
+  "draft": {
+    "version": 1,
+    "updatedAt": "2026-12-20T06:04:07.407Z",
+    "publishedAt": "2026-12-20T06:04:07.407Z",
+    "navigation": {
+      "ctaLabel": "Enroll Now",
+      "items": [
+        {
+          "id": "nav-home",
+          "label": "Home",
+          "href": "#home-hero",
+          "visible": true,
+          "order": 1
+        },
+        {
+          "id": "nav-courses",
+          "label": "Courses",
+          "href": "#courses",
+          "visible": true,
+          "order": 2,
+          "hasDropdown": true
+        },
+        {
+          "id": "nav-service",
+          "label": "Service",
+          "href": "/service",
+          "visible": true,
+          "order": 3
+        },
+        {
+          "id": "nav-about",
+          "label": "About Us",
+          "href": "#about",
+          "visible": true,
+          "order": 4
+        },
+        {
+          "id": "nav-gallery",
+          "label": "Gallery",
+          "href": "#gallery",
+          "visible": true,
+          "order": 5
+        },
+        {
+          "id": "nav-offers",
+          "label": "Offers",
+          "href": "#offers",
+          "visible": true,
+          "order": 6
+        },
+        {
+          "id": "nav-contact",
+          "label": "Contact Us",
+          "href": "#contact",
+          "visible": true,
+          "order": 7
+        }
+      ]
+    },
+    "hero": {
+      "visible": true,
+      "brandHighlight": "Klik",
+      "brandRest": "Computer",
+      "headlineStart": "Build Your",
+      "headlineHighlight1": "Skills,",
+      "headlineMiddle": "Brighten Your",
+      "headlineHighlight2": "Future",
+      "subtitle": "Computer Training, Repair, Sales & Service | Practical Learning | Expert Support",
+      "primaryCtaLabel": "Join Now",
+      "secondaryCtaLabel": "Watch Intro Video",
+      "introVideoUrl": "",
+      "heroImageUrl": "/images/ref-training-lab.webp",
+      "highlights": [
+        "Basic to Advanced Courses",
+        "Expert Faculty",
+        "Practical Learning",
+        "Job Assistance"
+      ]
+    },
+    "heroBanner": {
+      "training": {
+        "visible": true,
+        "brandHighlight": "Klik",
+        "brandRest": "Computer",
+        "subtitle": "Professional Computer Training Institute",
+        "highlightPill": "Learn • Practice • Grow",
+        "description": "Practical lab-based training from basics to career-ready IT, CAD/CAM, accounting, and coding skills.",
+        "imageUrl": "/images/ref-training-lab.webp",
+        "highlights": [
+          "Basic to Advanced Courses",
+          "Expert Faculty",
+          "Practical Learning",
+          "Job Assistance"
+        ],
+        "primaryCtaLabel": "Join Now",
+        "primaryCtaLink": "",
+        "secondaryCtaLabel": "Watch Intro Video",
+        "introVideoUrl": ""
+      },
+      "repair": {
+        "visible": true,
+        "headingStart": "Computer Repair,",
+        "headingHighlight": "Sales & Service",
+        "subtitle": "Complete IT Solutions Under One Roof",
+        "description": "Fast diagnostics, genuine hardware, printers, CCTV cameras, networking, and computer accessories.",
+        "imageUrl": "/images/ref-it-hardware.webp",
+        "ctaLabel": "View Services",
+        "ctaLink": "/service",
+        "whatsappMessage": "Hello Klik Computer, I would like to enquire about Computer Repair, Sales & Service.",
+        "items": [
+          {
+            "id": "hs-repair",
+            "name": "Laptop & Desktop Repair",
+            "description": "Fast diagnostics, screen/keyboard fixes, OS setup, and SSD/RAM upgrades.",
+            "iconKey": "Monitor",
+            "visible": true,
+            "order": 1
+          },
+          {
+            "id": "hs-sales",
+            "name": "Computer Sales",
+            "description": "New & assembled desktops, business laptops, and custom PC builds.",
+            "iconKey": "ShoppingCart",
+            "visible": true,
+            "order": 2
+          },
+          {
+            "id": "hs-cctv",
+            "name": "CCTV Installation",
+            "description": "HD dome & bullet cameras, DVR/NVR setup, and mobile remote viewing.",
+            "iconKey": "Cctv",
+            "visible": true,
+            "order": 3
+          },
+          {
+            "id": "hs-networking",
+            "name": "Networking Setup",
+            "description": "LAN cabling, Wi-Fi routers, switches, and office network sharing.",
+            "iconKey": "Wifi",
+            "visible": true,
+            "order": 4
+          },
+          {
+            "id": "hs-printer",
+            "name": "Printer Services",
+            "description": "Inkjet & laser printer repair, wireless setup, and cartridge support.",
+            "iconKey": "Printer",
+            "visible": true,
+            "order": 5
+          },
+          {
+            "id": "hs-accessories",
+            "name": "Computer Accessories",
+            "description": "Keyboards, mice, headsets, webcams, USB hubs, and genuine cables.",
+            "iconKey": "Headphones",
+            "visible": true,
+            "order": 6
+          }
+        ]
+      },
+      "trustBar": {
+        "visible": true,
+        "items": [
+          {
+            "id": "tb-training",
+            "title": "Expert Training",
+            "description": "Industry Focused Courses",
+            "iconKey": "GraduationCap",
+            "visible": true,
+            "order": 1
+          },
+          {
+            "id": "tb-service",
+            "title": "Professional Service",
+            "description": "Repair & Support",
+            "iconKey": "Wrench",
+            "visible": true,
+            "order": 2
+          },
+          {
+            "id": "tb-trusted",
+            "title": "Trusted Institute",
+            "description": "Quality You Can Trust",
+            "iconKey": "ShieldCheck",
+            "visible": true,
+            "order": 3
+          },
+          {
+            "id": "tb-support",
+            "title": "Support",
+            "description": "Always Here for You",
+            "iconKey": "Headphones",
+            "visible": true,
+            "order": 4
+          }
+        ],
+        "whatsappLabel": "Chat on WhatsApp",
+        "showWhatsapp": true,
+        "callLabel": "Call Now",
+        "showCall": true
+      },
+      "design": {
+        "textColor": "#ffffff",
+        "accentColor": "#ffd426",
+        "bgColorStart": "#04124a",
+        "bgColorEnd": "#0b45d4",
+        "gradientPreset": "cyber-blue",
+        "frameStyle": "neon-glow",
+        "borderColor": "#38bdf8",
+        "fontSizeScale": "normal",
+        "textAlign": "left",
+        "sectionSpacing": "normal",
+        "headerStyle": "solid-white"
+      }
+    },
+    "coursesSection": {
+      "title": "Our Computer Courses",
+      "subtitle": "Choose from foundational office skills, accounting, CAD/CAM design, programming, hardware, and career-focused training.",
+      "visible": true
+    },
+    "courses": [
+      {
+        "id": "course-basic-computer",
+        "name": "Basic Computer",
+        "shortLabel": "Basic Computer",
+        "category": "Basic Courses",
+        "description": "Build complete confidence with computer fundamentals, operating systems, file management, internet usage, and everyday digital tasks.",
+        "syllabus": [
+          "Computer Fundamentals & Hardware Overview",
+          "Windows OS, Files & Folders Management",
+          "Microsoft Word, Excel & PowerPoint Essentials",
+          "Internet Browsing, Email & Online Safety"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Monitor",
+        "gradientFrom": "#0ea5e9",
+        "gradientTo": "#1d4ed8",
+        "enabled": true,
+        "order": 1,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-office-automation",
+        "name": "Office Automation",
+        "shortLabel": "Office Automation",
+        "category": "Basic Courses",
+        "description": "Master everyday office productivity software for administrative, corporate, and business documentation workflows.",
+        "syllabus": [
+          "Professional Documents & Formatting in MS Word",
+          "Formulas, Charts & Data Tables in MS Excel",
+          "Business Presentations in MS PowerPoint",
+          "Email Management, Printing & Cloud Basics"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "FileSpreadsheet",
+        "gradientFrom": "#2563eb",
+        "gradientTo": "#1e3a8a",
+        "enabled": true,
+        "order": 2,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-tally-gst",
+        "name": "Tally Accounts and GST",
+        "shortLabel": "Tally",
+        "subLabel": "(Accounts & GST)",
+        "category": "Basic Courses",
+        "description": "Practical computerized accounting training covering vouchers, ledger creation, inventory, taxation, and GST workflows.",
+        "syllabus": [
+          "Accounting Fundamentals & Company Creation",
+          "Ledgers, Vouchers & Day Book Entries",
+          "GST Configuration, Invoicing & Returns Overview",
+          "Financial Reports, Balance Sheet & Inventory"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Calculator",
+        "gradientFrom": "#65a30d",
+        "gradientTo": "#15803d",
+        "enabled": true,
+        "order": 3,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-tally-prime",
+        "name": "Tally Prime",
+        "shortLabel": "Tally Prime",
+        "category": "Basic Courses",
+        "description": "Hands-on training with Tally Prime interface, billing, inventory management, payroll basics, and business reporting.",
+        "syllabus": [
+          "Tally Prime Navigation & Go To Workflows",
+          "Purchase, Sales, Receipt & Payment Entries",
+          "Inventory Management & Stock Summary",
+          "TDS, GST Basics & Data Backup / Restore"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "ReceiptIndianRupee",
+        "gradientFrom": "#16a34a",
+        "gradientTo": "#14532d",
+        "enabled": true,
+        "order": 4,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-dtp",
+        "name": "DTP",
+        "shortLabel": "DTP",
+        "subLabel": "(Design & Publishing)",
+        "category": "Basic Courses",
+        "description": "Desktop publishing skills for creating brochures, visiting cards, banners, books, flyers, and print-ready layouts.",
+        "syllabus": [
+          "Page Layout & Print Typography Fundamentals",
+          "CorelDRAW Vector Graphics & Poster Design",
+          "Photoshop Image Editing & Retouching",
+          "Color Profiles, Bleed Setup & Print Export"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "PenTool",
+        "gradientFrom": "#f97316",
+        "gradientTo": "#c2410c",
+        "enabled": true,
+        "order": 5,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-graphic-design",
+        "name": "Graphic Design",
+        "shortLabel": "Graphic Design",
+        "category": "Basic Courses",
+        "description": "Creative visual communication for social media posts, branding assets, banners, and marketing creatives.",
+        "syllabus": [
+          "Design Principles, Grid Systems & Color Harmony",
+          "Logo Concepts, Flyers & Social Media Creatives",
+          "Photo Manipulation & Composition",
+          "Portfolio Project & File Delivery Formats"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Palette",
+        "gradientFrom": "#ec4899",
+        "gradientTo": "#be185d",
+        "enabled": true,
+        "order": 6,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-english-typing",
+        "name": "English Typing",
+        "shortLabel": "English Typing",
+        "category": "Basic Courses",
+        "description": "Structured touch-typing practice focused on accuracy, finger placement, rhythm, and steady speed improvement.",
+        "syllabus": [
+          "Home Row & Proper Finger Positioning",
+          "Alphabet, Numeric & Symbol Drills",
+          "Accuracy-First Passage Practice",
+          "Timed Typing Practice Tests"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Keyboard",
+        "gradientFrom": "#0284c7",
+        "gradientTo": "#0c4a6e",
+        "enabled": true,
+        "order": 7,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-hindi-typing",
+        "name": "Hindi Typing",
+        "shortLabel": "Hindi Typing",
+        "category": "Basic Courses",
+        "description": "Practical Hindi keyboard training designed for documentation, office correspondence, and typing readiness.",
+        "syllabus": [
+          "Hindi Keyboard Layout Familiarization",
+          "Consonants, Matras & Joint Character Practice",
+          "Document Formatting in Hindi",
+          "Speed & Accuracy Practice Exercises"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Type",
+        "gradientFrom": "#ea580c",
+        "gradientTo": "#7c2d12",
+        "enabled": true,
+        "order": 8,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-autocad",
+        "name": "AutoCAD 2D & 3D",
+        "shortLabel": "AutoCAD",
+        "subLabel": "(2D & 3D)",
+        "category": "Design & Manufacturing",
+        "description": "Industry-oriented drafting and 3D modeling using AutoCAD for mechanical, civil, and architectural drawing workflows.",
+        "syllabus": [
+          "2D Drafting, Layers, Blocks & Annotations",
+          "Precision Dimensioning & Orthographic Views",
+          "3D Solid Modeling & Editing Commands",
+          "Layout Setup, Plotting & Drawing Export"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Compass",
+        "gradientFrom": "#6366f1",
+        "gradientTo": "#4338ca",
+        "enabled": true,
+        "order": 9,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-powermill",
+        "name": "PowerMILL",
+        "shortLabel": "PowerMILL",
+        "subLabel": "(2D & 3D)",
+        "category": "Design & Manufacturing",
+        "description": "Practical CAM programming concepts for CNC toolpath generation, roughing, finishing, and machining verification.",
+        "syllabus": [
+          "Workplanes, Boundaries & Stock Setup",
+          "2D & 3D Roughing and Finishing Strategies",
+          "Tool Selection, Feeds & Speeds Basics",
+          "Simulation & NC Program Post-Processing"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Cog",
+        "gradientFrom": "#f59e0b",
+        "gradientTo": "#ea580c",
+        "enabled": true,
+        "order": 10,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-powershape",
+        "name": "PowerSHAPE",
+        "shortLabel": "PowerSHAPE",
+        "subLabel": "(2D & 3D)",
+        "category": "Design & Manufacturing",
+        "description": "Focused surface and solid modeling for preparing manufacturing geometry, repairing CAD data, and tool design.",
+        "syllabus": [
+          "Wireframe, Surface & Solid Modeling Tools",
+          "Model Repair & Geometry Cleanup",
+          "Electrode & Cavity Design Concepts",
+          "Exporting Models for CAM Machining"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Box",
+        "gradientFrom": "#84cc16",
+        "gradientTo": "#0d9488",
+        "enabled": true,
+        "order": 11,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-solidworks",
+        "name": "SolidWorks",
+        "shortLabel": "SolidWorks",
+        "subLabel": "(2D & 3D)",
+        "category": "Design & Manufacturing",
+        "description": "Parametric 3D mechanical design covering sketching, part modeling, assemblies, and detailed engineering drawings.",
+        "syllabus": [
+          "Parametric Sketching & Constraints",
+          "Part Modeling Features & Design Intent",
+          "Assembly Mating & Interference Checking",
+          "Detailed 2D Production Drawings"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Layers",
+        "gradientFrom": "#1d4ed8",
+        "gradientTo": "#172554",
+        "enabled": true,
+        "order": 12,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-ug-nx",
+        "name": "UG NX",
+        "shortLabel": "UG (NX)",
+        "subLabel": "(2D & 3D)",
+        "category": "Design & Manufacturing",
+        "description": "Hands-on CAD/CAM training with Siemens NX modeling, assemblies, drafting, and manufacturing fundamentals.",
+        "syllabus": [
+          "NX Interface & Sketcher Fundamentals",
+          "Synchronous & Parametric Modeling",
+          "Assemblies & Drafting Sheets",
+          "Surface & Mould Basics Overview"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Cuboid",
+        "gradientFrom": "#db2777",
+        "gradientTo": "#831843",
+        "enabled": true,
+        "order": 13,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-moulding-design",
+        "name": "2D & 3D Moulding Design",
+        "shortLabel": "Moulding Design",
+        "subLabel": "(2D & 3D)",
+        "category": "Design & Manufacturing",
+        "description": "Specialized training in core-cavity separation, parting lines, mould base planning, and 2D/3D tooling workflows.",
+        "syllabus": [
+          "Plastic Component Study & Draft Analysis",
+          "Parting Line & Core-Cavity Extraction",
+          "Feed System, Ejection & Cooling Basics",
+          "2D Assembly Drawing & Tooling Documentation"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Shapes",
+        "gradientFrom": "#7c3aed",
+        "gradientTo": "#4c1d95",
+        "enabled": true,
+        "order": 14,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-web-design",
+        "name": "Web Design & C / C++ Foundation",
+        "shortLabel": "Web Design",
+        "category": "Advanced Programming",
+        "description": "Learn modern responsive web page structure, styling, and practical layout fundamentals.",
+        "syllabus": [
+          "HTML5 Semantic Structure & Forms",
+          "CSS3 Layouts, Flexbox & Responsive Design",
+          "Basic JavaScript Interactivity",
+          "Hosting & Website Publishing Workflow"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Code2",
+        "gradientFrom": "#2563eb",
+        "gradientTo": "#312e81",
+        "enabled": true,
+        "order": 15,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-c",
+        "name": "C Programming",
+        "shortLabel": "C",
+        "category": "Advanced Programming",
+        "description": "Build a strong programming foundation with logic building, loops, functions, arrays, and pointers in C.",
+        "syllabus": [
+          "Data Types, Operators & Control Statements",
+          "Loops, Arrays & String Handling",
+          "Functions, Recursion & Structures",
+          "Pointers & File Operations"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Terminal",
+        "gradientFrom": "#0369a1",
+        "gradientTo": "#1e3a8a",
+        "enabled": true,
+        "order": 16,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-cpp",
+        "name": "C++ Programming",
+        "shortLabel": "C++",
+        "category": "Advanced Programming",
+        "description": "Learn Object-Oriented Programming concepts, classes, inheritance, polymorphism, and structured software logic.",
+        "syllabus": [
+          "C++ Syntax & Object-Oriented Thinking",
+          "Classes, Objects, Constructors & Destructors",
+          "Inheritance, Polymorphism & Encapsulation",
+          "Templates, Exception Handling & File I/O"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Braces",
+        "gradientFrom": "#4f46e5",
+        "gradientTo": "#1e1b4b",
+        "enabled": true,
+        "order": 17,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-java",
+        "name": "Java",
+        "shortLabel": "Java",
+        "category": "Advanced Programming",
+        "description": "Master core Java programming, object-oriented design, collections, exception handling, and practical coding exercises.",
+        "syllabus": [
+          "JVM Architecture & Core Syntax",
+          "OOP Concepts, Interfaces & Packages",
+          "Exception Handling & Collections Framework",
+          "Multithreading & JDBC Database Connectivity"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Coffee",
+        "gradientFrom": "#d97706",
+        "gradientTo": "#9a3412",
+        "enabled": true,
+        "order": 18,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-oracle",
+        "name": "Oracle",
+        "shortLabel": "Oracle",
+        "category": "Advanced Programming",
+        "description": "Relational database design, SQL querying, constraints, joins, views, and PL/SQL fundamentals with Oracle.",
+        "syllabus": [
+          "RDBMS Concepts & Table Design",
+          "DDL, DML, DQL Queries & Joins",
+          "Subqueries, Views, Sequences & Indexes",
+          "PL/SQL Blocks, Triggers & Procedures"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Database",
+        "gradientFrom": "#dc2626",
+        "gradientTo": "#7f1d1d",
+        "enabled": true,
+        "order": 19,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-dotnet",
+        "name": ".NET",
+        "shortLabel": ".NET",
+        "category": "Advanced Programming",
+        "description": "Develop desktop and web application foundations using the Microsoft .NET platform and structured coding practices.",
+        "syllabus": [
+          ".NET Architecture & Visual Studio IDE",
+          "Language Fundamentals & OOP Implementation",
+          "Form Controls, Events & Validation",
+          "Database Connectivity & Mini Project"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Cpu",
+        "gradientFrom": "#7c3aed",
+        "gradientTo": "#3b0764",
+        "enabled": true,
+        "order": 20,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-vbnet",
+        "name": "VB.NET",
+        "shortLabel": "VB.NET",
+        "category": "Advanced Programming",
+        "description": "Build practical Windows desktop applications using Visual Basic .NET forms, logic, and database integration.",
+        "syllabus": [
+          "VB.NET IDE, Controls & Event Handling",
+          "Variables, Loops, Procedures & Modules",
+          "ADO.NET Database Connection Basics",
+          "Building & Packaging a Desktop Utility"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "AppWindow",
+        "gradientFrom": "#5b21b6",
+        "gradientTo": "#1e1b4b",
+        "enabled": true,
+        "order": 21,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-sql-server",
+        "name": "SQL Server",
+        "shortLabel": "SQL Server",
+        "category": "Advanced Programming",
+        "description": "Hands-on Microsoft SQL Server administration basics, T-SQL queries, normalization, and stored procedures.",
+        "syllabus": [
+          "Database Creation & Schema Normalization",
+          "SELECT, JOIN, GROUP BY & Aggregate Queries",
+          "Stored Procedures, Functions & Views",
+          "Backup, Restore & Basic Indexing"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Server",
+        "gradientFrom": "#0f766e",
+        "gradientTo": "#134e4a",
+        "enabled": true,
+        "order": 22,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-hardware",
+        "name": "Computer Hardware",
+        "shortLabel": "Computer Hardware",
+        "category": "Other Courses",
+        "description": "Learn PC assembly, component identification, operating system installation, diagnostics, and routine troubleshooting.",
+        "syllabus": [
+          "Motherboard, CPU, RAM & Storage Components",
+          "Desktop PC Assembling & BIOS Setup",
+          "OS Installation, Drivers & Software Setup",
+          "Troubleshooting, Maintenance & Safety"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Wrench",
+        "gradientFrom": "#10b981",
+        "gradientTo": "#047857",
+        "enabled": true,
+        "order": 23,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-networking",
+        "name": "Computer Networking",
+        "shortLabel": "Networking",
+        "category": "Other Courses",
+        "description": "Understand LAN/WAN fundamentals, cabling, IP addressing, router setup, sharing, and basic network troubleshooting.",
+        "syllabus": [
+          "Network Topologies, Devices & Cabling",
+          "IP Addressing, Subnetting & DHCP Basics",
+          "File, Printer Sharing & Wi-Fi Router Setup",
+          "Connectivity Diagnostics & Security Basics"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Network",
+        "gradientFrom": "#0891b2",
+        "gradientTo": "#155e75",
+        "enabled": true,
+        "order": 24,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-english-speaking",
+        "name": "English Speaking",
+        "shortLabel": "English Speaking",
+        "category": "Other Courses",
+        "description": "Improve everyday spoken English, workplace communication, confidence, vocabulary, and interview readiness.",
+        "syllabus": [
+          "Grammar Foundations & Sentence Building",
+          "Daily Conversation & Vocabulary Practice",
+          "Pronunciation, Listening & Confidence Building",
+          "Interview Preparation & Email Etiquette"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "MessageSquare",
+        "gradientFrom": "#9333ea",
+        "gradientTo": "#581c87",
+        "enabled": true,
+        "order": 25,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-computer-accounting",
+        "name": "Computer Accounting",
+        "shortLabel": "Computer Accounting",
+        "category": "Other Courses",
+        "description": "Combine accounting fundamentals with practical computer tools for billing, ledger handling, and office accounts.",
+        "syllabus": [
+          "Double-Entry Accounting Principles",
+          "Spreadsheet Accounting & Formulas",
+          "Computerized Voucher & Invoice Handling",
+          "Monthly Statements & Financial Summaries"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Landmark",
+        "gradientFrom": "#0d9488",
+        "gradientTo": "#0f172a",
+        "enabled": true,
+        "order": 26,
+        "featuredOnHome": false
+      }
+    ],
+    "services": {
+      "homeSectionVisible": true,
+      "homeSectionEyebrow": "Complete IT Solutions Under One Roof",
+      "homeSectionTitle": "Computer Repair, Sales & Service",
+      "homeSectionSubtitle": "Same-day diagnostics, genuine hardware upgrades, desktop & laptop sales, printers, CCTV security, and reliable on-site support in Nallasopara East.",
+      "homeCards": [
+        {
+          "id": "home-card-repair",
+          "title": "COMPUTER REPAIR",
+          "subtitle": "Diagnostics & Chip-to-Software Fixes",
+          "description": "Fast, reliable desktop and laptop repairs covering hardware faults, OS installation, virus removal, SSD/RAM upgrades, and safe data recovery.",
+          "items": [
+            "Desktop Repair",
+            "Laptop Repair",
+            "Hardware Repair",
+            "Software Installation",
+            "Windows Installation",
+            "Virus and Troubleshooting",
+            "RAM, SSD and HDD Upgrade",
+            "Data Backup and Recovery"
+          ],
+          "iconKey": "Wrench",
+          "accentFrom": "#1d4ed8",
+          "accentTo": "#06b6d4",
+          "viewButtonLabel": "View Services",
+          "targetCategoryId": "cat-laptop-desktop",
+          "whatsappButtonLabel": "WhatsApp Enquiry",
+          "whatsappMessage": "Hello Klik Computer, I want to enquire about Computer & Laptop Repair services.",
+          "enabled": true,
+          "order": 1
+        },
+        {
+          "id": "home-card-sales",
+          "title": "COMPUTER SALES",
+          "subtitle": "Systems, Components & Accessories",
+          "description": "New and refurbished desktops, laptops, computer components, printers, monitors, and everyday accessories. Enquire for current stock and pricing.",
+          "items": [
+            "Desktop Computers",
+            "Laptops",
+            "Refurbished Computers",
+            "Computer Components",
+            "Printers",
+            "Computer Accessories"
+          ],
+          "iconKey": "ShoppingBag",
+          "accentFrom": "#4f46e5",
+          "accentTo": "#7c3aed",
+          "viewButtonLabel": "View Services",
+          "targetCategoryId": "cat-components",
+          "whatsappButtonLabel": "WhatsApp Enquiry",
+          "whatsappMessage": "Hello Klik Computer, I want to enquire about Computer Sales and product availability.",
+          "enabled": true,
+          "order": 2
+        },
+        {
+          "id": "home-card-service",
+          "title": "COMPUTER SERVICE",
+          "subtitle": "On-Site Support, CCTV & Networking",
+          "description": "Complete home and office IT support including same-day on-site visits, CCTV setup, LAN & Wi-Fi networking, printer service, and annual maintenance.",
+          "items": [
+            "On-site Computer Service",
+            "CCTV Installation and Service",
+            "Networking Setup",
+            "Printer Service",
+            "Router and Wi-Fi Setup",
+            "Annual Maintenance Support"
+          ],
+          "iconKey": "ShieldCheck",
+          "accentFrom": "#0891b2",
+          "accentTo": "#2563eb",
+          "viewButtonLabel": "View Services",
+          "targetCategoryId": "cat-cctv",
+          "whatsappButtonLabel": "WhatsApp Enquiry",
+          "whatsappMessage": "Hello Klik Computer, I want to enquire about On-Site Computer Service, CCTV, or Networking setup.",
+          "enabled": true,
+          "order": 3
+        }
+      ],
+      "pageHeroTitle": "Computer Repair, Sales & Service",
+      "pageHeroSubtitle": "Complete IT Solutions Under One Roof",
+      "pageHeroDescription": "From laptop and desktop repairs to printer support, CCTV security systems, networking, accessories, and computer components — Klik Computer delivers dependable local service with transparent guidance.",
+      "pageHeroBannerImage": "/images/services-banner-ref.jpg",
+      "pageHeroBadgeText": "Same Day On-Site Service Available",
+      "categoriesSectionTitle": "Our Service & Product Categories",
+      "categoriesSectionSubtitle": "Browse our complete range of IT repair services, installation support, and technology hardware. For product items, please enquire for current availability.",
+      "categories": [
+        {
+          "id": "cat-laptop-desktop",
+          "code": "A",
+          "title": "Laptop & Desktop Services",
+          "subtitle": "Repair, Assembly, Upgrades & OS Setup",
+          "description": "Expert hardware troubleshooting, custom PC assembly, performance upgrades, operating system installation, virus cleanup, and data backup solutions.",
+          "iconKey": "Laptop",
+          "accentColor": "#1d4ed8",
+          "enabled": true,
+          "order": 1,
+          "items": [
+            {
+              "id": "srv-laptop-repair",
+              "name": "Laptop Repair",
+              "description": "Diagnostics and repair for display, keyboard, battery, charging, hinge, and overheating issues.",
+              "kind": "service",
+              "iconKey": "Laptop",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Laptop Repair.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "srv-desktop-repair",
+              "name": "Desktop Repair",
+              "description": "Complete desktop PC troubleshooting for power, boot, display, beep errors, and slow performance.",
+              "kind": "service",
+              "iconKey": "Monitor",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Desktop Repair.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "srv-pc-assembly",
+              "name": "Computer Assembly",
+              "description": "Custom desktop PC builds tailored for office work, accounting, CAD/CAM design, and everyday use.",
+              "kind": "service",
+              "iconKey": "Cpu",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Computer Assembly.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "srv-mobo-troubleshooting",
+              "name": "Motherboard Troubleshooting",
+              "description": "Fault finding for no-display, short-circuit, port failures, and BIOS configuration problems.",
+              "kind": "service",
+              "iconKey": "Settings",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Motherboard Troubleshooting.",
+              "enabled": true,
+              "order": 4
+            },
+            {
+              "id": "srv-hardware-upgrades",
+              "name": "Hardware Upgrades",
+              "description": "System performance evaluation and component upgrades to extend the life of existing PCs and laptops.",
+              "kind": "service",
+              "iconKey": "Zap",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Hardware Upgrades.",
+              "enabled": true,
+              "order": 5
+            },
+            {
+              "id": "srv-ram-upgrade",
+              "name": "RAM Upgrade",
+              "description": "Compatible memory expansion for smoother multitasking, accounting software, and design tools.",
+              "kind": "service",
+              "iconKey": "MemoryStick",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about RAM Upgrade.",
+              "enabled": true,
+              "order": 6
+            },
+            {
+              "id": "srv-ssd-hdd-install",
+              "name": "SSD/HDD Installation",
+              "description": "Fast SSD boot upgrades and extra HDD storage installation with optional OS cloning and setup.",
+              "kind": "service",
+              "iconKey": "HardDrive",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about SSD/HDD Installation.",
+              "enabled": true,
+              "order": 7
+            },
+            {
+              "id": "srv-windows-install",
+              "name": "Windows Installation",
+              "description": "Clean Windows setup with proper partitioning, drivers, essential updates, and security settings.",
+              "kind": "service",
+              "iconKey": "AppWindow",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Windows Installation.",
+              "enabled": true,
+              "order": 8
+            },
+            {
+              "id": "srv-software-install",
+              "name": "Software Installation",
+              "description": "Installation and configuration of office tools, accounting apps, antivirus, and utility software.",
+              "kind": "service",
+              "iconKey": "Layers",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Software Installation.",
+              "enabled": true,
+              "order": 9
+            },
+            {
+              "id": "srv-virus-removal",
+              "name": "Virus Removal",
+              "description": "Malware, adware, and popup removal along with browser cleanup and antivirus protection guidance.",
+              "kind": "service",
+              "iconKey": "ShieldCheck",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Virus Removal.",
+              "enabled": true,
+              "order": 10
+            },
+            {
+              "id": "srv-data-backup",
+              "name": "Data Backup",
+              "description": "Safe transfer and backup of important files, photos, Tally records, and office documents.",
+              "kind": "service",
+              "iconKey": "Database",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Data Backup and Recovery.",
+              "enabled": true,
+              "order": 11
+            }
+          ]
+        },
+        {
+          "id": "cat-printers",
+          "code": "B",
+          "title": "Printer Services",
+          "subtitle": "Sales, Setup, Repair & Supplies Support",
+          "description": "Support for home and office inkjet and laser printers including driver setup, wireless sharing, troubleshooting, and cartridge/toner guidance.",
+          "iconKey": "Printer",
+          "accentColor": "#4f46e5",
+          "enabled": true,
+          "order": 2,
+          "items": [
+            {
+              "id": "srv-printer-sales",
+              "name": "Printer Sales",
+              "description": "Guidance on choosing the right single-function or multifunction printer for home or office printing.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Printer",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Printer Sales and availability.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "srv-printer-install",
+              "name": "Printer Installation",
+              "description": "USB and Wi-Fi printer setup, driver installation, scanner configuration, and network sharing.",
+              "kind": "service",
+              "iconKey": "Settings",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Printer Installation.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "srv-printer-repair",
+              "name": "Printer Repair",
+              "description": "Fixes for paper jams, faded prints, connectivity drops, roller wear, and ink/head issues.",
+              "kind": "service",
+              "iconKey": "Wrench",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Printer Repair.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "srv-inkjet-printer",
+              "name": "Inkjet Printer",
+              "description": "Ink tank and inkjet color printers suitable for photos, school projects, and home documents.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Printer",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Inkjet Printer availability.",
+              "enabled": true,
+              "order": 4
+            },
+            {
+              "id": "srv-laser-printer",
+              "name": "Laser Printer",
+              "description": "High-speed monochrome and office laser printers built for regular billing and bulk documents.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "FileText",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Laser Printer availability.",
+              "enabled": true,
+              "order": 5
+            },
+            {
+              "id": "srv-cartridge-toner",
+              "name": "Cartridge and Toner Support",
+              "description": "Assistance with compatible ink bottles, cartridges, toner replacements, and print quality checks.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Box",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Cartridge and Toner Support.",
+              "enabled": true,
+              "order": 6
+            }
+          ]
+        },
+        {
+          "id": "cat-cctv",
+          "code": "C",
+          "title": "CCTV & Security Systems",
+          "subtitle": "Dome, Bullet Cameras, DVR/NVR & Remote View",
+          "description": "Complete surveillance setup for shops, offices, classes, and homes — including camera selection, cabling, recorder setup, and mobile viewing.",
+          "iconKey": "Camera",
+          "accentColor": "#7c3aed",
+          "enabled": true,
+          "order": 3,
+          "items": [
+            {
+              "id": "srv-cctv-sales",
+              "name": "CCTV Camera Sales",
+              "description": "Dome and bullet surveillance camera options suited for indoor rooms and outdoor entrances.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Camera",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about CCTV Camera Sales and availability.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "srv-cctv-install",
+              "name": "CCTV Installation",
+              "description": "Neat camera mounting, power routing, cabling, angle calibration, and recording verification.",
+              "kind": "service",
+              "iconKey": "Video",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about CCTV Installation.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "srv-cctv-repair",
+              "name": "CCTV Repair",
+              "description": "Troubleshooting blank feeds, adapter faults, damaged connectors, and hard disk recording errors.",
+              "kind": "service",
+              "iconKey": "Wrench",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about CCTV Repair.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "srv-dvr-setup",
+              "name": "DVR Setup",
+              "description": "Configuration of analog/HD DVR boxes, surveillance storage formatting, and playback schedules.",
+              "kind": "service",
+              "iconKey": "Server",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about DVR Setup.",
+              "enabled": true,
+              "order": 4
+            },
+            {
+              "id": "srv-nvr-setup",
+              "name": "NVR Setup",
+              "description": "IP camera NVR configuration, PoE switch integration, and continuous recording optimization.",
+              "kind": "service",
+              "iconKey": "HardDrive",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about NVR Setup.",
+              "enabled": true,
+              "order": 5
+            },
+            {
+              "id": "srv-cctv-networking",
+              "name": "CCTV Networking",
+              "description": "Router port configuration, local LAN connectivity, and stable internet linking for security units.",
+              "kind": "service",
+              "iconKey": "Network",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about CCTV Networking.",
+              "enabled": true,
+              "order": 6
+            },
+            {
+              "id": "srv-remote-view",
+              "name": "Remote Viewing Setup",
+              "description": "Secure mobile app and laptop setup so you can monitor your cameras live from anywhere.",
+              "kind": "service",
+              "iconKey": "Smartphone",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about CCTV Remote Viewing Setup.",
+              "enabled": true,
+              "order": 7
+            }
+          ]
+        },
+        {
+          "id": "cat-networking",
+          "code": "D",
+          "title": "Networking & Internet",
+          "subtitle": "LAN, Wi-Fi Routers, Switches & Office Setup",
+          "description": "Stable wired and wireless networking for homes, cyber cafes, tuition centers, and small offices with clean cabling and troubleshooting.",
+          "iconKey": "Network",
+          "accentColor": "#0284c7",
+          "enabled": true,
+          "order": 4,
+          "items": [
+            {
+              "id": "srv-lan-networking",
+              "name": "LAN Networking",
+              "description": "Structured Ethernet cabling, RJ45 crimping, wall sockets, and reliable wired connectivity.",
+              "kind": "service",
+              "iconKey": "Cable",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about LAN Networking.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "srv-wifi-router",
+              "name": "Wi-Fi Router Setup",
+              "description": "Router installation, dual-band Wi-Fi tuning, password security, and coverage placement advice.",
+              "kind": "service",
+              "iconKey": "Router",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Wi-Fi Router Setup.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "srv-switch-install",
+              "name": "Network Switch Installation",
+              "description": "Expansion of wired ports for multiple computers, printers, and CCTV recorders using switches.",
+              "kind": "service",
+              "iconKey": "Server",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Network Switch Installation.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "srv-internet-setup",
+              "name": "Internet Setup",
+              "description": "Broadband configuration, IP/DNS setup, and connecting desktops, laptops, and smart devices.",
+              "kind": "service",
+              "iconKey": "Wifi",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Internet Setup.",
+              "enabled": true,
+              "order": 4
+            },
+            {
+              "id": "srv-net-troubleshooting",
+              "name": "Network Troubleshooting",
+              "description": "Resolving frequent disconnections, slow LAN speed, IP conflicts, and printer sharing drops.",
+              "kind": "service",
+              "iconKey": "Wrench",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Network Troubleshooting.",
+              "enabled": true,
+              "order": 5
+            },
+            {
+              "id": "srv-office-networking",
+              "name": "Office Networking",
+              "description": "Shared file folders, centralized printer access, and multi-system office LAN planning.",
+              "kind": "service",
+              "iconKey": "Globe",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Office Networking.",
+              "enabled": true,
+              "order": 6
+            }
+          ]
+        },
+        {
+          "id": "cat-accessories",
+          "code": "E",
+          "title": "Computer Accessories",
+          "subtitle": "Peripherals, Audio, Cables & USB Gear",
+          "description": "Essential daily computer peripherals, audio gear, cables, connectors, and portable storage devices. Stock varies — enquire for availability.",
+          "iconKey": "Headphones",
+          "accentColor": "#0891b2",
+          "enabled": true,
+          "order": 5,
+          "items": [
+            {
+              "id": "acc-keyboard",
+              "name": "Keyboard",
+              "description": "Wired and wireless keyboards for comfortable office work, typing practice, and desktop setups.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Keyboard",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Keyboard availability.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "acc-mouse",
+              "name": "Mouse",
+              "description": "Optical wired and compact wireless mice suitable for laptops, desktops, and daily computing.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Mouse",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Mouse availability.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "acc-speakers",
+              "name": "Speakers",
+              "description": "Compact USB desktop speakers and portable speakers for clear audio playback.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Speaker",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Speakers availability.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "acc-headphones",
+              "name": "Headphones",
+              "description": "Wired earphones, neckbands, and headphones for online classes, calls, and everyday listening.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Headphones",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Headphones availability.",
+              "enabled": true,
+              "order": 4
+            },
+            {
+              "id": "acc-webcam",
+              "name": "Webcam",
+              "description": "USB webcams for desktop video meetings, interviews, and online training sessions.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Webcam",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Webcam availability.",
+              "enabled": true,
+              "order": 5
+            },
+            {
+              "id": "acc-usb",
+              "name": "USB Accessories",
+              "description": "USB hubs, card readers, Bluetooth dongles, Wi-Fi adapters, and everyday USB utilities.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Usb",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about USB Accessories availability.",
+              "enabled": true,
+              "order": 6
+            },
+            {
+              "id": "acc-cables",
+              "name": "Cables and Connectors",
+              "description": "HDMI, VGA, LAN/Ethernet patch cables, power cords, USB cables, and display adapters.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Cable",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Cables and Connectors availability.",
+              "enabled": true,
+              "order": 7
+            },
+            {
+              "id": "acc-storage",
+              "name": "Storage Devices",
+              "description": "Pen drives / USB flash drives, memory cards, and portable external backup storage options.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "HardDrive",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Storage Devices availability.",
+              "enabled": true,
+              "order": 8
+            },
+            {
+              "id": "acc-other",
+              "name": "Other Computer Accessories",
+              "description": "Laptop chargers, mouse pads, cooling pads, cleaning kits, and related workstation add-ons.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "ShoppingBag",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Computer Accessories availability.",
+              "enabled": true,
+              "order": 9
+            }
+          ]
+        },
+        {
+          "id": "cat-components",
+          "code": "F",
+          "title": "Computer Components",
+          "subtitle": "Internal PC Parts & Replacement Hardware",
+          "description": "Core internal desktop and laptop parts for new builds, repairs, and upgrades. Contact us to confirm compatibility and current availability.",
+          "iconKey": "Cpu",
+          "accentColor": "#2563eb",
+          "enabled": true,
+          "order": 6,
+          "items": [
+            {
+              "id": "cmp-ram",
+              "name": "RAM",
+              "description": "Desktop and laptop memory modules for faster multitasking and smoother software execution.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "MemoryStick",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about RAM availability and compatibility.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "cmp-ssd",
+              "name": "SSD",
+              "description": "SATA and NVMe solid-state drives for quick boot times and responsive application loading.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Zap",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about SSD availability.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "cmp-hdd",
+              "name": "HDD",
+              "description": "Internal desktop, laptop, and surveillance hard disk drives for large-capacity storage.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "HardDrive",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about HDD availability.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "cmp-motherboard",
+              "name": "Motherboard",
+              "description": "Replacement and upgrade motherboards matched to your processor and cabinet form factor.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Layers",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Motherboard availability.",
+              "enabled": true,
+              "order": 4
+            },
+            {
+              "id": "cmp-processor",
+              "name": "Processor",
+              "description": "CPU options for office PCs, accounting systems, graphic design, and CAD workstations.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Cpu",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Processor availability.",
+              "enabled": true,
+              "order": 5
+            },
+            {
+              "id": "cmp-smps",
+              "name": "SMPS / Power Supply",
+              "description": "Replacement desktop power supply units for stable, safe component power delivery.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Zap",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about SMPS / Power Supply availability.",
+              "enabled": true,
+              "order": 6
+            },
+            {
+              "id": "cmp-cabinet",
+              "name": "Cabinet",
+              "description": "Standard office and mid-tower desktop PC cabinets with clean front USB and airflow design.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Box",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Desktop Cabinet availability.",
+              "enabled": true,
+              "order": 7
+            },
+            {
+              "id": "cmp-cooling-fans",
+              "name": "Cooling Fans",
+              "description": "CPU coolers and case cooling fans to prevent overheating and maintain quiet operation.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Fan",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Cooling Fans availability.",
+              "enabled": true,
+              "order": 8
+            },
+            {
+              "id": "cmp-other",
+              "name": "Other Hardware Components",
+              "description": "Graphics cards, CMOS batteries, optical drives, internal cables, and laptop replacement parts.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Settings",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Computer Hardware Components availability.",
+              "enabled": true,
+              "order": 9
+            }
+          ]
+        },
+        {
+          "id": "cat-other-tech",
+          "code": "G",
+          "title": "Other Technology Products",
+          "subtitle": "Monitors, Tablets & Complete Computing Devices",
+          "description": "Additional technology devices featured in our service showcase including display monitors, tablets, desktop bundles, and related devices.",
+          "iconKey": "Tablet",
+          "accentColor": "#5b21b6",
+          "enabled": true,
+          "order": 7,
+          "items": [
+            {
+              "id": "oth-monitors",
+              "name": "Computer Monitors",
+              "description": "LED and HD display monitors for desktop setups, dual-screen work, and CCTV viewing.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Monitor",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Computer Monitors availability.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "oth-tablets",
+              "name": "Tablets",
+              "description": "Support and enquiry for everyday tablets suited for reading, browsing, and online learning.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Tablet",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Tablets availability.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "oth-desktop-sets",
+              "name": "Desktop & Refurbished Systems",
+              "description": "Complete tower, monitor, keyboard, and mouse setups for homes, shops, and offices.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Laptop",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Desktop & Refurbished Systems availability.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "oth-smart-devices",
+              "name": "Mobile & Display Devices",
+              "description": "Basic device connectivity, data transfer, backup, and accessory support enquiries.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Smartphone",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Mobile & Display Devices availability.",
+              "enabled": true,
+              "order": 4
+            }
+          ]
+        }
+      ],
+      "galleryTitle": "Service & Product Showcase",
+      "gallerySubtitle": "A glimpse of our computer repair, sales, CCTV, printer, and accessories lineup. Upload more real shop and product photos via Admin > Services & Sales.",
+      "gallery": [
+        {
+          "id": "sgal-banner",
+          "title": "Same Day On-Site Service Showcase",
+          "caption": "Desktop repair, printers, CCTV cameras, DVR/NVR, HDD storage, monitors, tablets, keyboards, mice, speakers, USB drives & cables.",
+          "imageUrl": "/images/services-banner-ref.jpg",
+          "visible": true,
+          "order": 1
+        },
+        {
+          "id": "sgal-workstation",
+          "title": "Desktop Workstation & Setup",
+          "caption": "Custom desktop assemblies, monitors, and office workstation setups.",
+          "imageUrl": "/images/hero-workstation.jpg",
+          "visible": true,
+          "order": 2
+        },
+        {
+          "id": "sgal-laptop",
+          "title": "Laptop Repair & Upgrades",
+          "caption": "Professional laptop diagnostics, SSD/RAM upgrades, and Windows installation.",
+          "imageUrl": "/images/about-laptop.jpg",
+          "visible": true,
+          "order": 3
+        }
+      ],
+      "whyTitle": "Why Choose Klik Computer",
+      "whySubtitle": "Reliable local IT support backed by hands-on hardware knowledge and honest recommendations.",
+      "whyItems": [
+        {
+          "id": "why-1",
+          "title": "Same-Day On-Site Support",
+          "description": "Fast doorstep diagnosis and troubleshooting for homes, shops, and small offices.",
+          "iconKey": "Zap",
+          "enabled": true
+        },
+        {
+          "id": "why-2",
+          "title": "Complete IT Under One Roof",
+          "description": "Repair, upgrades, printers, CCTV security, networking, accessories, and training in one place.",
+          "iconKey": "ShieldCheck",
+          "enabled": true
+        },
+        {
+          "id": "why-3",
+          "title": "Transparent Guidance",
+          "description": "Clear problem explanation, compatible part selection, and honest availability confirmation.",
+          "iconKey": "CheckCircle2",
+          "enabled": true
+        },
+        {
+          "id": "why-4",
+          "title": "Experienced Technical Team",
+          "description": "Practical hardware and software expertise from the trainers behind Klik Computer.",
+          "iconKey": "Wrench",
+          "enabled": true
+        }
+      ],
+      "enquiryTitle": "Service & Product Enquiry",
+      "enquirySubtitle": "Need laptop repair, printer support, CCTV installation, or product availability? Submit your request below or message us directly on WhatsApp."
+    },
+    "about": {
+      "visible": true,
+      "title": "About Klik Computer",
+      "paragraphs": [
+        "Klik Computer is a professional computer training institute and technology service center in Nallasopara East dedicated to delivering quality education alongside reliable repair, sales, and IT support.",
+        "Our goal is to equip every student with job-ready computer, accounting, design, and programming skills while providing complete computer solutions under one roof."
+      ],
+      "highlights": [
+        "Experienced Faculty & Technicians",
+        "Practical Training",
+        "Repair, Sales & On-Site Service",
+        "Job Assistance"
+      ],
+      "imageUrl": "/images/about-laptop.webp",
+      "ctaLabel": "Know More"
+    },
+    "offer": {
+      "enabled": true,
+      "deleted": false,
+      "sectionTitle": "Special Offer",
+      "offerHeading": "1 + 1 Offer",
+      "hindiTagline": "एक प्रवेश पर दूसरा प्रवेश निःशुल्क !",
+      "ribbonText": "Limited Time Offer",
+      "description": "Enquire with Klik Computer for current 1 + 1 admission offer terms, eligible courses, and available batch timings.",
+      "buttonLabel": "Claim Offer on WhatsApp",
+      "whatsappMessage": "Hello Klik Computer, I saw the 1+1 Special Offer on your website. Please share the offer details and eligible courses.",
+      "gradientFrom": "#5b21b6",
+      "gradientTo": "#db2777"
+    },
+    "offerBanner": {
+      "enabled": true,
+      "heading": "SPECIAL ADMISSION OFFER – ADMISSION 1 + 1 FREE!",
+      "description": "Enroll One Student and Get One Admission FREE! Limited Period Offer – Contact Us Today!",
+      "emoji": "🎉",
+      "imageUrl": "",
+      "bgColorStart": "#081548",
+      "bgColorEnd": "#5b21b6",
+      "textColor": "#ffffff",
+      "accentColor": "#ffd426",
+      "borderColor": "#ffd426",
+      "gradientPreset": "royal-purple-gold",
+      "fontSize": "normal",
+      "speedSeconds": 26,
+      "direction": "rtl",
+      "heightPx": 44,
+      "showWhatsappButton": true,
+      "buttonLabel": "Claim Offer",
+      "whatsappMessage": "Hello Klik Computer, I saw the SPECIAL ADMISSION OFFER (1 + 1 FREE) banner on your website. Please share the details.",
+      "enableExpiry": false,
+      "startDate": "",
+      "expiryDate": ""
+    },
+    "admissionPopup": {
+      "enabled": true,
+      "heading": "🎉 SPECIAL ADMISSION OFFER!",
+      "mainOffer": "ADMISSION 1 + 1 FREE",
+      "description": "Take Admission for One Student and Get One More Admission FREE! Practical computer training with expert faculty and job assistance.",
+      "badgeText": "LIMITED TIME OFFER",
+      "countdownText": "Offer valid for new batches only — enquire today!",
+      "buttonLabel": "ENROLL NOW",
+      "closeButtonLabel": "CLOSE",
+      "whatsappMessage": "Hello Klik Computer, I saw the ADMISSION 1 + 1 FREE popup offer on your website. I would like to enroll and get full batch details.",
+      "imageUrl": "/images/ref-training-lab.webp",
+      "showImage": true,
+      "bgColor": "#061448",
+      "bgColorEnd": "#3b1578",
+      "gradientEnabled": true,
+      "headingColor": "#ffd426",
+      "offerTextColor": "#ffffff",
+      "textColor": "#dbeafe",
+      "buttonBgColor": "#ffd426",
+      "buttonTextColor": "#07123d",
+      "borderColor": "#ffd426",
+      "frameStyle": "gold-premium",
+      "shadowStyle": "strong",
+      "glowEnabled": true,
+      "fontSizeScale": "normal",
+      "imageSize": "medium",
+      "imagePosition": "left",
+      "popupWidth": "normal",
+      "popupHeight": "auto",
+      "borderRadius": "rounded-2xl",
+      "delaySeconds": 2,
+      "autoCloseSeconds": 8,
+      "frequency": "once_per_session",
+      "cooldownMinutes": 60,
+      "deviceTarget": "all",
+      "enableExpiry": false,
+      "startDate": "",
+      "expiryDate": "",
+      "showCloseButton": true,
+      "showWhatsappButton": true
+    },
+    "promoOffers": [
+      {
+        "id": "promo-1-plus-1",
+        "title": "Admission 1 + 1 Free",
+        "badgeText": "LIMITED TIME OFFER",
+        "heading": "🎉 SPECIAL ADMISSION OFFER!",
+        "mainOffer": "ADMISSION 1 + 1 FREE",
+        "description": "Enroll One Student and Get One More Admission FREE! Limited period admission offer for upcoming batches.",
+        "emoji": "🎉",
+        "imageUrl": "/images/ref-training-lab.webp",
+        "buttonLabel": "ENROLL NOW",
+        "whatsappMessage": "Hello Klik Computer, I want to enquire about the ADMISSION 1 + 1 FREE offer and available courses.",
+        "target": "both",
+        "priority": 1,
+        "active": true,
+        "enableExpiry": false,
+        "startDate": "",
+        "expiryDate": ""
+      },
+      {
+        "id": "promo-repair-checkup",
+        "title": "Laptop & Desktop Service Special",
+        "badgeText": "IT SERVICES",
+        "heading": "Complete IT Solutions Under One Roof",
+        "mainOffer": "Laptop, PC, Printer & CCTV Service",
+        "description": "Fast diagnostics, SSD/RAM upgrades, CCTV installation, networking setup, and computer accessories.",
+        "emoji": "💻",
+        "imageUrl": "/images/ref-it-hardware.webp",
+        "buttonLabel": "BOOK SERVICE",
+        "whatsappMessage": "Hello Klik Computer, I would like to enquire about Computer Repair, Sales & Service.",
+        "target": "none",
+        "priority": 2,
+        "active": false,
+        "enableExpiry": false,
+        "startDate": "",
+        "expiryDate": ""
+      }
+    ],
+    "featuresSection": {
+      "title": "Our Features",
+      "subtitle": "Trusted computer training and complete IT service solutions built for students, homes, and local businesses.",
+      "visible": true
+    },
+    "features": [
+      {
+        "id": "feat-1",
+        "title": "Computer Training",
+        "description": "Practical lab-based learning from Basic IT & Tally to CAD/CAM and programming.",
+        "iconKey": "GraduationCap",
+        "enabled": true,
+        "order": 1
+      },
+      {
+        "id": "feat-2",
+        "title": "Laptop & Desktop Repair",
+        "description": "Fast diagnostics, hardware fixes, OS setup, and SSD/RAM performance upgrades.",
+        "iconKey": "Laptop",
+        "enabled": true,
+        "order": 2
+      },
+      {
+        "id": "feat-3",
+        "title": "Installation & Troubleshooting",
+        "description": "Windows installation, software configuration, virus removal, and data backup.",
+        "iconKey": "Wrench",
+        "enabled": true,
+        "order": 3
+      },
+      {
+        "id": "feat-4",
+        "title": "Networking",
+        "description": "LAN cabling, Wi-Fi router setup, switch installation, and office network sharing.",
+        "iconKey": "Network",
+        "enabled": true,
+        "order": 4
+      },
+      {
+        "id": "feat-5",
+        "title": "Printer Services",
+        "description": "Inkjet and laser printer setup, repair, wireless sharing, and cartridge guidance.",
+        "iconKey": "Printer",
+        "enabled": true,
+        "order": 5
+      },
+      {
+        "id": "feat-6",
+        "title": "CCTV Solutions",
+        "description": "Dome & bullet camera setup, DVR/NVR configuration, and mobile remote viewing.",
+        "iconKey": "Camera",
+        "enabled": true,
+        "order": 6
+      },
+      {
+        "id": "feat-7",
+        "title": "English & Hindi Typing",
+        "description": "Structured keyboard practice focused on posture, speed, and office accuracy.",
+        "iconKey": "Keyboard",
+        "enabled": true,
+        "order": 7
+      },
+      {
+        "id": "feat-8",
+        "title": "Career Guidance",
+        "description": "Skill-building and job assistance focused on government and private office roles.",
+        "iconKey": "Briefcase",
+        "enabled": true,
+        "order": 8
+      }
+    ],
+    "gallerySection": {
+      "title": "Our Gallery",
+      "subtitle": "Our Learning Environment & Showcase",
+      "buttonLabel": "View All Photos",
+      "visible": true
+    },
+    "gallery": [
+      {
+        "id": "gal-ref-1",
+        "title": "Klik Computer Brand Showcase",
+        "caption": "Reference visual banner showing courses, offers, and learning overview. Upload actual classroom photographs via Admin > Gallery.",
+        "category": "Institute Showcase",
+        "imageUrl": "/assets/aistudio/WhatsApp_Image_2026-12-19_at_7.36.35_PM_dacd531e.jpeg",
+        "visible": true,
+        "order": 1
+      },
+      {
+        "id": "gal-ref-2",
+        "title": "Responsive Multi-Device Experience",
+        "caption": "Optimized layout across desktop, tablet, and mobile devices.",
+        "category": "Digital Showcase",
+        "imageUrl": "/assets/aistudio/WhatsApp_Image_2026-12-19_at_7.36.36_PM_9382090c.jpeg",
+        "visible": true,
+        "order": 2
+      },
+      {
+        "id": "gal-service-banner",
+        "title": "Repair, Sales & Service Showcase",
+        "caption": "Same-day on-site computer repair, printers, CCTV cameras, networking, components, and accessories.",
+        "category": "Technology Services",
+        "imageUrl": "/images/services-banner-ref.jpg",
+        "visible": true,
+        "order": 3
+      },
+      {
+        "id": "gal-workstation",
+        "title": "Practical Workstation Setup",
+        "caption": "Modern computing concept representing hands-on training at Klik Computer.",
+        "category": "Training Visuals",
+        "imageUrl": "/images/hero-workstation.webp",
+        "visible": true,
+        "order": 4
+      },
+      {
+        "id": "gal-laptop",
+        "title": "Digital Learning System",
+        "caption": "Technology-focused visual representing office, design, and coding courses.",
+        "category": "Training Visuals",
+        "imageUrl": "/images/about-laptop.webp",
+        "visible": true,
+        "order": 5
+      }
+    ],
+    "testimonialsSection": {
+      "title": "What Our Students Say",
+      "subtitle": "Verified student feedback added by the institute administrator.",
+      "visible": true,
+      "autoRotate": true
+    },
+    "testimonials": [],
+    "contact": {
+      "instituteName": "Klik Computer",
+      "subtitle": "Professional Computer Training & Technology Services",
+      "phone": "9175547890",
+      "whatsappNumber": "919175547890",
+      "whatsappDefaultMessage": "Hello Klik Computer, I would like to enquire about computer training courses and repair/sales/service.",
+      "address": "Shop No. 3, Kargil Road, Sharma Wadi, Near Yadav Parking, Nallasopara East, Maharashtra - 401209",
+      "addressShort": "Shop No. 3, Kargil Road, Sharma Wadi, Near Yadav Parking, Nallasopara East - 401209",
+      "timings": "Mon - Sat : 8 AM - 10 PM",
+      "email": "info@klikcomputer.in",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Shop+No+3+Kargil+Road+Sharma+Wadi+Near+Yadav+Parking+Nallasopara+East+Maharashtra+401209",
+      "enquiryTitle": "Admission & Service Enquiry",
+      "enquirySubtitle": "Have a question about courses, computer repair, product availability, or our current offer? Send an enquiry or message us directly on WhatsApp.",
+      "logoUrl": "/images/klik-logo.webp",
+      "socials": {
+        "youtube": "https://www.youtube.com",
+        "facebook": "https://www.facebook.com",
+        "whatsapp": "https://wa.me/919175547890",
+        "google": "https://www.google.com/maps/search/?api=1&query=Klik+Computer+Nallasopara+East"
+      }
+    },
+    "footer": {
+      "tagline": "Professional computer training, repair, sales & IT services in Nallasopara East — Basic IT, Tally & GST, DTP, CAD/CAM, Programming, Printers, CCTV, Hardware & Networking.",
+      "copyrightText": "© Klik Computer. All rights reserved.",
+      "showQuickLinks": true,
+      "showSocialLinks": true,
+      "showAdminLink": true
+    },
+    "theme": {
+      "primaryNavy": "#081548",
+      "royalBlue": "#11329e",
+      "electricBlue": "#1b6dff",
+      "accentPurple": "#5b21b6",
+      "accentGold": "#ffd426",
+      "animationsEnabled": true,
+      "shineEffectsEnabled": true,
+      "backgroundEffectsEnabled": true,
+      "hoverEffectsEnabled": true,
+      "animationIntensity": "medium",
+      "transitionSpeed": "normal"
+    },
+    "seo": {
+      "title": "Klik Computer | Computer Training, Repair, Sales & Service",
+      "description": "Klik Computer in Nallasopara East, Maharashtra offers practical computer training (Tally Prime & GST, DTP, AutoCAD, SolidWorks, UG NX, PowerMILL, Programming) plus Laptop/Desktop Repair, Sales, Printers, CCTV & Networking.",
+      "keywords": "Klik Computer, Nallasopara East computer training, computer repair Nallasopara, laptop repair, CCTV installation, printer service, Tally Prime GST, AutoCAD SolidWorks",
+      "ogTitle": "Klik Computer — Computer Training, Repair, Sales & Service",
+      "ogDescription": "Professional computer training & technology services in Nallasopara East. Complete IT solutions under one roof."
+    }
+  },
+  "published": {
+    "version": 1,
+    "updatedAt": "2026-12-20T06:04:07.407Z",
+    "publishedAt": "2026-12-20T06:04:07.407Z",
+    "navigation": {
+      "ctaLabel": "Enroll Now",
+      "items": [
+        {
+          "id": "nav-home",
+          "label": "Home",
+          "href": "#home-hero",
+          "visible": true,
+          "order": 1
+        },
+        {
+          "id": "nav-courses",
+          "label": "Courses",
+          "href": "#courses",
+          "visible": true,
+          "order": 2,
+          "hasDropdown": true
+        },
+        {
+          "id": "nav-service",
+          "label": "Service",
+          "href": "/service",
+          "visible": true,
+          "order": 3
+        },
+        {
+          "id": "nav-about",
+          "label": "About Us",
+          "href": "#about",
+          "visible": true,
+          "order": 4
+        },
+        {
+          "id": "nav-gallery",
+          "label": "Gallery",
+          "href": "#gallery",
+          "visible": true,
+          "order": 5
+        },
+        {
+          "id": "nav-offers",
+          "label": "Offers",
+          "href": "#offers",
+          "visible": true,
+          "order": 6
+        },
+        {
+          "id": "nav-contact",
+          "label": "Contact Us",
+          "href": "#contact",
+          "visible": true,
+          "order": 7
+        }
+      ]
+    },
+    "hero": {
+      "visible": true,
+      "brandHighlight": "Klik",
+      "brandRest": "Computer",
+      "headlineStart": "Build Your",
+      "headlineHighlight1": "Skills,",
+      "headlineMiddle": "Brighten Your",
+      "headlineHighlight2": "Future",
+      "subtitle": "Computer Training, Repair, Sales & Service | Practical Learning | Expert Support",
+      "primaryCtaLabel": "Join Now",
+      "secondaryCtaLabel": "Watch Intro Video",
+      "introVideoUrl": "",
+      "heroImageUrl": "/images/ref-training-lab.webp",
+      "highlights": [
+        "Basic to Advanced Courses",
+        "Expert Faculty",
+        "Practical Learning",
+        "Job Assistance"
+      ]
+    },
+    "heroBanner": {
+      "training": {
+        "visible": true,
+        "brandHighlight": "Klik",
+        "brandRest": "Computer",
+        "subtitle": "Professional Computer Training Institute",
+        "highlightPill": "Learn • Practice • Grow",
+        "description": "Practical lab-based training from basics to career-ready IT, CAD/CAM, accounting, and coding skills.",
+        "imageUrl": "/images/ref-training-lab.webp",
+        "highlights": [
+          "Basic to Advanced Courses",
+          "Expert Faculty",
+          "Practical Learning",
+          "Job Assistance"
+        ],
+        "primaryCtaLabel": "Join Now",
+        "primaryCtaLink": "",
+        "secondaryCtaLabel": "Watch Intro Video",
+        "introVideoUrl": ""
+      },
+      "repair": {
+        "visible": true,
+        "headingStart": "Computer Repair,",
+        "headingHighlight": "Sales & Service",
+        "subtitle": "Complete IT Solutions Under One Roof",
+        "description": "Fast diagnostics, genuine hardware, printers, CCTV cameras, networking, and computer accessories.",
+        "imageUrl": "/images/ref-it-hardware.webp",
+        "ctaLabel": "View Services",
+        "ctaLink": "/service",
+        "whatsappMessage": "Hello Klik Computer, I would like to enquire about Computer Repair, Sales & Service.",
+        "items": [
+          {
+            "id": "hs-repair",
+            "name": "Laptop & Desktop Repair",
+            "description": "Fast diagnostics, screen/keyboard fixes, OS setup, and SSD/RAM upgrades.",
+            "iconKey": "Monitor",
+            "visible": true,
+            "order": 1
+          },
+          {
+            "id": "hs-sales",
+            "name": "Computer Sales",
+            "description": "New & assembled desktops, business laptops, and custom PC builds.",
+            "iconKey": "ShoppingCart",
+            "visible": true,
+            "order": 2
+          },
+          {
+            "id": "hs-cctv",
+            "name": "CCTV Installation",
+            "description": "HD dome & bullet cameras, DVR/NVR setup, and mobile remote viewing.",
+            "iconKey": "Cctv",
+            "visible": true,
+            "order": 3
+          },
+          {
+            "id": "hs-networking",
+            "name": "Networking Setup",
+            "description": "LAN cabling, Wi-Fi routers, switches, and office network sharing.",
+            "iconKey": "Wifi",
+            "visible": true,
+            "order": 4
+          },
+          {
+            "id": "hs-printer",
+            "name": "Printer Services",
+            "description": "Inkjet & laser printer repair, wireless setup, and cartridge support.",
+            "iconKey": "Printer",
+            "visible": true,
+            "order": 5
+          },
+          {
+            "id": "hs-accessories",
+            "name": "Computer Accessories",
+            "description": "Keyboards, mice, headsets, webcams, USB hubs, and genuine cables.",
+            "iconKey": "Headphones",
+            "visible": true,
+            "order": 6
+          }
+        ]
+      },
+      "trustBar": {
+        "visible": true,
+        "items": [
+          {
+            "id": "tb-training",
+            "title": "Expert Training",
+            "description": "Industry Focused Courses",
+            "iconKey": "GraduationCap",
+            "visible": true,
+            "order": 1
+          },
+          {
+            "id": "tb-service",
+            "title": "Professional Service",
+            "description": "Repair & Support",
+            "iconKey": "Wrench",
+            "visible": true,
+            "order": 2
+          },
+          {
+            "id": "tb-trusted",
+            "title": "Trusted Institute",
+            "description": "Quality You Can Trust",
+            "iconKey": "ShieldCheck",
+            "visible": true,
+            "order": 3
+          },
+          {
+            "id": "tb-support",
+            "title": "Support",
+            "description": "Always Here for You",
+            "iconKey": "Headphones",
+            "visible": true,
+            "order": 4
+          }
+        ],
+        "whatsappLabel": "Chat on WhatsApp",
+        "showWhatsapp": true,
+        "callLabel": "Call Now",
+        "showCall": true
+      },
+      "design": {
+        "textColor": "#ffffff",
+        "accentColor": "#ffd426",
+        "bgColorStart": "#04124a",
+        "bgColorEnd": "#0b45d4",
+        "gradientPreset": "cyber-blue",
+        "frameStyle": "neon-glow",
+        "borderColor": "#38bdf8",
+        "fontSizeScale": "normal",
+        "textAlign": "left",
+        "sectionSpacing": "normal",
+        "headerStyle": "solid-white"
+      }
+    },
+    "coursesSection": {
+      "title": "Our Computer Courses",
+      "subtitle": "Choose from foundational office skills, accounting, CAD/CAM design, programming, hardware, and career-focused training.",
+      "visible": true
+    },
+    "courses": [
+      {
+        "id": "course-basic-computer",
+        "name": "Basic Computer",
+        "shortLabel": "Basic Computer",
+        "category": "Basic Courses",
+        "description": "Build complete confidence with computer fundamentals, operating systems, file management, internet usage, and everyday digital tasks.",
+        "syllabus": [
+          "Computer Fundamentals & Hardware Overview",
+          "Windows OS, Files & Folders Management",
+          "Microsoft Word, Excel & PowerPoint Essentials",
+          "Internet Browsing, Email & Online Safety"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Monitor",
+        "gradientFrom": "#0ea5e9",
+        "gradientTo": "#1d4ed8",
+        "enabled": true,
+        "order": 1,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-office-automation",
+        "name": "Office Automation",
+        "shortLabel": "Office Automation",
+        "category": "Basic Courses",
+        "description": "Master everyday office productivity software for administrative, corporate, and business documentation workflows.",
+        "syllabus": [
+          "Professional Documents & Formatting in MS Word",
+          "Formulas, Charts & Data Tables in MS Excel",
+          "Business Presentations in MS PowerPoint",
+          "Email Management, Printing & Cloud Basics"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "FileSpreadsheet",
+        "gradientFrom": "#2563eb",
+        "gradientTo": "#1e3a8a",
+        "enabled": true,
+        "order": 2,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-tally-gst",
+        "name": "Tally Accounts and GST",
+        "shortLabel": "Tally",
+        "subLabel": "(Accounts & GST)",
+        "category": "Basic Courses",
+        "description": "Practical computerized accounting training covering vouchers, ledger creation, inventory, taxation, and GST workflows.",
+        "syllabus": [
+          "Accounting Fundamentals & Company Creation",
+          "Ledgers, Vouchers & Day Book Entries",
+          "GST Configuration, Invoicing & Returns Overview",
+          "Financial Reports, Balance Sheet & Inventory"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Calculator",
+        "gradientFrom": "#65a30d",
+        "gradientTo": "#15803d",
+        "enabled": true,
+        "order": 3,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-tally-prime",
+        "name": "Tally Prime",
+        "shortLabel": "Tally Prime",
+        "category": "Basic Courses",
+        "description": "Hands-on training with Tally Prime interface, billing, inventory management, payroll basics, and business reporting.",
+        "syllabus": [
+          "Tally Prime Navigation & Go To Workflows",
+          "Purchase, Sales, Receipt & Payment Entries",
+          "Inventory Management & Stock Summary",
+          "TDS, GST Basics & Data Backup / Restore"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "ReceiptIndianRupee",
+        "gradientFrom": "#16a34a",
+        "gradientTo": "#14532d",
+        "enabled": true,
+        "order": 4,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-dtp",
+        "name": "DTP",
+        "shortLabel": "DTP",
+        "subLabel": "(Design & Publishing)",
+        "category": "Basic Courses",
+        "description": "Desktop publishing skills for creating brochures, visiting cards, banners, books, flyers, and print-ready layouts.",
+        "syllabus": [
+          "Page Layout & Print Typography Fundamentals",
+          "CorelDRAW Vector Graphics & Poster Design",
+          "Photoshop Image Editing & Retouching",
+          "Color Profiles, Bleed Setup & Print Export"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "PenTool",
+        "gradientFrom": "#f97316",
+        "gradientTo": "#c2410c",
+        "enabled": true,
+        "order": 5,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-graphic-design",
+        "name": "Graphic Design",
+        "shortLabel": "Graphic Design",
+        "category": "Basic Courses",
+        "description": "Creative visual communication for social media posts, branding assets, banners, and marketing creatives.",
+        "syllabus": [
+          "Design Principles, Grid Systems & Color Harmony",
+          "Logo Concepts, Flyers & Social Media Creatives",
+          "Photo Manipulation & Composition",
+          "Portfolio Project & File Delivery Formats"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Palette",
+        "gradientFrom": "#ec4899",
+        "gradientTo": "#be185d",
+        "enabled": true,
+        "order": 6,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-english-typing",
+        "name": "English Typing",
+        "shortLabel": "English Typing",
+        "category": "Basic Courses",
+        "description": "Structured touch-typing practice focused on accuracy, finger placement, rhythm, and steady speed improvement.",
+        "syllabus": [
+          "Home Row & Proper Finger Positioning",
+          "Alphabet, Numeric & Symbol Drills",
+          "Accuracy-First Passage Practice",
+          "Timed Typing Practice Tests"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Keyboard",
+        "gradientFrom": "#0284c7",
+        "gradientTo": "#0c4a6e",
+        "enabled": true,
+        "order": 7,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-hindi-typing",
+        "name": "Hindi Typing",
+        "shortLabel": "Hindi Typing",
+        "category": "Basic Courses",
+        "description": "Practical Hindi keyboard training designed for documentation, office correspondence, and typing readiness.",
+        "syllabus": [
+          "Hindi Keyboard Layout Familiarization",
+          "Consonants, Matras & Joint Character Practice",
+          "Document Formatting in Hindi",
+          "Speed & Accuracy Practice Exercises"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Type",
+        "gradientFrom": "#ea580c",
+        "gradientTo": "#7c2d12",
+        "enabled": true,
+        "order": 8,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-autocad",
+        "name": "AutoCAD 2D & 3D",
+        "shortLabel": "AutoCAD",
+        "subLabel": "(2D & 3D)",
+        "category": "Design & Manufacturing",
+        "description": "Industry-oriented drafting and 3D modeling using AutoCAD for mechanical, civil, and architectural drawing workflows.",
+        "syllabus": [
+          "2D Drafting, Layers, Blocks & Annotations",
+          "Precision Dimensioning & Orthographic Views",
+          "3D Solid Modeling & Editing Commands",
+          "Layout Setup, Plotting & Drawing Export"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Compass",
+        "gradientFrom": "#6366f1",
+        "gradientTo": "#4338ca",
+        "enabled": true,
+        "order": 9,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-powermill",
+        "name": "PowerMILL",
+        "shortLabel": "PowerMILL",
+        "subLabel": "(2D & 3D)",
+        "category": "Design & Manufacturing",
+        "description": "Practical CAM programming concepts for CNC toolpath generation, roughing, finishing, and machining verification.",
+        "syllabus": [
+          "Workplanes, Boundaries & Stock Setup",
+          "2D & 3D Roughing and Finishing Strategies",
+          "Tool Selection, Feeds & Speeds Basics",
+          "Simulation & NC Program Post-Processing"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Cog",
+        "gradientFrom": "#f59e0b",
+        "gradientTo": "#ea580c",
+        "enabled": true,
+        "order": 10,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-powershape",
+        "name": "PowerSHAPE",
+        "shortLabel": "PowerSHAPE",
+        "subLabel": "(2D & 3D)",
+        "category": "Design & Manufacturing",
+        "description": "Focused surface and solid modeling for preparing manufacturing geometry, repairing CAD data, and tool design.",
+        "syllabus": [
+          "Wireframe, Surface & Solid Modeling Tools",
+          "Model Repair & Geometry Cleanup",
+          "Electrode & Cavity Design Concepts",
+          "Exporting Models for CAM Machining"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Box",
+        "gradientFrom": "#84cc16",
+        "gradientTo": "#0d9488",
+        "enabled": true,
+        "order": 11,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-solidworks",
+        "name": "SolidWorks",
+        "shortLabel": "SolidWorks",
+        "subLabel": "(2D & 3D)",
+        "category": "Design & Manufacturing",
+        "description": "Parametric 3D mechanical design covering sketching, part modeling, assemblies, and detailed engineering drawings.",
+        "syllabus": [
+          "Parametric Sketching & Constraints",
+          "Part Modeling Features & Design Intent",
+          "Assembly Mating & Interference Checking",
+          "Detailed 2D Production Drawings"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Layers",
+        "gradientFrom": "#1d4ed8",
+        "gradientTo": "#172554",
+        "enabled": true,
+        "order": 12,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-ug-nx",
+        "name": "UG NX",
+        "shortLabel": "UG (NX)",
+        "subLabel": "(2D & 3D)",
+        "category": "Design & Manufacturing",
+        "description": "Hands-on CAD/CAM training with Siemens NX modeling, assemblies, drafting, and manufacturing fundamentals.",
+        "syllabus": [
+          "NX Interface & Sketcher Fundamentals",
+          "Synchronous & Parametric Modeling",
+          "Assemblies & Drafting Sheets",
+          "Surface & Mould Basics Overview"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Cuboid",
+        "gradientFrom": "#db2777",
+        "gradientTo": "#831843",
+        "enabled": true,
+        "order": 13,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-moulding-design",
+        "name": "2D & 3D Moulding Design",
+        "shortLabel": "Moulding Design",
+        "subLabel": "(2D & 3D)",
+        "category": "Design & Manufacturing",
+        "description": "Specialized training in core-cavity separation, parting lines, mould base planning, and 2D/3D tooling workflows.",
+        "syllabus": [
+          "Plastic Component Study & Draft Analysis",
+          "Parting Line & Core-Cavity Extraction",
+          "Feed System, Ejection & Cooling Basics",
+          "2D Assembly Drawing & Tooling Documentation"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Shapes",
+        "gradientFrom": "#7c3aed",
+        "gradientTo": "#4c1d95",
+        "enabled": true,
+        "order": 14,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-web-design",
+        "name": "Web Design & C / C++ Foundation",
+        "shortLabel": "Web Design",
+        "category": "Advanced Programming",
+        "description": "Learn modern responsive web page structure, styling, and practical layout fundamentals.",
+        "syllabus": [
+          "HTML5 Semantic Structure & Forms",
+          "CSS3 Layouts, Flexbox & Responsive Design",
+          "Basic JavaScript Interactivity",
+          "Hosting & Website Publishing Workflow"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Code2",
+        "gradientFrom": "#2563eb",
+        "gradientTo": "#312e81",
+        "enabled": true,
+        "order": 15,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-c",
+        "name": "C Programming",
+        "shortLabel": "C",
+        "category": "Advanced Programming",
+        "description": "Build a strong programming foundation with logic building, loops, functions, arrays, and pointers in C.",
+        "syllabus": [
+          "Data Types, Operators & Control Statements",
+          "Loops, Arrays & String Handling",
+          "Functions, Recursion & Structures",
+          "Pointers & File Operations"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Terminal",
+        "gradientFrom": "#0369a1",
+        "gradientTo": "#1e3a8a",
+        "enabled": true,
+        "order": 16,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-cpp",
+        "name": "C++ Programming",
+        "shortLabel": "C++",
+        "category": "Advanced Programming",
+        "description": "Learn Object-Oriented Programming concepts, classes, inheritance, polymorphism, and structured software logic.",
+        "syllabus": [
+          "C++ Syntax & Object-Oriented Thinking",
+          "Classes, Objects, Constructors & Destructors",
+          "Inheritance, Polymorphism & Encapsulation",
+          "Templates, Exception Handling & File I/O"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Braces",
+        "gradientFrom": "#4f46e5",
+        "gradientTo": "#1e1b4b",
+        "enabled": true,
+        "order": 17,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-java",
+        "name": "Java",
+        "shortLabel": "Java",
+        "category": "Advanced Programming",
+        "description": "Master core Java programming, object-oriented design, collections, exception handling, and practical coding exercises.",
+        "syllabus": [
+          "JVM Architecture & Core Syntax",
+          "OOP Concepts, Interfaces & Packages",
+          "Exception Handling & Collections Framework",
+          "Multithreading & JDBC Database Connectivity"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Coffee",
+        "gradientFrom": "#d97706",
+        "gradientTo": "#9a3412",
+        "enabled": true,
+        "order": 18,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-oracle",
+        "name": "Oracle",
+        "shortLabel": "Oracle",
+        "category": "Advanced Programming",
+        "description": "Relational database design, SQL querying, constraints, joins, views, and PL/SQL fundamentals with Oracle.",
+        "syllabus": [
+          "RDBMS Concepts & Table Design",
+          "DDL, DML, DQL Queries & Joins",
+          "Subqueries, Views, Sequences & Indexes",
+          "PL/SQL Blocks, Triggers & Procedures"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Database",
+        "gradientFrom": "#dc2626",
+        "gradientTo": "#7f1d1d",
+        "enabled": true,
+        "order": 19,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-dotnet",
+        "name": ".NET",
+        "shortLabel": ".NET",
+        "category": "Advanced Programming",
+        "description": "Develop desktop and web application foundations using the Microsoft .NET platform and structured coding practices.",
+        "syllabus": [
+          ".NET Architecture & Visual Studio IDE",
+          "Language Fundamentals & OOP Implementation",
+          "Form Controls, Events & Validation",
+          "Database Connectivity & Mini Project"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Cpu",
+        "gradientFrom": "#7c3aed",
+        "gradientTo": "#3b0764",
+        "enabled": true,
+        "order": 20,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-vbnet",
+        "name": "VB.NET",
+        "shortLabel": "VB.NET",
+        "category": "Advanced Programming",
+        "description": "Build practical Windows desktop applications using Visual Basic .NET forms, logic, and database integration.",
+        "syllabus": [
+          "VB.NET IDE, Controls & Event Handling",
+          "Variables, Loops, Procedures & Modules",
+          "ADO.NET Database Connection Basics",
+          "Building & Packaging a Desktop Utility"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "AppWindow",
+        "gradientFrom": "#5b21b6",
+        "gradientTo": "#1e1b4b",
+        "enabled": true,
+        "order": 21,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-sql-server",
+        "name": "SQL Server",
+        "shortLabel": "SQL Server",
+        "category": "Advanced Programming",
+        "description": "Hands-on Microsoft SQL Server administration basics, T-SQL queries, normalization, and stored procedures.",
+        "syllabus": [
+          "Database Creation & Schema Normalization",
+          "SELECT, JOIN, GROUP BY & Aggregate Queries",
+          "Stored Procedures, Functions & Views",
+          "Backup, Restore & Basic Indexing"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Server",
+        "gradientFrom": "#0f766e",
+        "gradientTo": "#134e4a",
+        "enabled": true,
+        "order": 22,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-hardware",
+        "name": "Computer Hardware",
+        "shortLabel": "Computer Hardware",
+        "category": "Other Courses",
+        "description": "Learn PC assembly, component identification, operating system installation, diagnostics, and routine troubleshooting.",
+        "syllabus": [
+          "Motherboard, CPU, RAM & Storage Components",
+          "Desktop PC Assembling & BIOS Setup",
+          "OS Installation, Drivers & Software Setup",
+          "Troubleshooting, Maintenance & Safety"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Wrench",
+        "gradientFrom": "#10b981",
+        "gradientTo": "#047857",
+        "enabled": true,
+        "order": 23,
+        "featuredOnHome": true
+      },
+      {
+        "id": "course-networking",
+        "name": "Computer Networking",
+        "shortLabel": "Networking",
+        "category": "Other Courses",
+        "description": "Understand LAN/WAN fundamentals, cabling, IP addressing, router setup, sharing, and basic network troubleshooting.",
+        "syllabus": [
+          "Network Topologies, Devices & Cabling",
+          "IP Addressing, Subnetting & DHCP Basics",
+          "File, Printer Sharing & Wi-Fi Router Setup",
+          "Connectivity Diagnostics & Security Basics"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Network",
+        "gradientFrom": "#0891b2",
+        "gradientTo": "#155e75",
+        "enabled": true,
+        "order": 24,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-english-speaking",
+        "name": "English Speaking",
+        "shortLabel": "English Speaking",
+        "category": "Other Courses",
+        "description": "Improve everyday spoken English, workplace communication, confidence, vocabulary, and interview readiness.",
+        "syllabus": [
+          "Grammar Foundations & Sentence Building",
+          "Daily Conversation & Vocabulary Practice",
+          "Pronunciation, Listening & Confidence Building",
+          "Interview Preparation & Email Etiquette"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "MessageSquare",
+        "gradientFrom": "#9333ea",
+        "gradientTo": "#581c87",
+        "enabled": true,
+        "order": 25,
+        "featuredOnHome": false
+      },
+      {
+        "id": "course-computer-accounting",
+        "name": "Computer Accounting",
+        "shortLabel": "Computer Accounting",
+        "category": "Other Courses",
+        "description": "Combine accounting fundamentals with practical computer tools for billing, ledger handling, and office accounts.",
+        "syllabus": [
+          "Double-Entry Accounting Principles",
+          "Spreadsheet Accounting & Formulas",
+          "Computerized Voucher & Invoice Handling",
+          "Monthly Statements & Financial Summaries"
+        ],
+        "duration": "Contact institute for batch schedule",
+        "iconKey": "Landmark",
+        "gradientFrom": "#0d9488",
+        "gradientTo": "#0f172a",
+        "enabled": true,
+        "order": 26,
+        "featuredOnHome": false
+      }
+    ],
+    "services": {
+      "homeSectionVisible": true,
+      "homeSectionEyebrow": "Complete IT Solutions Under One Roof",
+      "homeSectionTitle": "Computer Repair, Sales & Service",
+      "homeSectionSubtitle": "Same-day diagnostics, genuine hardware upgrades, desktop & laptop sales, printers, CCTV security, and reliable on-site support in Nallasopara East.",
+      "homeCards": [
+        {
+          "id": "home-card-repair",
+          "title": "COMPUTER REPAIR",
+          "subtitle": "Diagnostics & Chip-to-Software Fixes",
+          "description": "Fast, reliable desktop and laptop repairs covering hardware faults, OS installation, virus removal, SSD/RAM upgrades, and safe data recovery.",
+          "items": [
+            "Desktop Repair",
+            "Laptop Repair",
+            "Hardware Repair",
+            "Software Installation",
+            "Windows Installation",
+            "Virus and Troubleshooting",
+            "RAM, SSD and HDD Upgrade",
+            "Data Backup and Recovery"
+          ],
+          "iconKey": "Wrench",
+          "accentFrom": "#1d4ed8",
+          "accentTo": "#06b6d4",
+          "viewButtonLabel": "View Services",
+          "targetCategoryId": "cat-laptop-desktop",
+          "whatsappButtonLabel": "WhatsApp Enquiry",
+          "whatsappMessage": "Hello Klik Computer, I want to enquire about Computer & Laptop Repair services.",
+          "enabled": true,
+          "order": 1
+        },
+        {
+          "id": "home-card-sales",
+          "title": "COMPUTER SALES",
+          "subtitle": "Systems, Components & Accessories",
+          "description": "New and refurbished desktops, laptops, computer components, printers, monitors, and everyday accessories. Enquire for current stock and pricing.",
+          "items": [
+            "Desktop Computers",
+            "Laptops",
+            "Refurbished Computers",
+            "Computer Components",
+            "Printers",
+            "Computer Accessories"
+          ],
+          "iconKey": "ShoppingBag",
+          "accentFrom": "#4f46e5",
+          "accentTo": "#7c3aed",
+          "viewButtonLabel": "View Services",
+          "targetCategoryId": "cat-components",
+          "whatsappButtonLabel": "WhatsApp Enquiry",
+          "whatsappMessage": "Hello Klik Computer, I want to enquire about Computer Sales and product availability.",
+          "enabled": true,
+          "order": 2
+        },
+        {
+          "id": "home-card-service",
+          "title": "COMPUTER SERVICE",
+          "subtitle": "On-Site Support, CCTV & Networking",
+          "description": "Complete home and office IT support including same-day on-site visits, CCTV setup, LAN & Wi-Fi networking, printer service, and annual maintenance.",
+          "items": [
+            "On-site Computer Service",
+            "CCTV Installation and Service",
+            "Networking Setup",
+            "Printer Service",
+            "Router and Wi-Fi Setup",
+            "Annual Maintenance Support"
+          ],
+          "iconKey": "ShieldCheck",
+          "accentFrom": "#0891b2",
+          "accentTo": "#2563eb",
+          "viewButtonLabel": "View Services",
+          "targetCategoryId": "cat-cctv",
+          "whatsappButtonLabel": "WhatsApp Enquiry",
+          "whatsappMessage": "Hello Klik Computer, I want to enquire about On-Site Computer Service, CCTV, or Networking setup.",
+          "enabled": true,
+          "order": 3
+        }
+      ],
+      "pageHeroTitle": "Computer Repair, Sales & Service",
+      "pageHeroSubtitle": "Complete IT Solutions Under One Roof",
+      "pageHeroDescription": "From laptop and desktop repairs to printer support, CCTV security systems, networking, accessories, and computer components — Klik Computer delivers dependable local service with transparent guidance.",
+      "pageHeroBannerImage": "/images/services-banner-ref.jpg",
+      "pageHeroBadgeText": "Same Day On-Site Service Available",
+      "categoriesSectionTitle": "Our Service & Product Categories",
+      "categoriesSectionSubtitle": "Browse our complete range of IT repair services, installation support, and technology hardware. For product items, please enquire for current availability.",
+      "categories": [
+        {
+          "id": "cat-laptop-desktop",
+          "code": "A",
+          "title": "Laptop & Desktop Services",
+          "subtitle": "Repair, Assembly, Upgrades & OS Setup",
+          "description": "Expert hardware troubleshooting, custom PC assembly, performance upgrades, operating system installation, virus cleanup, and data backup solutions.",
+          "iconKey": "Laptop",
+          "accentColor": "#1d4ed8",
+          "enabled": true,
+          "order": 1,
+          "items": [
+            {
+              "id": "srv-laptop-repair",
+              "name": "Laptop Repair",
+              "description": "Diagnostics and repair for display, keyboard, battery, charging, hinge, and overheating issues.",
+              "kind": "service",
+              "iconKey": "Laptop",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Laptop Repair.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "srv-desktop-repair",
+              "name": "Desktop Repair",
+              "description": "Complete desktop PC troubleshooting for power, boot, display, beep errors, and slow performance.",
+              "kind": "service",
+              "iconKey": "Monitor",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Desktop Repair.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "srv-pc-assembly",
+              "name": "Computer Assembly",
+              "description": "Custom desktop PC builds tailored for office work, accounting, CAD/CAM design, and everyday use.",
+              "kind": "service",
+              "iconKey": "Cpu",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Computer Assembly.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "srv-mobo-troubleshooting",
+              "name": "Motherboard Troubleshooting",
+              "description": "Fault finding for no-display, short-circuit, port failures, and BIOS configuration problems.",
+              "kind": "service",
+              "iconKey": "Settings",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Motherboard Troubleshooting.",
+              "enabled": true,
+              "order": 4
+            },
+            {
+              "id": "srv-hardware-upgrades",
+              "name": "Hardware Upgrades",
+              "description": "System performance evaluation and component upgrades to extend the life of existing PCs and laptops.",
+              "kind": "service",
+              "iconKey": "Zap",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Hardware Upgrades.",
+              "enabled": true,
+              "order": 5
+            },
+            {
+              "id": "srv-ram-upgrade",
+              "name": "RAM Upgrade",
+              "description": "Compatible memory expansion for smoother multitasking, accounting software, and design tools.",
+              "kind": "service",
+              "iconKey": "MemoryStick",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about RAM Upgrade.",
+              "enabled": true,
+              "order": 6
+            },
+            {
+              "id": "srv-ssd-hdd-install",
+              "name": "SSD/HDD Installation",
+              "description": "Fast SSD boot upgrades and extra HDD storage installation with optional OS cloning and setup.",
+              "kind": "service",
+              "iconKey": "HardDrive",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about SSD/HDD Installation.",
+              "enabled": true,
+              "order": 7
+            },
+            {
+              "id": "srv-windows-install",
+              "name": "Windows Installation",
+              "description": "Clean Windows setup with proper partitioning, drivers, essential updates, and security settings.",
+              "kind": "service",
+              "iconKey": "AppWindow",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Windows Installation.",
+              "enabled": true,
+              "order": 8
+            },
+            {
+              "id": "srv-software-install",
+              "name": "Software Installation",
+              "description": "Installation and configuration of office tools, accounting apps, antivirus, and utility software.",
+              "kind": "service",
+              "iconKey": "Layers",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Software Installation.",
+              "enabled": true,
+              "order": 9
+            },
+            {
+              "id": "srv-virus-removal",
+              "name": "Virus Removal",
+              "description": "Malware, adware, and popup removal along with browser cleanup and antivirus protection guidance.",
+              "kind": "service",
+              "iconKey": "ShieldCheck",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Virus Removal.",
+              "enabled": true,
+              "order": 10
+            },
+            {
+              "id": "srv-data-backup",
+              "name": "Data Backup",
+              "description": "Safe transfer and backup of important files, photos, Tally records, and office documents.",
+              "kind": "service",
+              "iconKey": "Database",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Data Backup and Recovery.",
+              "enabled": true,
+              "order": 11
+            }
+          ]
+        },
+        {
+          "id": "cat-printers",
+          "code": "B",
+          "title": "Printer Services",
+          "subtitle": "Sales, Setup, Repair & Supplies Support",
+          "description": "Support for home and office inkjet and laser printers including driver setup, wireless sharing, troubleshooting, and cartridge/toner guidance.",
+          "iconKey": "Printer",
+          "accentColor": "#4f46e5",
+          "enabled": true,
+          "order": 2,
+          "items": [
+            {
+              "id": "srv-printer-sales",
+              "name": "Printer Sales",
+              "description": "Guidance on choosing the right single-function or multifunction printer for home or office printing.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Printer",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Printer Sales and availability.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "srv-printer-install",
+              "name": "Printer Installation",
+              "description": "USB and Wi-Fi printer setup, driver installation, scanner configuration, and network sharing.",
+              "kind": "service",
+              "iconKey": "Settings",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Printer Installation.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "srv-printer-repair",
+              "name": "Printer Repair",
+              "description": "Fixes for paper jams, faded prints, connectivity drops, roller wear, and ink/head issues.",
+              "kind": "service",
+              "iconKey": "Wrench",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Printer Repair.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "srv-inkjet-printer",
+              "name": "Inkjet Printer",
+              "description": "Ink tank and inkjet color printers suitable for photos, school projects, and home documents.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Printer",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Inkjet Printer availability.",
+              "enabled": true,
+              "order": 4
+            },
+            {
+              "id": "srv-laser-printer",
+              "name": "Laser Printer",
+              "description": "High-speed monochrome and office laser printers built for regular billing and bulk documents.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "FileText",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Laser Printer availability.",
+              "enabled": true,
+              "order": 5
+            },
+            {
+              "id": "srv-cartridge-toner",
+              "name": "Cartridge and Toner Support",
+              "description": "Assistance with compatible ink bottles, cartridges, toner replacements, and print quality checks.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Box",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Cartridge and Toner Support.",
+              "enabled": true,
+              "order": 6
+            }
+          ]
+        },
+        {
+          "id": "cat-cctv",
+          "code": "C",
+          "title": "CCTV & Security Systems",
+          "subtitle": "Dome, Bullet Cameras, DVR/NVR & Remote View",
+          "description": "Complete surveillance setup for shops, offices, classes, and homes — including camera selection, cabling, recorder setup, and mobile viewing.",
+          "iconKey": "Camera",
+          "accentColor": "#7c3aed",
+          "enabled": true,
+          "order": 3,
+          "items": [
+            {
+              "id": "srv-cctv-sales",
+              "name": "CCTV Camera Sales",
+              "description": "Dome and bullet surveillance camera options suited for indoor rooms and outdoor entrances.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Camera",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about CCTV Camera Sales and availability.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "srv-cctv-install",
+              "name": "CCTV Installation",
+              "description": "Neat camera mounting, power routing, cabling, angle calibration, and recording verification.",
+              "kind": "service",
+              "iconKey": "Video",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about CCTV Installation.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "srv-cctv-repair",
+              "name": "CCTV Repair",
+              "description": "Troubleshooting blank feeds, adapter faults, damaged connectors, and hard disk recording errors.",
+              "kind": "service",
+              "iconKey": "Wrench",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about CCTV Repair.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "srv-dvr-setup",
+              "name": "DVR Setup",
+              "description": "Configuration of analog/HD DVR boxes, surveillance storage formatting, and playback schedules.",
+              "kind": "service",
+              "iconKey": "Server",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about DVR Setup.",
+              "enabled": true,
+              "order": 4
+            },
+            {
+              "id": "srv-nvr-setup",
+              "name": "NVR Setup",
+              "description": "IP camera NVR configuration, PoE switch integration, and continuous recording optimization.",
+              "kind": "service",
+              "iconKey": "HardDrive",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about NVR Setup.",
+              "enabled": true,
+              "order": 5
+            },
+            {
+              "id": "srv-cctv-networking",
+              "name": "CCTV Networking",
+              "description": "Router port configuration, local LAN connectivity, and stable internet linking for security units.",
+              "kind": "service",
+              "iconKey": "Network",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about CCTV Networking.",
+              "enabled": true,
+              "order": 6
+            },
+            {
+              "id": "srv-remote-view",
+              "name": "Remote Viewing Setup",
+              "description": "Secure mobile app and laptop setup so you can monitor your cameras live from anywhere.",
+              "kind": "service",
+              "iconKey": "Smartphone",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about CCTV Remote Viewing Setup.",
+              "enabled": true,
+              "order": 7
+            }
+          ]
+        },
+        {
+          "id": "cat-networking",
+          "code": "D",
+          "title": "Networking & Internet",
+          "subtitle": "LAN, Wi-Fi Routers, Switches & Office Setup",
+          "description": "Stable wired and wireless networking for homes, cyber cafes, tuition centers, and small offices with clean cabling and troubleshooting.",
+          "iconKey": "Network",
+          "accentColor": "#0284c7",
+          "enabled": true,
+          "order": 4,
+          "items": [
+            {
+              "id": "srv-lan-networking",
+              "name": "LAN Networking",
+              "description": "Structured Ethernet cabling, RJ45 crimping, wall sockets, and reliable wired connectivity.",
+              "kind": "service",
+              "iconKey": "Cable",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about LAN Networking.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "srv-wifi-router",
+              "name": "Wi-Fi Router Setup",
+              "description": "Router installation, dual-band Wi-Fi tuning, password security, and coverage placement advice.",
+              "kind": "service",
+              "iconKey": "Router",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Wi-Fi Router Setup.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "srv-switch-install",
+              "name": "Network Switch Installation",
+              "description": "Expansion of wired ports for multiple computers, printers, and CCTV recorders using switches.",
+              "kind": "service",
+              "iconKey": "Server",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Network Switch Installation.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "srv-internet-setup",
+              "name": "Internet Setup",
+              "description": "Broadband configuration, IP/DNS setup, and connecting desktops, laptops, and smart devices.",
+              "kind": "service",
+              "iconKey": "Wifi",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Internet Setup.",
+              "enabled": true,
+              "order": 4
+            },
+            {
+              "id": "srv-net-troubleshooting",
+              "name": "Network Troubleshooting",
+              "description": "Resolving frequent disconnections, slow LAN speed, IP conflicts, and printer sharing drops.",
+              "kind": "service",
+              "iconKey": "Wrench",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Network Troubleshooting.",
+              "enabled": true,
+              "order": 5
+            },
+            {
+              "id": "srv-office-networking",
+              "name": "Office Networking",
+              "description": "Shared file folders, centralized printer access, and multi-system office LAN planning.",
+              "kind": "service",
+              "iconKey": "Globe",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Office Networking.",
+              "enabled": true,
+              "order": 6
+            }
+          ]
+        },
+        {
+          "id": "cat-accessories",
+          "code": "E",
+          "title": "Computer Accessories",
+          "subtitle": "Peripherals, Audio, Cables & USB Gear",
+          "description": "Essential daily computer peripherals, audio gear, cables, connectors, and portable storage devices. Stock varies — enquire for availability.",
+          "iconKey": "Headphones",
+          "accentColor": "#0891b2",
+          "enabled": true,
+          "order": 5,
+          "items": [
+            {
+              "id": "acc-keyboard",
+              "name": "Keyboard",
+              "description": "Wired and wireless keyboards for comfortable office work, typing practice, and desktop setups.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Keyboard",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Keyboard availability.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "acc-mouse",
+              "name": "Mouse",
+              "description": "Optical wired and compact wireless mice suitable for laptops, desktops, and daily computing.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Mouse",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Mouse availability.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "acc-speakers",
+              "name": "Speakers",
+              "description": "Compact USB desktop speakers and portable speakers for clear audio playback.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Speaker",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Speakers availability.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "acc-headphones",
+              "name": "Headphones",
+              "description": "Wired earphones, neckbands, and headphones for online classes, calls, and everyday listening.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Headphones",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Headphones availability.",
+              "enabled": true,
+              "order": 4
+            },
+            {
+              "id": "acc-webcam",
+              "name": "Webcam",
+              "description": "USB webcams for desktop video meetings, interviews, and online training sessions.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Webcam",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Webcam availability.",
+              "enabled": true,
+              "order": 5
+            },
+            {
+              "id": "acc-usb",
+              "name": "USB Accessories",
+              "description": "USB hubs, card readers, Bluetooth dongles, Wi-Fi adapters, and everyday USB utilities.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Usb",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about USB Accessories availability.",
+              "enabled": true,
+              "order": 6
+            },
+            {
+              "id": "acc-cables",
+              "name": "Cables and Connectors",
+              "description": "HDMI, VGA, LAN/Ethernet patch cables, power cords, USB cables, and display adapters.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Cable",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Cables and Connectors availability.",
+              "enabled": true,
+              "order": 7
+            },
+            {
+              "id": "acc-storage",
+              "name": "Storage Devices",
+              "description": "Pen drives / USB flash drives, memory cards, and portable external backup storage options.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "HardDrive",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Storage Devices availability.",
+              "enabled": true,
+              "order": 8
+            },
+            {
+              "id": "acc-other",
+              "name": "Other Computer Accessories",
+              "description": "Laptop chargers, mouse pads, cooling pads, cleaning kits, and related workstation add-ons.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "ShoppingBag",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Computer Accessories availability.",
+              "enabled": true,
+              "order": 9
+            }
+          ]
+        },
+        {
+          "id": "cat-components",
+          "code": "F",
+          "title": "Computer Components",
+          "subtitle": "Internal PC Parts & Replacement Hardware",
+          "description": "Core internal desktop and laptop parts for new builds, repairs, and upgrades. Contact us to confirm compatibility and current availability.",
+          "iconKey": "Cpu",
+          "accentColor": "#2563eb",
+          "enabled": true,
+          "order": 6,
+          "items": [
+            {
+              "id": "cmp-ram",
+              "name": "RAM",
+              "description": "Desktop and laptop memory modules for faster multitasking and smoother software execution.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "MemoryStick",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about RAM availability and compatibility.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "cmp-ssd",
+              "name": "SSD",
+              "description": "SATA and NVMe solid-state drives for quick boot times and responsive application loading.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Zap",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about SSD availability.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "cmp-hdd",
+              "name": "HDD",
+              "description": "Internal desktop, laptop, and surveillance hard disk drives for large-capacity storage.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "HardDrive",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about HDD availability.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "cmp-motherboard",
+              "name": "Motherboard",
+              "description": "Replacement and upgrade motherboards matched to your processor and cabinet form factor.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Layers",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Motherboard availability.",
+              "enabled": true,
+              "order": 4
+            },
+            {
+              "id": "cmp-processor",
+              "name": "Processor",
+              "description": "CPU options for office PCs, accounting systems, graphic design, and CAD workstations.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Cpu",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Processor availability.",
+              "enabled": true,
+              "order": 5
+            },
+            {
+              "id": "cmp-smps",
+              "name": "SMPS / Power Supply",
+              "description": "Replacement desktop power supply units for stable, safe component power delivery.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Zap",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about SMPS / Power Supply availability.",
+              "enabled": true,
+              "order": 6
+            },
+            {
+              "id": "cmp-cabinet",
+              "name": "Cabinet",
+              "description": "Standard office and mid-tower desktop PC cabinets with clean front USB and airflow design.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Box",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Desktop Cabinet availability.",
+              "enabled": true,
+              "order": 7
+            },
+            {
+              "id": "cmp-cooling-fans",
+              "name": "Cooling Fans",
+              "description": "CPU coolers and case cooling fans to prevent overheating and maintain quiet operation.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Fan",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Cooling Fans availability.",
+              "enabled": true,
+              "order": 8
+            },
+            {
+              "id": "cmp-other",
+              "name": "Other Hardware Components",
+              "description": "Graphics cards, CMOS batteries, optical drives, internal cables, and laptop replacement parts.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Settings",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Computer Hardware Components availability.",
+              "enabled": true,
+              "order": 9
+            }
+          ]
+        },
+        {
+          "id": "cat-other-tech",
+          "code": "G",
+          "title": "Other Technology Products",
+          "subtitle": "Monitors, Tablets & Complete Computing Devices",
+          "description": "Additional technology devices featured in our service showcase including display monitors, tablets, desktop bundles, and related devices.",
+          "iconKey": "Tablet",
+          "accentColor": "#5b21b6",
+          "enabled": true,
+          "order": 7,
+          "items": [
+            {
+              "id": "oth-monitors",
+              "name": "Computer Monitors",
+              "description": "LED and HD display monitors for desktop setups, dual-screen work, and CCTV viewing.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Monitor",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Computer Monitors availability.",
+              "enabled": true,
+              "order": 1
+            },
+            {
+              "id": "oth-tablets",
+              "name": "Tablets",
+              "description": "Support and enquiry for everyday tablets suited for reading, browsing, and online learning.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Tablet",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Tablets availability.",
+              "enabled": true,
+              "order": 2
+            },
+            {
+              "id": "oth-desktop-sets",
+              "name": "Desktop & Refurbished Systems",
+              "description": "Complete tower, monitor, keyboard, and mouse setups for homes, shops, and offices.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Laptop",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Desktop & Refurbished Systems availability.",
+              "enabled": true,
+              "order": 3
+            },
+            {
+              "id": "oth-smart-devices",
+              "name": "Mobile & Display Devices",
+              "description": "Basic device connectivity, data transfer, backup, and accessory support enquiries.",
+              "kind": "product",
+              "availabilityNote": "Enquire for Availability",
+              "iconKey": "Smartphone",
+              "buttonLabel": "Enquire on WhatsApp",
+              "whatsappMessage": "Hello Klik Computer, I want to enquire about Mobile & Display Devices availability.",
+              "enabled": true,
+              "order": 4
+            }
+          ]
+        }
+      ],
+      "galleryTitle": "Service & Product Showcase",
+      "gallerySubtitle": "A glimpse of our computer repair, sales, CCTV, printer, and accessories lineup. Upload more real shop and product photos via Admin > Services & Sales.",
+      "gallery": [
+        {
+          "id": "sgal-banner",
+          "title": "Same Day On-Site Service Showcase",
+          "caption": "Desktop repair, printers, CCTV cameras, DVR/NVR, HDD storage, monitors, tablets, keyboards, mice, speakers, USB drives & cables.",
+          "imageUrl": "/images/services-banner-ref.jpg",
+          "visible": true,
+          "order": 1
+        },
+        {
+          "id": "sgal-workstation",
+          "title": "Desktop Workstation & Setup",
+          "caption": "Custom desktop assemblies, monitors, and office workstation setups.",
+          "imageUrl": "/images/hero-workstation.jpg",
+          "visible": true,
+          "order": 2
+        },
+        {
+          "id": "sgal-laptop",
+          "title": "Laptop Repair & Upgrades",
+          "caption": "Professional laptop diagnostics, SSD/RAM upgrades, and Windows installation.",
+          "imageUrl": "/images/about-laptop.jpg",
+          "visible": true,
+          "order": 3
+        }
+      ],
+      "whyTitle": "Why Choose Klik Computer",
+      "whySubtitle": "Reliable local IT support backed by hands-on hardware knowledge and honest recommendations.",
+      "whyItems": [
+        {
+          "id": "why-1",
+          "title": "Same-Day On-Site Support",
+          "description": "Fast doorstep diagnosis and troubleshooting for homes, shops, and small offices.",
+          "iconKey": "Zap",
+          "enabled": true
+        },
+        {
+          "id": "why-2",
+          "title": "Complete IT Under One Roof",
+          "description": "Repair, upgrades, printers, CCTV security, networking, accessories, and training in one place.",
+          "iconKey": "ShieldCheck",
+          "enabled": true
+        },
+        {
+          "id": "why-3",
+          "title": "Transparent Guidance",
+          "description": "Clear problem explanation, compatible part selection, and honest availability confirmation.",
+          "iconKey": "CheckCircle2",
+          "enabled": true
+        },
+        {
+          "id": "why-4",
+          "title": "Experienced Technical Team",
+          "description": "Practical hardware and software expertise from the trainers behind Klik Computer.",
+          "iconKey": "Wrench",
+          "enabled": true
+        }
+      ],
+      "enquiryTitle": "Service & Product Enquiry",
+      "enquirySubtitle": "Need laptop repair, printer support, CCTV installation, or product availability? Submit your request below or message us directly on WhatsApp."
+    },
+    "about": {
+      "visible": true,
+      "title": "About Klik Computer",
+      "paragraphs": [
+        "Klik Computer is a professional computer training institute and technology service center in Nallasopara East dedicated to delivering quality education alongside reliable repair, sales, and IT support.",
+        "Our goal is to equip every student with job-ready computer, accounting, design, and programming skills while providing complete computer solutions under one roof."
+      ],
+      "highlights": [
+        "Experienced Faculty & Technicians",
+        "Practical Training",
+        "Repair, Sales & On-Site Service",
+        "Job Assistance"
+      ],
+      "imageUrl": "/images/about-laptop.webp",
+      "ctaLabel": "Know More"
+    },
+    "offer": {
+      "enabled": true,
+      "deleted": false,
+      "sectionTitle": "Special Offer",
+      "offerHeading": "1 + 1 Offer",
+      "hindiTagline": "एक प्रवेश पर दूसरा प्रवेश निःशुल्क !",
+      "ribbonText": "Limited Time Offer",
+      "description": "Enquire with Klik Computer for current 1 + 1 admission offer terms, eligible courses, and available batch timings.",
+      "buttonLabel": "Claim Offer on WhatsApp",
+      "whatsappMessage": "Hello Klik Computer, I saw the 1+1 Special Offer on your website. Please share the offer details and eligible courses.",
+      "gradientFrom": "#5b21b6",
+      "gradientTo": "#db2777"
+    },
+    "offerBanner": {
+      "enabled": true,
+      "heading": "SPECIAL ADMISSION OFFER – ADMISSION 1 + 1 FREE!",
+      "description": "Enroll One Student and Get One Admission FREE! Limited Period Offer – Contact Us Today!",
+      "emoji": "🎉",
+      "imageUrl": "",
+      "bgColorStart": "#081548",
+      "bgColorEnd": "#5b21b6",
+      "textColor": "#ffffff",
+      "accentColor": "#ffd426",
+      "borderColor": "#ffd426",
+      "gradientPreset": "royal-purple-gold",
+      "fontSize": "normal",
+      "speedSeconds": 26,
+      "direction": "rtl",
+      "heightPx": 44,
+      "showWhatsappButton": true,
+      "buttonLabel": "Claim Offer",
+      "whatsappMessage": "Hello Klik Computer, I saw the SPECIAL ADMISSION OFFER (1 + 1 FREE) banner on your website. Please share the details.",
+      "enableExpiry": false,
+      "startDate": "",
+      "expiryDate": ""
+    },
+    "admissionPopup": {
+      "enabled": true,
+      "heading": "🎉 SPECIAL ADMISSION OFFER!",
+      "mainOffer": "ADMISSION 1 + 1 FREE",
+      "description": "Take Admission for One Student and Get One More Admission FREE! Practical computer training with expert faculty and job assistance.",
+      "badgeText": "LIMITED TIME OFFER",
+      "countdownText": "Offer valid for new batches only — enquire today!",
+      "buttonLabel": "ENROLL NOW",
+      "closeButtonLabel": "CLOSE",
+      "whatsappMessage": "Hello Klik Computer, I saw the ADMISSION 1 + 1 FREE popup offer on your website. I would like to enroll and get full batch details.",
+      "imageUrl": "/images/ref-training-lab.webp",
+      "showImage": true,
+      "bgColor": "#061448",
+      "bgColorEnd": "#3b1578",
+      "gradientEnabled": true,
+      "headingColor": "#ffd426",
+      "offerTextColor": "#ffffff",
+      "textColor": "#dbeafe",
+      "buttonBgColor": "#ffd426",
+      "buttonTextColor": "#07123d",
+      "borderColor": "#ffd426",
+      "frameStyle": "gold-premium",
+      "shadowStyle": "strong",
+      "glowEnabled": true,
+      "fontSizeScale": "normal",
+      "imageSize": "medium",
+      "imagePosition": "left",
+      "popupWidth": "normal",
+      "popupHeight": "auto",
+      "borderRadius": "rounded-2xl",
+      "delaySeconds": 2,
+      "autoCloseSeconds": 8,
+      "frequency": "once_per_session",
+      "cooldownMinutes": 60,
+      "deviceTarget": "all",
+      "enableExpiry": false,
+      "startDate": "",
+      "expiryDate": "",
+      "showCloseButton": true,
+      "showWhatsappButton": true
+    },
+    "promoOffers": [
+      {
+        "id": "promo-1-plus-1",
+        "title": "Admission 1 + 1 Free",
+        "badgeText": "LIMITED TIME OFFER",
+        "heading": "🎉 SPECIAL ADMISSION OFFER!",
+        "mainOffer": "ADMISSION 1 + 1 FREE",
+        "description": "Enroll One Student and Get One More Admission FREE! Limited period admission offer for upcoming batches.",
+        "emoji": "🎉",
+        "imageUrl": "/images/ref-training-lab.webp",
+        "buttonLabel": "ENROLL NOW",
+        "whatsappMessage": "Hello Klik Computer, I want to enquire about the ADMISSION 1 + 1 FREE offer and available courses.",
+        "target": "both",
+        "priority": 1,
+        "active": true,
+        "enableExpiry": false,
+        "startDate": "",
+        "expiryDate": ""
+      },
+      {
+        "id": "promo-repair-checkup",
+        "title": "Laptop & Desktop Service Special",
+        "badgeText": "IT SERVICES",
+        "heading": "Complete IT Solutions Under One Roof",
+        "mainOffer": "Laptop, PC, Printer & CCTV Service",
+        "description": "Fast diagnostics, SSD/RAM upgrades, CCTV installation, networking setup, and computer accessories.",
+        "emoji": "💻",
+        "imageUrl": "/images/ref-it-hardware.webp",
+        "buttonLabel": "BOOK SERVICE",
+        "whatsappMessage": "Hello Klik Computer, I would like to enquire about Computer Repair, Sales & Service.",
+        "target": "none",
+        "priority": 2,
+        "active": false,
+        "enableExpiry": false,
+        "startDate": "",
+        "expiryDate": ""
+      }
+    ],
+    "featuresSection": {
+      "title": "Our Features",
+      "subtitle": "Trusted computer training and complete IT service solutions built for students, homes, and local businesses.",
+      "visible": true
+    },
+    "features": [
+      {
+        "id": "feat-1",
+        "title": "Computer Training",
+        "description": "Practical lab-based learning from Basic IT & Tally to CAD/CAM and programming.",
+        "iconKey": "GraduationCap",
+        "enabled": true,
+        "order": 1
+      },
+      {
+        "id": "feat-2",
+        "title": "Laptop & Desktop Repair",
+        "description": "Fast diagnostics, hardware fixes, OS setup, and SSD/RAM performance upgrades.",
+        "iconKey": "Laptop",
+        "enabled": true,
+        "order": 2
+      },
+      {
+        "id": "feat-3",
+        "title": "Installation & Troubleshooting",
+        "description": "Windows installation, software configuration, virus removal, and data backup.",
+        "iconKey": "Wrench",
+        "enabled": true,
+        "order": 3
+      },
+      {
+        "id": "feat-4",
+        "title": "Networking",
+        "description": "LAN cabling, Wi-Fi router setup, switch installation, and office network sharing.",
+        "iconKey": "Network",
+        "enabled": true,
+        "order": 4
+      },
+      {
+        "id": "feat-5",
+        "title": "Printer Services",
+        "description": "Inkjet and laser printer setup, repair, wireless sharing, and cartridge guidance.",
+        "iconKey": "Printer",
+        "enabled": true,
+        "order": 5
+      },
+      {
+        "id": "feat-6",
+        "title": "CCTV Solutions",
+        "description": "Dome & bullet camera setup, DVR/NVR configuration, and mobile remote viewing.",
+        "iconKey": "Camera",
+        "enabled": true,
+        "order": 6
+      },
+      {
+        "id": "feat-7",
+        "title": "English & Hindi Typing",
+        "description": "Structured keyboard practice focused on posture, speed, and office accuracy.",
+        "iconKey": "Keyboard",
+        "enabled": true,
+        "order": 7
+      },
+      {
+        "id": "feat-8",
+        "title": "Career Guidance",
+        "description": "Skill-building and job assistance focused on government and private office roles.",
+        "iconKey": "Briefcase",
+        "enabled": true,
+        "order": 8
+      }
+    ],
+    "gallerySection": {
+      "title": "Our Gallery",
+      "subtitle": "Our Learning Environment & Showcase",
+      "buttonLabel": "View All Photos",
+      "visible": true
+    },
+    "gallery": [
+      {
+        "id": "gal-ref-1",
+        "title": "Klik Computer Brand Showcase",
+        "caption": "Reference visual banner showing courses, offers, and learning overview. Upload actual classroom photographs via Admin > Gallery.",
+        "category": "Institute Showcase",
+        "imageUrl": "/assets/aistudio/WhatsApp_Image_2026-12-19_at_7.36.35_PM_dacd531e.jpeg",
+        "visible": true,
+        "order": 1
+      },
+      {
+        "id": "gal-ref-2",
+        "title": "Responsive Multi-Device Experience",
+        "caption": "Optimized layout across desktop, tablet, and mobile devices.",
+        "category": "Digital Showcase",
+        "imageUrl": "/assets/aistudio/WhatsApp_Image_2026-12-19_at_7.36.36_PM_9382090c.jpeg",
+        "visible": true,
+        "order": 2
+      },
+      {
+        "id": "gal-service-banner",
+        "title": "Repair, Sales & Service Showcase",
+        "caption": "Same-day on-site computer repair, printers, CCTV cameras, networking, components, and accessories.",
+        "category": "Technology Services",
+        "imageUrl": "/images/services-banner-ref.jpg",
+        "visible": true,
+        "order": 3
+      },
+      {
+        "id": "gal-workstation",
+        "title": "Practical Workstation Setup",
+        "caption": "Modern computing concept representing hands-on training at Klik Computer.",
+        "category": "Training Visuals",
+        "imageUrl": "/images/hero-workstation.webp",
+        "visible": true,
+        "order": 4
+      },
+      {
+        "id": "gal-laptop",
+        "title": "Digital Learning System",
+        "caption": "Technology-focused visual representing office, design, and coding courses.",
+        "category": "Training Visuals",
+        "imageUrl": "/images/about-laptop.webp",
+        "visible": true,
+        "order": 5
+      }
+    ],
+    "testimonialsSection": {
+      "title": "What Our Students Say",
+      "subtitle": "Verified student feedback added by the institute administrator.",
+      "visible": true,
+      "autoRotate": true
+    },
+    "testimonials": [],
+    "contact": {
+      "instituteName": "Klik Computer",
+      "subtitle": "Professional Computer Training & Technology Services",
+      "phone": "9175547890",
+      "whatsappNumber": "919175547890",
+      "whatsappDefaultMessage": "Hello Klik Computer, I would like to enquire about computer training courses and repair/sales/service.",
+      "address": "Shop No. 3, Kargil Road, Sharma Wadi, Near Yadav Parking, Nallasopara East, Maharashtra - 401209",
+      "addressShort": "Shop No. 3, Kargil Road, Sharma Wadi, Near Yadav Parking, Nallasopara East - 401209",
+      "timings": "Mon - Sat : 8 AM - 10 PM",
+      "email": "info@klikcomputer.in",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Shop+No+3+Kargil+Road+Sharma+Wadi+Near+Yadav+Parking+Nallasopara+East+Maharashtra+401209",
+      "enquiryTitle": "Admission & Service Enquiry",
+      "enquirySubtitle": "Have a question about courses, computer repair, product availability, or our current offer? Send an enquiry or message us directly on WhatsApp.",
+      "logoUrl": "/images/klik-logo.webp",
+      "socials": {
+        "youtube": "https://www.youtube.com",
+        "facebook": "https://www.facebook.com",
+        "whatsapp": "https://wa.me/919175547890",
+        "google": "https://www.google.com/maps/search/?api=1&query=Klik+Computer+Nallasopara+East"
+      }
+    },
+    "footer": {
+      "tagline": "Professional computer training, repair, sales & IT services in Nallasopara East — Basic IT, Tally & GST, DTP, CAD/CAM, Programming, Printers, CCTV, Hardware & Networking.",
+      "copyrightText": "© Klik Computer. All rights reserved.",
+      "showQuickLinks": true,
+      "showSocialLinks": true,
+      "showAdminLink": true
+    },
+    "theme": {
+      "primaryNavy": "#081548",
+      "royalBlue": "#11329e",
+      "electricBlue": "#1b6dff",
+      "accentPurple": "#5b21b6",
+      "accentGold": "#ffd426",
+      "animationsEnabled": true,
+      "shineEffectsEnabled": true,
+      "backgroundEffectsEnabled": true,
+      "hoverEffectsEnabled": true,
+      "animationIntensity": "medium",
+      "transitionSpeed": "normal"
+    },
+    "seo": {
+      "title": "Klik Computer | Computer Training, Repair, Sales & Service",
+      "description": "Klik Computer in Nallasopara East, Maharashtra offers practical computer training (Tally Prime & GST, DTP, AutoCAD, SolidWorks, UG NX, PowerMILL, Programming) plus Laptop/Desktop Repair, Sales, Printers, CCTV & Networking.",
+      "keywords": "Klik Computer, Nallasopara East computer training, computer repair Nallasopara, laptop repair, CCTV installation, printer service, Tally Prime GST, AutoCAD SolidWorks",
+      "ogTitle": "Klik Computer — Computer Training, Repair, Sales & Service",
+      "ogDescription": "Professional computer training & technology services in Nallasopara East. Complete IT solutions under one roof."
+    }
+  },
+  "enquiries": []
+}

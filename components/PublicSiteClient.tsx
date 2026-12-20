@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { Fragment, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
   ArrowUp,
@@ -10,6 +10,13 @@ import {
   Phone,
 } from 'lucide-react';
 import type { CourseCategory, SiteContent } from '@/lib/cms-types';
+import {
+  findSectionElement,
+  getOrderedPageSections,
+  isPageSectionVisible,
+  type PageSectionKey,
+  SECTION_METADATA,
+} from '@/lib/navigation-order';
 import {
   buildTelUrl,
   buildWhatsAppUrl,
@@ -41,9 +48,15 @@ export function PublicSiteClient({
   const [content, setContent] = useState<SiteContent>(initialContent);
   const [selectedCategory, setSelectedCategory] = useState<CourseCategory | 'All'>('All');
   const [prefilledCourse, setPrefilledCourse] = useState('');
-  const [activeSection, setActiveSection] = useState('home-hero');
+  const [activeSection, setActiveSection] = useState<string>('home');
   const [scrollProgress, setScrollProgress] = useState(0);
   const [showBackToTop, setShowBackToTop] = useState(false);
+
+  // Single source of truth: page section order always mirrors the Navigation Manager
+  const orderedSections = useMemo(
+    () => getOrderedPageSections(content),
+    [content]
+  );
 
   // Real-time live content updates via SSE + visibility refetch (no unnecessary background polling)
   useEffect(() => {
@@ -55,7 +68,9 @@ export function PublicSiteClient({
         if (!res.ok) return;
         const latest = (await res.json()) as SiteContent;
         setContent((prev) =>
-          latest.version !== prev.version || latest.publishedAt !== prev.publishedAt
+          latest.version !== prev.version ||
+          latest.publishedAt !== prev.publishedAt ||
+          latest.updatedAt !== prev.updatedAt
             ? latest
             : prev
         );
@@ -89,16 +104,30 @@ export function PublicSiteClient({
     }
   }, [content.seo?.title]);
 
-  // Throttled scroll progress indicator + back-to-top + active section tracking
+  // Support direct hash links on initial load or when hash changes (e.g., /#offers, /#service)
   useEffect(() => {
-    const sectionIds = [
-      'home-hero',
-      'courses',
-      'about',
-      'offers',
-      'gallery',
-      'contact',
-    ];
+    const scrollToCurrentHash = () => {
+      const hash = window.location.hash;
+      if (!hash || hash === '#') return;
+      const el = findSectionElement(hash);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    };
+
+    const timer = window.setTimeout(scrollToCurrentHash, 120);
+    window.addEventListener('hashchange', scrollToCurrentHash);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener('hashchange', scrollToCurrentHash);
+    };
+  }, [orderedSections]);
+
+  // Throttled scroll progress indicator + back-to-top + dynamic active section tracking
+  useEffect(() => {
+    const visibleSectionKeys = orderedSections.filter((key) =>
+      isPageSectionVisible(key, content)
+    );
 
     let rafId = 0;
     const updateScrollState = () => {
@@ -112,16 +141,26 @@ export function PublicSiteClient({
       const nextTop = scrollTop > 420;
       setShowBackToTop((prev) => (prev === nextTop ? prev : nextTop));
 
-      for (let i = sectionIds.length - 1; i >= 0; i--) {
-        const el = document.getElementById(sectionIds[i]);
+      // Evaluate sections in their ACTUAL published top-to-bottom order
+      let currentKey: PageSectionKey | null = visibleSectionKeys[0] || null;
+      const threshold = window.innerWidth >= 768 ? 165 : 130;
+
+      for (const key of visibleSectionKeys) {
+        const meta = SECTION_METADATA[key];
+        const el =
+          document.getElementById(meta.canonicalId) ||
+          meta.legacyIds.map((id) => document.getElementById(id)).find(Boolean) ||
+          null;
         if (el) {
           const rect = el.getBoundingClientRect();
-          if (rect.top <= 160) {
-            const nextSection = sectionIds[i];
-            setActiveSection((prev) => (prev === nextSection ? prev : nextSection));
-            break;
+          if (rect.top <= threshold) {
+            currentKey = key;
           }
         }
+      }
+
+      if (currentKey) {
+        setActiveSection((prev) => (prev === currentKey ? prev : currentKey));
       }
     };
 
@@ -137,20 +176,11 @@ export function PublicSiteClient({
       window.removeEventListener('scroll', onScroll);
       if (rafId) window.cancelAnimationFrame(rafId);
     };
-  }, []);
+  }, [orderedSections, content]);
 
-  const offerActive = content.offer.enabled && !content.offer.deleted;
-  const aboutActive = content.about.visible;
   const featuresActive =
     content.featuresSection.visible &&
     content.features.some((f) => f.enabled);
-  const aboutOfferCount = [aboutActive, offerActive].filter(Boolean).length;
-
-  // Dynamic responsive grid class so disabling/deleting the 1+1 Offer cleanly
-  // eliminates blank space and expands About Us automatically.
-  const aboutOfferGridClass =
-    aboutOfferCount === 2 ? 'grid-cols-1 lg:grid-cols-12' : 'grid-cols-1';
-
   const galleryActive = content.gallerySection.visible;
   const testimonialsActive = content.testimonialsSection.visible;
 
@@ -162,7 +192,130 @@ export function PublicSiteClient({
 
   const handleEnquireCourse = (courseName: string) => {
     setPrefilledCourse(courseName);
-    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+    findSectionElement('contact')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
+  /**
+   * Render each complete section by its stable canonical key.
+   * Wrapping each slot with its stable canonical DOM `id` ensures direct links,
+   * scroll targets, and vertical DOM order always stay 100% synchronized.
+   */
+  const renderSection = (key: PageSectionKey) => {
+    switch (key) {
+      case 'home':
+        if (content.hero.visible === false) return null;
+        return (
+          <div
+            id="home"
+            data-section-key="home"
+            className="klik-section-anchor"
+          >
+            <HeroSection content={content} />
+          </div>
+        );
+
+      case 'courses':
+        if (!content.coursesSection.visible) return null;
+        return (
+          <div
+            data-section-key="courses"
+            className="klik-section-anchor"
+          >
+            <CoursesSection
+              content={content}
+              selectedCategory={selectedCategory}
+              onCategoryChange={setSelectedCategory}
+              onEnquireCourse={handleEnquireCourse}
+            />
+          </div>
+        );
+
+      case 'service':
+        if (!content.services?.homeSectionVisible) return null;
+        return (
+          <div
+            id="service"
+            data-section-key="service"
+            className="klik-section-anchor"
+          >
+            <HomeServicesSection content={content} />
+            {featuresActive && <FeaturesSection content={content} />}
+          </div>
+        );
+
+      case 'about':
+        if (!content.about.visible) return null;
+        return (
+          <section
+            data-section-key="about"
+            className="py-8 md:py-10 bg-[#eef3fb] klik-section-anchor"
+          >
+            <div className="max-w-[1380px] mx-auto px-4 lg:px-6">
+              <AboutSection content={content} />
+            </div>
+          </section>
+        );
+
+      case 'offers':
+        if (!content.offer.enabled || content.offer.deleted) return null;
+        return (
+          <section
+            data-section-key="offers"
+            className="py-8 md:py-10 bg-[#eef3fb] klik-section-anchor"
+          >
+            <div className="max-w-[920px] mx-auto px-4 lg:px-6">
+              <OfferSection content={content} />
+            </div>
+          </section>
+        );
+
+      case 'gallery':
+        if (!galleryActive && !testimonialsActive) return null;
+        return (
+          <section
+            data-section-key="gallery"
+            className="py-6 md:py-8 bg-[#eef3fb] klik-section-anchor"
+          >
+            <div className="max-w-[1380px] mx-auto px-4 lg:px-6">
+              <div
+                className={`grid gap-5 items-stretch ${
+                  galleryActive && testimonialsActive
+                    ? 'grid-cols-1 lg:grid-cols-12'
+                    : 'grid-cols-1'
+                }`}
+              >
+                {galleryActive && (
+                  <div className={testimonialsActive ? 'lg:col-span-8' : ''}>
+                    <GallerySection content={content} />
+                  </div>
+                )}
+                {testimonialsActive && (
+                  <div className={galleryActive ? 'lg:col-span-4' : ''}>
+                    <TestimonialsSection content={content} />
+                  </div>
+                )}
+              </div>
+            </div>
+          </section>
+        );
+
+      case 'contact':
+        return (
+          <div
+            data-section-key="contact"
+            className="klik-section-anchor"
+          >
+            <ContactSection
+              content={content}
+              selectedCourse={prefilledCourse}
+              onSelectCourse={setPrefilledCourse}
+            />
+          </div>
+        );
+
+      default:
+        return null;
+    }
   };
 
   return (
@@ -207,78 +360,9 @@ export function PublicSiteClient({
       <MovingOfferBanner content={content} ignoreSchedule={isPreview} />
 
       <main className="flex-1">
-        <HeroSection content={content} />
-
-        <CoursesSection
-          content={content}
-          selectedCategory={selectedCategory}
-          onCategoryChange={setSelectedCategory}
-          onEnquireCourse={handleEnquireCourse}
-        />
-
-        {/* Premium Home Showroom: Computer Repair, Sales & Service */}
-        <HomeServicesSection content={content} />
-
-        {/* Redesigned Full-Width Our Features Section */}
-        {featuresActive && <FeaturesSection content={content} />}
-
-        {/* About & Special 1+1 Offer Band */}
-        {aboutOfferCount > 0 && (
-          <section className="py-8 md:py-10 bg-[#eef3fb]">
-            <div className="max-w-[1380px] mx-auto px-4 lg:px-6">
-              <div className={`grid gap-6 items-stretch ${aboutOfferGridClass}`}>
-                {aboutActive && (
-                  <div className={aboutOfferCount === 2 ? 'lg:col-span-7' : ''}>
-                    <AboutSection content={content} />
-                  </div>
-                )}
-                {offerActive && (
-                  <div className={aboutOfferCount === 2 ? 'lg:col-span-5' : ''}>
-                    <OfferSection content={content} />
-                  </div>
-                )}
-              </div>
-            </div>
-          </section>
-        )}
-
-        {/* Social Proof Band: Our Gallery | What Our Students Say */}
-        {(galleryActive || testimonialsActive) && (
-          <section className="py-4 md:py-6 bg-[#eef3fb]">
-            <div className="max-w-[1380px] mx-auto px-4 lg:px-6">
-              <div
-                className={`grid gap-5 items-stretch ${
-                  galleryActive && testimonialsActive
-                    ? 'grid-cols-1 lg:grid-cols-12'
-                    : 'grid-cols-1'
-                }`}
-              >
-                {galleryActive && (
-                  <div
-                    className={
-                      testimonialsActive ? 'lg:col-span-8' : ''
-                    }
-                  >
-                    <GallerySection content={content} />
-                  </div>
-                )}
-                {testimonialsActive && (
-                  <div
-                    className={galleryActive ? 'lg:col-span-4' : ''}
-                  >
-                    <TestimonialsSection content={content} />
-                  </div>
-                )}
-              </div>
-            </div>
-          </section>
-        )}
-
-        <ContactSection
-          content={content}
-          selectedCourse={prefilledCourse}
-          onSelectCourse={setPrefilledCourse}
-        />
+        {orderedSections.map((key) => (
+          <Fragment key={key}>{renderSection(key)}</Fragment>
+        ))}
       </main>
 
       <FooterSection content={content} />

@@ -11,21 +11,18 @@ import Link from 'next/link';
 import {
   ArrowRight,
   Clock,
-  Globe,
   Lock,
   MapPin,
-  MessageCircle,
   Navigation,
   Phone,
-  Play,
-  Share2,
 } from 'lucide-react';
 import type { SiteContent } from '@/lib/cms-types';
+import { getNavSectionKey, getOrderedNavItems, SECTION_METADATA } from '@/lib/navigation-order';
 import {
   buildTelUrl,
-  buildWhatsAppUrl,
   safeExternalUrl,
 } from '@/src/config/siteConfig';
+import { SocialMediaLinks } from '@/components/ui/SocialMediaLinks';
 
 interface FooterSectionProps {
   content: SiteContent;
@@ -33,15 +30,9 @@ interface FooterSectionProps {
 
 export function FooterSection({ content }: FooterSectionProps) {
   const telUrl = buildTelUrl(content.contact.phone);
-  const whatsappUrl = buildWhatsAppUrl(
-    content.contact.whatsappNumber,
-    content.contact.whatsappDefaultMessage
-  );
-  const offerActive = content.offer.enabled && !content.offer.deleted;
-
-  const quickLinks = content.navigation.items
-    .filter((i) => i.visible && (i.href !== '#offers' || offerActive))
-    .sort((a, b) => a.order - b.order);
+  const quickLinks = getOrderedNavItems(content, {
+    respectSectionVisibility: true,
+  });
 
   return (
     <footer id="site-footer" className="bg-[#06113c] text-white pb-16 md:pb-0">
@@ -107,57 +98,32 @@ export function FooterSection({ content }: FooterSectionProps) {
             aria-label="Footer Quick Links"
             className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2"
           >
-            {quickLinks.map((link) => (
-              <Link
-                key={link.id}
-                href={link.href.startsWith('/') ? link.href : `/${link.href}`}
-                className="hover:text-[#ffd426] transition-colors whitespace-nowrap"
-              >
-                {link.label}
-              </Link>
-            ))}
+            {quickLinks.map((link) => {
+              const key = getNavSectionKey(link);
+              const href =
+                key && link.href.startsWith('#')
+                  ? `/#${SECTION_METADATA[key].canonicalId}`
+                  : link.href.startsWith('/')
+                  ? link.href
+                  : `/${link.href}`;
+              return (
+                <Link
+                  key={link.id}
+                  href={href}
+                  className="hover:text-[#ffd426] transition-colors whitespace-nowrap"
+                >
+                  {link.label}
+                </Link>
+              );
+            })}
           </nav>
         )}
 
         <div className="flex flex-col items-center md:items-end gap-2">
           {content.footer.showSocialLinks && (
-            <div className="flex items-center gap-2">
-              <a
-                href={safeExternalUrl(content.contact.socials.youtube)}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="YouTube"
-                className="w-8 h-8 rounded-full bg-white/10 hover:bg-red-600 flex items-center justify-center transition-colors"
-              >
-                <Play className="w-3.5 h-3.5 fill-white" />
-              </a>
-              <a
-                href={safeExternalUrl(content.contact.socials.facebook)}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Facebook"
-                className="w-8 h-8 rounded-full bg-white/10 hover:bg-blue-600 flex items-center justify-center transition-colors"
-              >
-                <Share2 className="w-3.5 h-3.5" />
-              </a>
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="WhatsApp"
-                className="w-8 h-8 rounded-full bg-white/10 hover:bg-emerald-500 flex items-center justify-center transition-colors"
-              >
-                <MessageCircle className="w-3.5 h-3.5" />
-              </a>
-              <a
-                href={safeExternalUrl(content.contact.socials.google)}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Google"
-                className="w-8 h-8 rounded-full bg-white/10 hover:bg-white hover:text-[#081548] flex items-center justify-center transition-colors"
-              >
-                <Globe className="w-3.5 h-3.5" />
-              </a>
+            <div className="flex flex-wrap items-center justify-center md:justify-end gap-2">
+              <span className="text-xs font-semibold text-blue-100/80 mr-1">Follow Us:</span>
+              <SocialMediaLinks content={content} size="sm" />
             </div>
           )}
           <div className="flex items-center gap-3 text-xs text-blue-100/65">

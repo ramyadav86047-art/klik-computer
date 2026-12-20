@@ -6,8 +6,10 @@ import type {
   CmsStoreState,
   ContentVersionRecord,
   SiteContent,
+  SocialLinkItem,
 } from '../cms-types';
 import { cloneContent, defaultSiteContent } from '../default-content';
+import { normalizeAndSortNavItems } from '../navigation-order';
 
 const DATA_DIR = path.resolve(process.cwd(), 'data');
 const STORE_FILE = path.join(DATA_DIR, 'cms-store.json');
@@ -124,13 +126,14 @@ function mergeWithFallback(input: SiteContent): SiteContent {
 
   // Ensure the Service tab exists when upgrading from an older saved snapshot
   const hasServiceNav = incomingNav.some((item) => item.id === 'nav-service' || item.href === '/service');
-  const mergedNav = hasServiceNav
+  const rawMergedNav = hasServiceNav
     ? incomingNav
     : [
         ...incomingNav.slice(0, 2),
         { id: 'nav-service', label: 'Service', href: '/service', visible: true, order: 3 },
         ...incomingNav.slice(2).map((item, idx) => ({ ...item, order: idx + 4 })),
       ];
+  const mergedNav = normalizeAndSortNavItems(rawMergedNav);
 
   const incomingServices = input.services;
   const mergedServices = incomingServices
@@ -206,6 +209,44 @@ function mergeWithFallback(input: SiteContent): SiteContent {
       ...defaultSiteContent.contact.socials,
       ...(input.contact?.socials || {}),
     },
+    socialLinks: (
+      Array.isArray(input.contact?.socialLinks) && input.contact.socialLinks.length > 0
+        ? [...input.contact.socialLinks]
+            .sort((a, b) => (a.order ?? 999) - (b.order ?? 999))
+            .map((item, idx) => ({ ...item, order: idx + 1 }))
+        : [
+            {
+              id: 'soc-youtube',
+              platform: 'youtube',
+              label: 'YouTube',
+              url: input.contact?.socials?.youtube || defaultSiteContent.contact.socials.youtube,
+              visible: true,
+              order: 1,
+            },
+            {
+              id: 'soc-instagram',
+              platform: 'instagram',
+              label: 'Instagram',
+              url:
+                input.contact?.socials?.instagram ||
+                defaultSiteContent.contact.socials.instagram ||
+                'https://www.instagram.com',
+              visible: true,
+              order: 2,
+            },
+            {
+              id: 'soc-maps',
+              platform: 'google_maps',
+              label: 'Google Maps',
+              url:
+                input.contact?.googleMapsUrl ||
+                input.contact?.socials?.google ||
+                defaultSiteContent.contact.googleMapsUrl,
+              visible: true,
+              order: 3,
+            },
+          ]
+    ) as SocialLinkItem[],
   };
 
   return {

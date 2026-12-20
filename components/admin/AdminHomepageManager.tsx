@@ -330,7 +330,12 @@ export function AdminHomepageManager({
           </div>
 
           <div className="pt-2 border-t border-slate-100 space-y-2">
-            <div className="text-xs font-bold text-[#081548]">Navigation Labels</div>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="text-xs font-bold text-[#081548]">Navigation Labels</div>
+              <span className="text-[11px] text-slate-500">
+                To reorder tabs &amp; page sections together, open <strong>Navigation</strong> in the sidebar.
+              </span>
+            </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
               {draft.navigation.items
                 .slice()

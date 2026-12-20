@@ -25,6 +25,7 @@ export const siteConfig = {
     'https://www.google.com/maps/search/?api=1&query=Shop+No+3+Kargil+Road+Sharma+Wadi+Near+Yadav+Parking+Nallasopara+East+Maharashtra+401209',
   socials: {
     youtube: 'https://www.youtube.com',
+    instagram: 'https://www.instagram.com',
     facebook: 'https://www.facebook.com',
     whatsapp: 'https://wa.me/919175547890',
     google:
