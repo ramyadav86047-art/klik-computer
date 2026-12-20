@@ -1,0 +1,305 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+:root {
+  --klik-navy: #081548;
+  --klik-royal: #11329e;
+  --klik-electric: #1b6dff;
+  --klik-purple: #5b21b6;
+  --klik-gold: #ffd426;
+  --klik-gold-dark: #eab308;
+  --klik-surface: #f4f7fc;
+  --klik-card: #ffffff;
+  --klik-border: #e2e8f5;
+  --klik-text: #0f172a;
+  --klik-muted: #475569;
+  --anim-duration: 0.45s;
+  --anim-distance: 18px;
+}
+
+/* Intensity presets managed from Admin > Theme & Animations */
+[data-anim-intensity="low"] {
+  --anim-distance: 10px;
+}
+[data-anim-intensity="medium"] {
+  --anim-distance: 18px;
+}
+[data-anim-intensity="high"] {
+  --anim-distance: 28px;
+}
+
+[data-anim-speed="fast"] {
+  --anim-duration: 0.25s;
+}
+[data-anim-speed="normal"] {
+  --anim-duration: 0.45s;
+}
+[data-anim-speed="smooth"] {
+  --anim-duration: 0.7s;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--klik-surface);
+  color: var(--klik-text);
+  overflow-x: clip;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Typography helpers */
+.font-display {
+  font-family: var(--font-outfit), system-ui, sans-serif;
+}
+
+.font-body {
+  font-family: var(--font-plus-jakarta), system-ui, sans-serif;
+}
+
+/* Keyframe animations */
+@keyframes klik-shine-sweep {
+  0% {
+    transform: translateX(-140%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-18deg);
+  }
+}
+
+@keyframes klik-gradient-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes klik-float-gentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes klik-border-glow {
+  0%, 100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes klik-grid-drift {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 48px 48px;
+  }
+}
+
+/* Controlled shine sweep effect */
+.klik-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.klik-shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 55%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.34) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: translateX(-140%) skewX(-18deg);
+  pointer-events: none;
+}
+
+[data-shine-enabled="true"] .klik-shine:hover::after,
+[data-shine-enabled="true"] .klik-shine-auto::after {
+  animation: klik-shine-sweep 1.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-shine-enabled="true"] .klik-shine-periodic::after {
+  animation: klik-shine-sweep 5.5s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Crisp gradient surfaces (static to prevent continuous background-position repaints) */
+.klik-hero-bg {
+  background: linear-gradient(
+    120deg,
+    #061144 0%,
+    #0a1f73 36%,
+    #1241c4 68%,
+    #4c1d95 100%
+  );
+}
+
+.klik-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(96, 165, 250, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(96, 165, 250, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.klik-offer-banner {
+  background: linear-gradient(125deg, #5b21b6 0%, #86198f 52%, #db2777 100%);
+}
+
+/* Subtle float using GPU-composited transform */
+[data-anim-enabled="true"] .klik-float {
+  animation: klik-float-gentle 5.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Soft glow helpers */
+.klik-glow-gold {
+  box-shadow: 0 8px 26px -6px rgba(255, 212, 38, 0.55);
+}
+
+.klik-glow-purple {
+  box-shadow: 0 8px 24px -6px rgba(91, 33, 182, 0.45);
+}
+
+.klik-glow-blue {
+  box-shadow: 0 12px 30px -10px rgba(17, 50, 158, 0.28);
+}
+
+/* Hover lift respect toggle */
+[data-hover-enabled="true"] .klik-card-hover {
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.25s ease;
+}
+
+[data-hover-enabled="true"] .klik-card-hover:hover {
+  transform: translateY(-5px);
+}
+
+/* Smooth GPU-composited continuous marquee for Moving Offer Banner */
+@keyframes klik-marquee-rtl {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes klik-marquee-ltr {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0%, 0, 0);
+  }
+}
+
+.klik-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.klik-marquee-rtl {
+  animation: klik-marquee-rtl var(--klik-marquee-duration, 26s) linear infinite;
+}
+
+.klik-marquee-ltr {
+  animation: klik-marquee-ltr var(--klik-marquee-duration, 26s) linear infinite;
+}
+
+.klik-marquee-container:hover .klik-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes klik-popup-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes klik-popup-scale {
+  from {
+    opacity: 0;
+    transform: scale(0.93) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.klik-popup-backdrop {
+  animation: klik-popup-fade 0.24s ease-out forwards;
+}
+
+.klik-popup-card {
+  animation: klik-popup-scale 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Accessibility: Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .klik-shine::after,
+  .klik-shine-auto::after,
+  .klik-shine-periodic::after,
+  .klik-hero-bg,
+  .klik-tech-grid,
+  .klik-offer-banner,
+  .klik-float,
+  .klik-marquee-rtl,
+  .klik-marquee-ltr,
+  .klik-popup-backdrop,
+  .klik-popup-card {
+    animation: none !important;
+  }
+  .klik-card-hover:hover {
+    transform: none !important;
+  }
+}
+
+/* Disabled animation toggle from Admin */
+[data-anim-enabled="false"] .klik-shine::after,
+[data-anim-enabled="false"] .klik-shine-periodic::after,
+[data-anim-enabled="false"] .klik-float,
+[data-anim-enabled="false"] .klik-tech-grid,
+[data-anim-enabled="false"] .klik-hero-bg,
+[data-anim-enabled="false"] .klik-offer-banner {
+  animation: none !important;
+}
+
+/* Clean custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #eff3fa;
+}
+::-webkit-scrollbar-thumb {
+  background: #b6c4df;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #879dc7;
+}

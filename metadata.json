@@ -1,0 +1,8 @@
+{
+  "name": "Klik Computer",
+  "description": "Professional Computer Training & Technology Services in Nallasopara East, Maharashtra — Practical courses, laptop & desktop repair, sales, CCTV, printers, networking, and complete Admin CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
